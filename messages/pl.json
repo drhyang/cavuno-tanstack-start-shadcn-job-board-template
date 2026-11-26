@@ -156,6 +156,8 @@
   "alertManager_cancelLabel": "Anuluj",
   "alertManager_createAlertLabel": "Utwórz alert",
   "alertManager_deleteLabel": "Usuń",
+  "alertManager_earlierRolesHelperText": "Ten alert pasuje tylko do tych stanowisk. Usuń jedno, aby przestać według niego filtrować.",
+  "alertManager_earlierRolesLabel": "Stanowiska z Twojego wcześniejszego alertu",
   "alertManager_editAlertTitle": "Edytuj alert",
   "alertManager_editLabel": "Edytuj",
   "alertManager_emptyText": "Nie masz jeszcze żadnych alertów o ofertach pracy.",
@@ -173,8 +175,59 @@
   "alertManager_remoteOnSite": "Stacjonarnie",
   "alertManager_remoteOptionsLegend": "Tryb pracy",
   "alertManager_remoteRemote": "Zdalnie",
-  "alertManager_rolesLabel": "Stanowiska / umiejętności (oddzielone przecinkami)",
-  "alertManager_rolesPlaceholder": "react, typescript, frontend",
+  "alertManager_keywordsHelperText": "Oferty pasujące do tych słów, jak wyszukiwanie na stronie.",
+  "alertManager_keywordsLabel": "Słowa kluczowe",
+  "alertManager_keywordsPlaceholder": "np. programista React",
+  "alertManager_searchAlertLabel": "Wyszukiwanie ofert",
+  "alertManager_similarJobsAlertLabel": "Podobne oferty",
+  "jobAlertMatch_quotedQuery": "„{query}”",
+  "jobAlertMatch_anyCriteria": "Dowolna lokalizacja · dowolny rodzaj zatrudnienia",
+  "jobAlertMatch_salaryUpTo": "Do {amount}",
+  "jobAlertMatch_salaryFrom": "Od {amount}",
+  "jobAlertMatch_salaryRange": "{min}–{max}",
+  "jobAlertMatch_jobsIn": "Oferty: {categories}",
+  "jobAlertMatch_jobsInMore": [
+    {
+      "declarations": [
+        "input categories",
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "Oferty: {categories} i {count} inna",
+        "countPlural=few": "Oferty: {categories} i {count} inne",
+        "countPlural=many": "Oferty: {categories} i {count} innych",
+        "countPlural=*": "Oferty: {categories} i {count} innych"
+      }
+    }
+  ],
+  "jobAlertMatch_jobsMatching": "Oferty dla „{query}”",
+  "jobAlertMatch_morePlaces": [
+    {
+      "declarations": ["input count", "local countPlural = count: plural"],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "{count} inne miejsce",
+        "countPlural=few": "{count} inne miejsca",
+        "countPlural=many": "{count} innych miejsc",
+        "countPlural=*": "{count} innego miejsca"
+      }
+    }
+  ],
+  "jobAlertMatch_places": [
+    {
+      "declarations": ["input count", "local countPlural = count: plural"],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "{count} miejsce",
+        "countPlural=few": "{count} miejsca",
+        "countPlural=many": "{count} miejsc",
+        "countPlural=*": "{count} miejsca"
+      }
+    }
+  ],
+  "jobAlertMatch_similarTo": "Oferty podobne do {title}",
   "alertManager_saveChangesLabel": "Zapisz zmiany",
   "alertManager_saveError": "Nie udało się zapisać alertu — możesz mieć maksymalnie 10.",
   "alertManager_savingLabel": "Zapisywanie…",
@@ -187,9 +240,14 @@
   "alertsConfirm_notFoundBody": "Nie udało się znaleźć tego linku potwierdzającego.",
   "alertsConfirm_notFoundHeading": "Nieprawidłowy link",
   "alertsConfirm_title": "Potwierdź alerty o ofertach pracy",
+  "alertsConfirm_unsubscribedBody": "Ten link został wysłany przed wyłączeniem Twoich alertów o ofertach pracy, więc nie włącza ich ponownie. Aby je wznowić, użyj linku do zarządzania z jednego z e-maili z alertami.",
+  "alertsConfirm_unsubscribedHeading": "Alerty o ofertach pracy są wyłączone",
+  "alertsConfirm_waitlistedBody": "Twój alert o ofertach pracy jest potwierdzony. Zacznie działać, gdy serwis będzie mógł wysyłać do większej liczby osób.",
+  "alertsConfirm_waitlistedHeading": "Jesteś na liście oczekujących",
   "alertsManage_actionErrorText": "Coś poszło nie tak. Spróbuj ponownie.",
-  "alertsManage_activeBadge": "Aktywny",
   "alertsManage_allJobsText": "Wszystkie oferty",
+  "alertsManage_awaitingBadge": "Czeka na potwierdzenie",
+  "alertsManage_description": "Alerty dla {email}, wysyłane raz w tygodniu.",
   "alertsManage_deleteLabel": "Usuń",
   "alertsManage_emptyBody": "Usunięto wszystkie Twoje alerty o ofertach pracy, więc nie będziesz już otrzymywać e-maili z alertami.",
   "alertsManage_emptyTitle": "Nie masz już alertów o ofertach pracy",
@@ -396,6 +454,7 @@
   "blogPost_authorWebsiteLabel": "Strona internetowa",
   "blogPost_authorXLabel": "X",
   "blogPost_backToBlogLabel": "Wróć do bloga",
+  "blogPost_featuredLabel": "Wyróżniony",
   "blogPost_inThisArticleHeading": "W tym artykule",
   "blogPost_missingBodyDescription": "Wpis istnieje, ale jego treść jest niedostępna.",
   "blogPost_missingBodyTitle": "Ten artykuł nie ma opublikowanej treści",
@@ -431,6 +490,8 @@
   "boardError_companyNotFoundText": "Ta firma już nie istnieje. Odśwież stronę i spróbuj ponownie.",
   "boardError_companyRequiredText": "Wybierz firmę, aby kontynuować.",
   "boardError_emailTakenText": "Konto z tym adresem e-mail już istnieje.",
+  "boardError_emailDomainUndeliverableText": "Nie możemy wysłać e-maila na ten adres. Sprawdź, czy nie ma w nim literówki.",
+  "boardError_emailDomainUndeliverableSuggestionText": "Nie możemy wysłać e-maila do domeny {domain}. Czy chodziło o {email}?",
   "boardError_forbiddenText": "Nie masz uprawnień do tej operacji.",
   "boardError_freeEmailWebsiteText": "Nie możesz używać darmowych domen e-mail jako strony internetowej firmy.",
   "boardError_genericText": "Coś poszło nie tak. Spróbuj ponownie.",
@@ -467,6 +528,7 @@
   "boardError_sameEmailText": "To już jest Twój adres e-mail.",
   "boardError_stripeNotConnectedText": "Płatności są teraz niedostępne na tym portalu.",
   "boardError_talentAccessRequiredText": "Ta czynność wymaga dostępu do kandydatów.",
+  "boardError_talentListFullText": "To zapisane wyszukiwanie jest pełne. Usuń kogoś, zanim zapiszesz więcej osób.",
   "boardError_talentAccessUnavailableText": "Dostęp do kandydatów jest teraz niedostępny na tym portalu.",
   "boardError_unauthorizedText": "Najpierw się zaloguj.",
   "boardError_validationText": "Niektóre pola wymagają poprawy. Sprawdź formularz i spróbuj ponownie.",
@@ -495,20 +557,20 @@
   "candidateAction_errorText": "Coś poszło nie tak. Spróbuj ponownie.",
   "candidateAction_reconciliationError": "Zmiana została zapisana, ale ta strona nie mogła się odświeżyć. Odśwież ją, aby zobaczyć najnowsze informacje.",
   "candidateAction_successText": "Zmiany zapisane.",
-  "candidateLanding_alertsDescription": "Receive alerts when matching opportunities are published.",
-  "candidateLanding_alertsTitle": "Stay up to date",
-  "candidateLanding_benefitsTitle": "Make your job search easier",
-  "candidateLanding_browseAction": "Browse jobs",
-  "candidateLanding_browseDescription": "Explore open roles from employers on this board.",
-  "candidateLanding_browseTitle": "Find the right roles",
-  "candidateLanding_description": "Build your profile and discover relevant roles.",
-  "candidateLanding_matchesDescription": "Use your profile to discover roles that fit your experience.",
-  "candidateLanding_matchesTitle": "Get relevant matches",
-  "candidateLanding_plansHeading": "Job seeker plans",
+  "candidateLanding_alertsDescription": "Otrzymuj powiadomienia, gdy pojawią się pasujące oferty.",
+  "candidateLanding_alertsTitle": "Bądź na bieżąco",
+  "candidateLanding_benefitsTitle": "Ułatw sobie szukanie pracy",
+  "candidateLanding_browseAction": "Przeglądaj oferty",
+  "candidateLanding_browseDescription": "Przeglądaj otwarte stanowiska od pracodawców na tym portalu.",
+  "candidateLanding_browseTitle": "Znajdź odpowiednie stanowiska",
+  "candidateLanding_description": "Utwórz profil i odkrywaj dopasowane stanowiska.",
+  "candidateLanding_matchesDescription": "Wykorzystaj swój profil, aby znaleźć stanowiska pasujące do Twojego doświadczenia.",
+  "candidateLanding_matchesTitle": "Otrzymuj trafne propozycje",
+  "candidateLanding_plansHeading": "Plany dla kandydatów",
   "candidateLanding_signUpAction": "Utwórz bezpłatne konto",
-  "candidateLanding_title": "For job seekers",
-  "pricing_description": "Compare plans for job seekers and employers.",
-  "pricing_title": "Plans and pricing",
+  "candidateLanding_title": "Dla kandydatów",
+  "pricing_description": "Porównaj plany dla kandydatów i pracodawców.",
+  "pricing_title": "Plany i cennik",
   "candidatePaywallLock_alertsTitle": "Odblokuj powiadomienia o ofertach pracy",
   "candidatePaywallLock_ctaLabel": "Przejdź do płatności",
   "candidatePaywallLock_description": "Wybierz plan, aby uzyskać dostęp.",
@@ -535,6 +597,7 @@
     }
   ],
   "categoryPage_notFoundText": "Nie znaleziono kategorii.",
+  "categoryPage_salariesLink": "Zobacz wynagrodzenia: {category}",
   "commandDialog_searchPlaceholder": "Wyszukaj polecenie do uruchomienia...",
   "commandDialog_title": "Paleta poleceń",
   "common_closeLabel": "Zamknij",
@@ -622,6 +685,7 @@
   "companySalaries_categoryHeading": "Wynagrodzenia: {category} w firmie {company}",
   "companySalaries_categoryMetaDescriptionEmpty": "Dane o wynagrodzeniach: {category} w firmie {company}.",
   "companySalaries_categoryMetaDescriptionWithData": "Wynagrodzenia: {category} w firmie {company} — {range}/rok. Liczba ofert: {jobCount}.",
+  "companySalaries_companyJobsLink": "Oferty firmy {company}",
   "companySalaries_heading": "Wynagrodzenia w firmie {company}",
   "companySalaries_metaDescriptionCategories": [
     {
@@ -661,6 +725,7 @@
   "companySalaries_notFoundCompanyCategory": "Brak danych o wynagrodzeniach dla tej firmy i kategorii.",
   "companySalaries_otherCompaniesHiringLabel": "Inne firmy rekrutujące: {category}",
   "companySalaries_otherCompaniesLabel": "Inne firmy",
+  "companySalaries_roleSalariesLink": "Wynagrodzenia: {category} we wszystkich firmach",
   "companySalaries_salariesByRoleLabel": "Wynagrodzenia według stanowiska",
   "companySalaries_seniorityHeading": "Wynagrodzenie według poziomu stanowiska",
   "companySalaries_topLocationsLabel": "Najczęstsze lokalizacje",
@@ -817,6 +882,28 @@
   "customField_visaSponsorship_optionCaseByCase": "Indywidualnie",
   "customField_visaSponsorship_optionNo": "Nie",
   "customField_visaSponsorship_optionYes": "Tak",
+  "customFieldDisplay_detailsHeading": "Szczegóły",
+  "customFieldDisplay_galleryViewAll": "Pokaż wszystkie ({count})",
+  "customFieldDisplay_galleryOpenImage": "Otwórz obraz {position} z {total}",
+  "customFieldDisplay_galleryImagePosition": "Obraz {position} z {total}",
+  "customFieldDisplay_galleryPrevious": "Poprzedni obraz",
+  "customFieldDisplay_galleryNext": "Następny obraz",
+  "customFieldUpload_galleryAddLabel": "Dodaj obrazy",
+  "customFieldUpload_galleryCount": "Obrazy: {count} z {max}",
+  "customFieldUpload_galleryLimitError": "Galeria mieści maksymalnie {max} obrazów. Usuń jeden, aby dodać kolejny.",
+  "customFieldUpload_galleryTypeError": "Użyj obrazu JPEG, PNG, WebP lub GIF.",
+  "customFieldUpload_fileAddLabel": "Prześlij plik",
+  "customFieldUpload_fileTypeError": "Użyj pliku PDF, Word, ODT, RTF, tekstowego lub obrazu.",
+  "customFieldUpload_tooLargeError": "Ten plik przekracza 10 MB.",
+  "customFieldUpload_uploadingLabel": "Przesyłanie…",
+  "customFieldUpload_removeLabel": "Usuń",
+  "customFieldUpload_removeImageLabel": "Usuń obraz {position} z {total}",
+  "customFieldUpload_reorderRoleDescription": "obraz do sortowania",
+  "customFieldUpload_reorderInstructions": "Aby przesunąć obraz, naciśnij spację lub Enter, żeby go podnieść, przesuń go strzałkami, a potem naciśnij spację lub Enter, żeby go upuścić. Naciśnij Escape, aby anulować.",
+  "customFieldUpload_reorderPickedUp": "Podniesiono obraz {position} z {total}.",
+  "customFieldUpload_reorderMoved": "Obraz przesunięty na pozycję {position} z {total}.",
+  "customFieldUpload_reorderDropped": "Obraz upuszczony na pozycji {position} z {total}.",
+  "customFieldUpload_reorderCancelled": "Przesuwanie anulowane. Obraz pozostaje na pozycji {position}.",
   "dangerZone_cancelLabel": "Anuluj",
   "dangerZone_confirmLabel": "Wpisz {word}, aby potwierdzić",
   "dangerZone_confirmWord": "USUŃ",
@@ -841,6 +928,8 @@
   "educationSection_saveLabel": "Zapisz",
   "educationSection_savingLabel": "Zapisywanie…",
   "educationSection_startLabel": "Data rozpoczęcia",
+  "educationSection_websiteLabel": "Strona internetowa",
+  "educationSection_websitePlaceholder": "uczelnia.edu.pl",
   "embedJobs_metaDescription": "Przeglądaj otwarte oferty na {boardName}.",
   "embedJobs_metaTitle": "Oferty pracy",
   "embedJobs_noJobsMatchText": "Żadna oferta nie pasuje do filtra tego widżetu.",
@@ -894,7 +983,7 @@
   "employerApplicants_resumeLabel": "CV",
   "employerApplicants_saveLabel": "Zapisz",
   "employerApplicants_saveNoteLabel": "Zapisz notatkę",
-  "employerApplicants_sourcedHeading": "Sourced",
+  "employerApplicants_sourcedHeading": "Pozyskani kandydaci",
   "employerApplicants_stageLabel": "Etap",
   "employerApplicants_stageNameLabel": "Nazwa etapu",
   "employerApplicants_stageOptionsLabel": "Opcje etapu",
@@ -904,7 +993,7 @@
   "employerApplicants_timelineMoved": "Przeniesiono {from} → {to}",
   "employerApplicants_timelineNote": "Notatka: {note}",
   "employerApplicants_title": "Kandydaci",
-  "employerApplicants_unknownCandidate": "Candidate",
+  "employerApplicants_unknownCandidate": "Kandydat",
   "employerCompany_allCompaniesLabel": "Wszystkie firmy",
   "employerCompany_applicantsLabel": "Kandydaci",
   "employerCompany_applyUrlLabel": "Adres URL lub e-mail do aplikowania",
@@ -961,6 +1050,19 @@
   "employerCompany_unpublishLabel": "Cofnij publikację",
   "employerCompany_viewLabel": "Zobacz",
   "employerCompany_websiteLabel": "Strona internetowa",
+  "employerCompany_websiteChangeEmailLabel": "E-mail w domenie {domain}",
+  "employerCompany_websiteChangeEmailHint": "Wyślemy Ci link do potwierdzenia.",
+  "employerCompany_websiteChangeDialogTitle": "Potwierdź nową stronę",
+  "employerCompany_websiteChangeDialogDescription": "Aby zmienić stronę na {domain}, potwierdź adres e-mail w domenie {domain}. Nie masz tam adresu? Poproś zespół serwisu o sprawdzenie zmiany.",
+  "employerCompany_websiteChangeSendLinkLabel": "Wyślij link",
+  "employerCompany_websiteChangeRequestReviewLabel": "Poproś o sprawdzenie",
+  "employerCompany_websiteChangeCancelLabel": "Anuluj",
+  "employerCompany_websiteChangeEmailMismatch": "Użyj adresu e-mail w domenie {domain}.",
+  "employerCompany_websiteChangeAwaitingLink": "Zmiana na {domain} czeka, aż klikniesz link z naszej wiadomości.",
+  "employerCompany_websiteChangeAwaitingReview": "Zmiana na {domain} czeka na zatwierdzenie przez serwis.",
+  "employerCompany_websiteChanged": "Twój e-mail został potwierdzony, a strona Twojej firmy została zmieniona.",
+  "employerCompany_websiteChangeInReview": "Twój e-mail został potwierdzony. Serwis sprawdzi zmianę Twojej strony.",
+  "employerCompany_websiteChangeConflict": "Strona nie została zmieniona: inna firma w tym serwisie używa już tej domeny.",
   "employerDashboard_addCompanyHeading": "Dodaj firmę",
   "employerDashboard_cancelClaimLabel": "Anuluj przejęcie",
   "employerDashboard_checkInboxText": "Sprawdź skrzynkę odbiorczą, aby znaleźć link weryfikacyjny.",
@@ -1030,6 +1132,9 @@
   "employerEditJob_subtitleText": "Zaktualizuj szczegóły stanowiska poniżej.",
   "employerInviteAccept_candidateBody": "To zaproszenie wymaga konta pracodawcy.",
   "employerInviteAccept_title": "Przyjmij zaproszenie",
+  "employerInviteJoin_accessRemovedBody": "{board} odebrał Ci dostęp do firmy {company}. Skontaktuj się z {board}, aby go przywrócić.",
+  "employerInviteJoin_accessRemovedBodyNoCompany": "{board} odebrał Ci dostęp do tej firmy. Skontaktuj się z {board}, aby go przywrócić.",
+  "employerInviteJoin_accessRemovedTitle": "Twój dostęp do tej firmy został odebrany",
   "employerInviteJoin_candidateBody": "{email} jest zarejestrowany w {board} jako kandydat.",
   "employerInviteJoin_candidateBodyNoEmail": "Ten e-mail jest zarejestrowany w {board} jako kandydat.",
   "employerInviteJoin_candidateHint": "Poproś o zaproszenie na inny służbowy adres e-mail albo skontaktuj się z {board}.",
@@ -1181,6 +1286,7 @@
   "employerLanding_freeLabel": "Bezpłatnie",
   "employerLanding_jobPostingHeading": "Publikacja ofert",
   "employerLanding_manageBillingLabel": "Zarządzaj płatnościami",
+  "employerLanding_compareAllPlansLabel": "Porównaj wszystkie plany",
   "employerLanding_noPlansText": "Obecnie brak dostępnych planów.",
   "employerLanding_openingBillingLabel": "Otwieranie…",
   "employerLanding_paymentReceivedBody": "Twój dostęp jest wciąż potwierdzany. Odśwież tę stronę za chwilę — nie pobierzemy opłaty ponownie.",
@@ -1196,6 +1302,7 @@
   "employerLanding_talentAccessHeading": "Dostęp do kandydatów",
   "employerLanding_title": "Dla pracodawców",
   "employerLanding_upgradeLabel": "Rozszerz plan",
+  "employerMembers_accessRemovedError": "Serwis usunął tę osobę z Twojej firmy. Poproś serwis o jej przywrócenie.",
   "employerMembers_alreadyInvitedError": "Zaproszenie na ten adres e-mail już oczekuje.",
   "employerMembers_alreadyMemberError": "Ten adres e-mail należy już do członka zespołu.",
   "employerMembers_companyHeading": "Członkowie zespołu firmy {company}",
@@ -1282,6 +1389,7 @@
   "employerOnboarding_searchPlaceholder": "Szukaj firm po nazwie...",
   "employerOnboarding_verifyBody": "Aby potwierdzić, że pracujesz w firmie {company}, podaj swój służbowy e-mail, a wyślemy link weryfikacyjny.",
   "employerOnboarding_verifyTitle": "Zweryfikuj służbowy e-mail",
+  "employerOnboarding_workEmailDomainError": "Użyj adresu e-mail w domenie strony internetowej Twojej firmy ({domain}).",
   "employerOnboarding_yourCompaniesSubtitle": "Zarządzaj powiązaniami z firmami",
   "employerOnboarding_yourCompaniesTitle": "Twoje firmy",
   "employerPostJob_applyExternalLabel": "Kieruj kandydatów na zewnętrzny adres URL lub e-mail",
@@ -1347,6 +1455,8 @@
   "experienceSection_savingLabel": "Zapisywanie…",
   "experienceSection_startLabel": "Data rozpoczęcia",
   "experienceSection_titleLabel": "Stanowisko",
+  "experienceSection_websiteLabel": "Strona internetowa",
+  "experienceSection_websitePlaceholder": "firma.pl",
   "footer_aboutHeading": "O nas",
   "footer_aboutLabel": "O nas",
   "footer_allRightsReservedText": "Wszelkie prawa zastrzeżone.",
@@ -1358,13 +1468,70 @@
   "footer_forCompaniesHeading": "Dla firm",
   "footer_impressumLabel": "Nota prawna",
   "footer_locationsLabel": "Lokalizacje",
+  "footer_talentLocationsLabel": "Kandydaci według lokalizacji",
+  "footer_tipLabel": "Zostaw napiwek",
+  "footer_helpLabel": "Centrum pomocy",
   "footer_poweredByText": "Obsługiwane przez",
   "footer_privacyPolicyLabel": "Polityka prywatności",
   "footer_resourcesHeading": "Materiały",
   "footer_salariesLabel": "Wynagrodzenia",
   "footer_sitemapLabel": "Mapa strony",
+  "footer_mcpLabel": "MCP",
   "footer_termsOfServiceLabel": "Regulamin",
   "footer_websiteLabel": "Strona internetowa",
+  "help_title": "Centrum pomocy",
+  "help_subtitleText": "Poradniki i odpowiedzi na najczęstsze pytania.",
+  "help_metaDescription": "Poradniki i odpowiedzi na najczęstsze pytania dotyczące {boardName}.",
+  "help_viewAllLabel": "Zobacz wszystkie artykuły",
+  "help_backLabel": "Wróć do centrum pomocy",
+  "help_notFoundDescription": "Ta strona jest niedostępna lub nie jest już opublikowana.",
+  "help_heroHeadline": "Centrum pomocy {boardName}",
+  "help_searchPlaceholder": "Szukaj odpowiedzi…",
+  "help_articleCountText": [
+    {
+      "declarations": [
+        "input count",
+        "input countLabel",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "{countLabel} artykuł",
+        "countPlural=few": "{countLabel} artykuły",
+        "countPlural=many": "{countLabel} artykułów",
+        "countPlural=*": "{countLabel} artykułu"
+      }
+    }
+  ],
+  "help_searchResultsHeading": [
+    {
+      "declarations": [
+        "input count",
+        "input countLabel",
+        "input query",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "{countLabel} wynik dla „{query}”",
+        "countPlural=few": "{countLabel} wyniki dla „{query}”",
+        "countPlural=many": "{countLabel} wyników dla „{query}”",
+        "countPlural=*": "{countLabel} wyniku dla „{query}”"
+      }
+    }
+  ],
+  "help_searchEmptyTitle": "Brak artykułów pasujących do „{query}”",
+  "help_searchEmptyDescription": "Spróbuj użyć innych słów lub przejrzyj kategorie.",
+  "help_searchResetLabel": "Pokaż wszystkie kategorie",
+  "help_contactTitle": "Nadal potrzebujesz pomocy?",
+  "help_contactDescription": "Napisz do nas, a odpowiemy.",
+  "helpCategory_metaDescription": "Artykuły pomocy w kategorii {category} – {boardName}.",
+  "helpCategory_articlesLabel": "Artykuły w kategorii {category}",
+  "helpCategory_notFoundTitle": "Nie znaleziono kategorii",
+  "helpArticle_notFoundTitle": "Nie znaleziono artykułu",
+  "helpArticle_updatedText": "Zaktualizowano {date}",
+  "helpArticle_moreInCategoryTitle": "Więcej w kategorii {category}",
+  "helpArticle_relatedTitle": "Powiązane artykuły",
   "home_blogDescription": "Poradniki i wiedza o rekrutacji od naszego zespołu.",
   "home_blogHeading": "Z bloga",
   "home_candidateCtaButton": "Utwórz profil kandydata",
@@ -1411,6 +1578,7 @@
   "jobCard_aiRankedLabel": "Trafność",
   "jobCard_featuredLabel": "Wyróżniona",
   "jobCard_relatedSearchesTitle": "Powiązane wyszukiwania",
+  "jobCard_sortDistanceLabel": "Odległość",
   "jobCard_sortNewestLabel": "Data",
   "jobCard_sortSalaryHighLabel": "Wynagrodzenie: od najwyższego",
   "jobDetailHead_titleAtCompany": "{title} w firmie {company}",
@@ -1418,6 +1586,10 @@
   "jobDetail_additionalDetailsHeading": "Dodatkowe informacje",
   "jobDetail_breadcrumbAriaLabel": "Ścieżka nawigacji",
   "jobDetail_categoriesHeading": "Kategorie",
+  "jobDetail_companyJobsFallbackLink": "Wszystkie oferty tej firmy",
+  "jobDetail_companyJobsLink": "Wszystkie oferty firmy {company}",
+  "jobDetail_companySalariesFallbackLink": "Wynagrodzenia w tej firmie",
+  "jobDetail_companySalariesLink": "Wynagrodzenia w firmie {company}",
   "jobDetail_customFieldNoLabel": "Nie",
   "jobDetail_customFieldYesLabel": "Tak",
   "jobDetail_educationLabel": "Wykształcenie",
@@ -1460,7 +1632,6 @@
   "jobSearch_anyWorkplaceLabel": "Dowolny tryb pracy",
   "jobSearch_applyFiltersLabel": "Zastosuj filtry",
   "jobSearch_cancelLabel": "Anuluj",
-  "jobSearch_cappedCountLabel": "{count}+",
   "jobSearch_cappedResultsHint": "Wyświetlane wyniki od {from} do {to}. Dodaj filtry lub spróbuj bardziej szczegółowego wyszukiwania, aby znaleźć więcej.",
   "jobSearch_clearFiltersLabel": "Wyczyść",
   "jobSearch_contextualResultsHeading": "{heading} ({count})",
@@ -1553,6 +1724,7 @@
   ],
   "jobSearch_retryLabel": "Ponów",
   "jobSearch_searchButtonLabel": "Szukaj",
+  "jobSearch_browseLocationsLabel": "Przeglądaj oferty według lokalizacji",
   "jobSearch_selectedJobRegionLabel": "Wybrana oferta",
   "jobSearch_seniorityPlaceholder": "Dowolny poziom",
   "jobSearch_senioritySelectedCount": "Wybrano: {count}",
@@ -1572,6 +1744,22 @@
   "label_employmentTemporary": "Praca tymczasowa",
   "label_employmentVolunteer": "Wolontariat",
   "label_locationHybrid": "{place} (hybrydowo)",
+  "label_locationRemoteFirstAndMore": [
+    {
+      "declarations": [
+        "input first",
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "{first} + {count} inny",
+        "countPlural=few": "{first} + {count} inne",
+        "countPlural=many": "{first} + {count} innych",
+        "countPlural=*": "{first} + {count} innych"
+      }
+    }
+  ],
   "label_locationRemoteIn": "Zdalnie · {region}",
   "label_locationRemoteWorldwide": "Zdalnie (cały świat)",
   "label_remoteHybrid": "Hybrydowo",
@@ -1732,6 +1920,8 @@
   "searchRadius_withinOption": "W promieniu {distance}",
   "searchRadius_menuLabel": "Odległość",
   "searchRadius_triggerLabel": "Odległość: {distance}",
+  "searchRadius_distanceAway": "{distance} stąd",
+  "searchRadius_distanceUnderOneAway": "mniej niż {distance} stąd",
   "locationSkillPage_jobsHeading": "Oferty: {skill} — {place}",
   "locationSkillPage_jobsCountHeading": [
     {
@@ -1748,6 +1938,165 @@
         "countPlural=few": "Oferty: {skill} — {place} ({countLabel})",
         "countPlural=many": "Oferty: {skill} — {place} ({countLabel})",
         "countPlural=*": "Oferty: {skill} — {place} ({countLabel})"
+      }
+    }
+  ],
+  "workArrangementPage_remoteJobsHeading": "Oferty pracy zdalnej",
+  "workArrangementPage_remoteJobsCountHeading": [
+    {
+      "declarations": [
+        "input count",
+        "input countLabel",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "Oferty pracy zdalnej ({countLabel})",
+        "countPlural=few": "Oferty pracy zdalnej ({countLabel})",
+        "countPlural=many": "Oferty pracy zdalnej ({countLabel})",
+        "countPlural=*": "Oferty pracy zdalnej ({countLabel})"
+      }
+    }
+  ],
+  "workArrangementCategoryPage_remoteJobsHeading": "Oferty pracy zdalnej: {category}",
+  "workArrangementCategoryPage_remoteJobsCountHeading": [
+    {
+      "declarations": [
+        "input count",
+        "input countLabel",
+        "input category",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "Oferty pracy zdalnej: {category} ({countLabel})",
+        "countPlural=few": "Oferty pracy zdalnej: {category} ({countLabel})",
+        "countPlural=many": "Oferty pracy zdalnej: {category} ({countLabel})",
+        "countPlural=*": "Oferty pracy zdalnej: {category} ({countLabel})"
+      }
+    }
+  ],
+  "workArrangementSkillPage_remoteJobsHeading": "Oferty pracy zdalnej: {skill}",
+  "workArrangementSkillPage_remoteJobsCountHeading": [
+    {
+      "declarations": [
+        "input count",
+        "input countLabel",
+        "input skill",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "Oferty pracy zdalnej: {skill} ({countLabel})",
+        "countPlural=few": "Oferty pracy zdalnej: {skill} ({countLabel})",
+        "countPlural=many": "Oferty pracy zdalnej: {skill} ({countLabel})",
+        "countPlural=*": "Oferty pracy zdalnej: {skill} ({countLabel})"
+      }
+    }
+  ],
+  "workArrangementPage_hybridJobsHeading": "Oferty pracy hybrydowej",
+  "workArrangementPage_hybridJobsCountHeading": [
+    {
+      "declarations": [
+        "input count",
+        "input countLabel",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "Oferty pracy hybrydowej ({countLabel})",
+        "countPlural=few": "Oferty pracy hybrydowej ({countLabel})",
+        "countPlural=many": "Oferty pracy hybrydowej ({countLabel})",
+        "countPlural=*": "Oferty pracy hybrydowej ({countLabel})"
+      }
+    }
+  ],
+  "workArrangementCategoryPage_hybridJobsHeading": "Oferty pracy hybrydowej: {category}",
+  "workArrangementCategoryPage_hybridJobsCountHeading": [
+    {
+      "declarations": [
+        "input count",
+        "input countLabel",
+        "input category",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "Oferty pracy hybrydowej: {category} ({countLabel})",
+        "countPlural=few": "Oferty pracy hybrydowej: {category} ({countLabel})",
+        "countPlural=many": "Oferty pracy hybrydowej: {category} ({countLabel})",
+        "countPlural=*": "Oferty pracy hybrydowej: {category} ({countLabel})"
+      }
+    }
+  ],
+  "workArrangementSkillPage_hybridJobsHeading": "Oferty pracy hybrydowej: {skill}",
+  "workArrangementSkillPage_hybridJobsCountHeading": [
+    {
+      "declarations": [
+        "input count",
+        "input countLabel",
+        "input skill",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "Oferty pracy hybrydowej: {skill} ({countLabel})",
+        "countPlural=few": "Oferty pracy hybrydowej: {skill} ({countLabel})",
+        "countPlural=many": "Oferty pracy hybrydowej: {skill} ({countLabel})",
+        "countPlural=*": "Oferty pracy hybrydowej: {skill} ({countLabel})"
+      }
+    }
+  ],
+  "workArrangementPage_onSiteJobsHeading": "Oferty pracy stacjonarnej",
+  "workArrangementPage_onSiteJobsCountHeading": [
+    {
+      "declarations": [
+        "input count",
+        "input countLabel",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "Oferty pracy stacjonarnej ({countLabel})",
+        "countPlural=few": "Oferty pracy stacjonarnej ({countLabel})",
+        "countPlural=many": "Oferty pracy stacjonarnej ({countLabel})",
+        "countPlural=*": "Oferty pracy stacjonarnej ({countLabel})"
+      }
+    }
+  ],
+  "workArrangementCategoryPage_onSiteJobsHeading": "Oferty pracy stacjonarnej: {category}",
+  "workArrangementCategoryPage_onSiteJobsCountHeading": [
+    {
+      "declarations": [
+        "input count",
+        "input countLabel",
+        "input category",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "Oferty pracy stacjonarnej: {category} ({countLabel})",
+        "countPlural=few": "Oferty pracy stacjonarnej: {category} ({countLabel})",
+        "countPlural=many": "Oferty pracy stacjonarnej: {category} ({countLabel})",
+        "countPlural=*": "Oferty pracy stacjonarnej: {category} ({countLabel})"
+      }
+    }
+  ],
+  "workArrangementSkillPage_onSiteJobsHeading": "Oferty pracy stacjonarnej: {skill}",
+  "workArrangementSkillPage_onSiteJobsCountHeading": [
+    {
+      "declarations": [
+        "input count",
+        "input countLabel",
+        "input skill",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "Oferty pracy stacjonarnej: {skill} ({countLabel})",
+        "countPlural=few": "Oferty pracy stacjonarnej: {skill} ({countLabel})",
+        "countPlural=many": "Oferty pracy stacjonarnej: {skill} ({countLabel})",
+        "countPlural=*": "Oferty pracy stacjonarnej: {skill} ({countLabel})"
       }
     }
   ],
@@ -1857,6 +2206,7 @@
   "memberships_connectCompanyText": "Najpierw połącz zatwierdzoną firmę. Otwórz panel pracodawcy, aby ją dodać.",
   "memberships_contactCtaFallback": "Skontaktuj się",
   "memberships_contactPriceFallback": "Wycena indywidualna",
+  "memberships_continueToPostLabel": "Przejdź do swojego ogłoszenia o pracę",
   "memberships_joinDashboardText": "Członkostwa przyznaje zespół portalu. Otwórz panel pracodawcy, aby kontynuować.",
   "memberships_joinLabel": "Dołącz",
   "memberships_loadMoreLabel": "Pokaż więcej członków",
@@ -1966,6 +2316,11 @@
   "collectionField_searchPlaceholder": "Wyszukaj, aby dodać…",
   "collectionField_maxSelectionsText": "Wybierz maksymalnie {count}.",
   "collectionField_unavailableEntryLabel": "Niedostępna pozycja",
+  "customField_privateNote": "Widzisz to tylko ty i zespół serwisu.",
+  "collectionField_entryLegend": "Pozycja {number}",
+  "collectionField_addEntryLabel": "Dodaj kolejną",
+  "collectionField_removeEntryLabel": "Usuń",
+  "collectionField_removeEntryAriaLabel": "Usuń pozycję {number}",
   "planComposed_featuredListing": "Wyróżniona oferta na {days} dni",
   "planComposed_featuredName": "Wyróżniona oferta",
   "planComposed_maxActiveJobs": "Do {count} aktywnych ofert",
@@ -2021,9 +2376,12 @@
   "postCheckout_canceledTitle": "Płatność anulowana",
   "postCheckout_successBody": "Twoje ogłoszenie jest publikowane i za chwilę pojawi się na tablicy. Potwierdzenie wyślemy na Twój adres e-mail.",
   "postCheckout_successTitle": "Płatność otrzymana",
+  "postGate_alreadyMemberText": "Masz już członkostwo?",
   "postGate_becomeMemberLabel": "Zostań członkiem",
   "postGate_bodyText": "Publikowanie na tym portalu jest dostępne tylko dla członków.",
   "postGate_contactText": "Potrzebujesz dostępu? Napisz na {email}.",
+  "postGate_joinHeading": "Zostań członkiem, aby publikować oferty",
+  "postGate_joinText": "Publikowanie w serwisie {boardName} jest dostępne tylko dla członków. Wybierz członkostwo, aby zacząć publikować.",
   "postGate_postAsCompanyLabel": "Opublikuj z panelu swojej firmy",
   "postGate_signInLabel": "Zaloguj się",
   "postJob_applicationUrlLabel": "Adres URL aplikowania",
@@ -2049,6 +2407,8 @@
   "postJob_logoPreviewAlt": "Podgląd logo firmy",
   "postJob_noPlansBody": "Publikowanie jest teraz niedostępne. Spróbuj ponownie później.",
   "postJob_noPlansTitle": "Brak dostępnych planów publikacji ofert.",
+  "postJob_notTakingPostsText": "Tutaj nie można jeszcze publikować ofert.",
+  "postJob_contactBoardLabel": "Skontaktuj się z {board}",
   "postJob_officeLocationsLabel": "Lokalizacja",
   "postJob_officeLocationsPlaceholder": "Dodaj miasto…",
   "postJob_officeLocationsRemoteHelperText": "Opcjonalne dla pracy zdalnej — dodaj miasta, w których jest biuro.",
@@ -2180,6 +2540,7 @@
   "profileForm_searchStatusLabel": "Status poszukiwania pracy",
   "profileForm_searchStatusNotLooking": "Nie szukam",
   "profileForm_searchStatusOpenToOffers": "Rozważam oferty",
+  "profileForm_searchStatusDescription": "Przy statusie „Aktywnie szukam” lub „Rozważam oferty” zalogowani pracodawcy widzą przybliżony czas Twojej ostatniej aktywności.",
   "profileForm_visibilityHidden": "Ukryty",
   "profileForm_visibilityLabel": "Widoczność profilu",
   "profileForm_visibilityLoggedInOnly": "Tylko zalogowani użytkownicy",
@@ -2259,6 +2620,7 @@
   "salaryDetail_placeMetaDescriptionWithData": "Wynagrodzenia: {place} — {range}/rok. Liczba ofert: {jobCount}.",
   "salaryDetail_relatedSkills": "Powiązane umiejętności",
   "salaryDetail_relatedTitles": "Powiązane stanowiska",
+  "salaryDetail_roleJobsLink": "Zobacz oferty: {title}",
   "salaryDetail_seeAllLocationsLabel": "Zobacz wszystkie lokalizacje",
   "salaryDetail_seeAllSkillsInPlaceLabel": "Zobacz wszystkie umiejętności: {place}",
   "salaryDetail_seeAllTitlesInPlaceLabel": "Zobacz wszystkie stanowiska: {place}",
@@ -2361,7 +2723,10 @@
   "salaryHub_locationsMetaTitle": "Wynagrodzenia według lokalizacji",
   "salaryHub_metaDescription": "Poznaj dane o wynagrodzeniach według firmy, stanowiska, umiejętności i lokalizacji na {boardName}.",
   "salaryHub_metaTitle": "Wynagrodzenia",
-  "salaryHub_seeAllLabel": "Zobacz wszystko →",
+  "salaryHub_seeAllCompaniesLabel": "Wszystkie wynagrodzenia według firm",
+  "salaryHub_seeAllLocationsLabel": "Wszystkie wynagrodzenia według lokalizacji",
+  "salaryHub_seeAllSkillsLabel": "Wszystkie wynagrodzenia według umiejętności",
+  "salaryHub_seeAllTitlesLabel": "Wszystkie wynagrodzenia według stanowisk",
   "salaryHub_skillsEmptyTitle": "Brak danych o wynagrodzeniach według umiejętności",
   "salaryHub_skillsHeading": "Wynagrodzenia według umiejętności",
   "salaryHub_skillsMetaDescription": "Średnie wynagrodzenia według umiejętności na {boardName}.",
@@ -2417,14 +2782,17 @@
   "settings_backToAccountLabel": "Wróć do konta",
   "settings_channelApplicationUpdate": "aktualizacje aplikacji",
   "settings_channelMessage": "wiadomości",
+  "settings_channelRecommendedJobs": "dopasowane oferty",
   "settings_emailNotificationsText": "Powiadomienia e-mail",
-  "settings_goToAccountLabel": "Przejdź do konta",
   "settings_linkExpiredBody": "Ten link rezygnacji jest nieprawidłowy lub wygasł. Zaloguj się, aby zarządzać preferencjami e-mail.",
   "settings_linkExpiredHeading": "Link wygasł",
-  "settings_signInLabel": "Zaloguj się",
+  "settings_allEmailSettingsLink": "Zaloguj się, aby zarządzać wszystkimi ustawieniami e-mail",
+  "settings_unsubscribeBody": "To wyłączy tylko powiadomienia: {channel}. Pozostałe e-maile od {board} się nie zmienią.",
+  "settings_unsubscribeTitle": "Wyłącz powiadomienia: {channel} od {board}",
   "settings_title": "Ustawienia",
   "settings_unsubscribedBody": "Nie będziesz już otrzymywać powiadomień: {channel}. Możesz je włączyć ponownie w ustawieniach konta.",
   "settings_unsubscribedHeading": "Zrezygnowano z subskrypcji",
+  "settings_unsubscribeCta": "Zrezygnuj z powiadomień: {channel}",
   "siteFooter_cavunoLabel": "Cavuno",
   "siteHeader_accountLabel": "Konto",
   "siteHeader_addNewCompanyLabel": "Dodaj nową firmę",
@@ -2455,14 +2823,23 @@
     }
   ],
   "skillPage_notFoundText": "Nie znaleziono umiejętności.",
-  "skillsSection_addLabel": "Dodaj umiejętność",
-  "skillsSection_addSkillLabel": "Umiejętność",
+  "interestedRolesSection_addLabel": "Dodaj stanowiska",
+  "interestedRolesSection_description": "Na ich podstawie dobieramy dopasowane oferty.",
+  "interestedRolesSection_heading": "Interesujące stanowiska",
+  "interestedRolesSection_inputPlaceholder": "Wpisz stanowisko i naciśnij Enter",
+  "interestedRolesSection_removeRoleAriaLabel": "Usuń: {role}",
+  "interestedRolesSection_tooLongError": "Każde stanowisko może mieć maksymalnie {max} znaków",
+  "interestedRolesSection_tooManyError": "Maksymalnie {max} stanowisk",
+  "skillsSection_addLabel": "Dodaj umiejętności",
   "skillsSection_cancelLabel": "Anuluj",
-  "skillsSection_emptyText": "Nie dodano jeszcze umiejętności.",
+  "skillsSection_description": "Pracodawcy wyszukują po nich, a dopasowane oferty też je uwzględniają.",
+  "skillsSection_editLabel": "Edytuj",
   "skillsSection_heading": "Umiejętności",
+  "skillsSection_inputPlaceholder": "Wpisz umiejętność i naciśnij Enter",
   "skillsSection_removeSkillAriaLabel": "Usuń: {skill}",
   "skillsSection_saveLabel": "Zapisz",
   "skillsSection_savingLabel": "Zapisywanie…",
+  "skillsSection_tooManyError": "Maksymalnie {max} umiejętności",
   "talentDirectory_candidateFallbackLabel": "Kandydat",
   "talentDirectory_emptyText": "Brak kandydatów.",
   "talentDirectory_loadMoreLabel": "Wczytaj więcej",
@@ -2476,52 +2853,155 @@
   "talentDirectory_searchPlaceholder": "Szukaj kandydatów…",
   "talentDirectory_signInLabel": "Zaloguj się",
   "talentDirectory_title": "Kandydaci",
-  "talentFilters_anyRelocateOption": "Any relocation",
-  "talentFilters_anyStatusOption": "Any status",
-  "talentFilters_applyLabel": "Apply filters",
-  "talentFilters_filterSheetDescription": "Refine candidate results by status and relocation.",
+  "talentLocationsIndex_emptyText": "Brak lokalizacji.",
+  "talentLocationsIndex_heading": "Kandydaci według lokalizacji",
+  "talentLocationPage_heading": "Kandydaci: {place}",
+  "talentLocationPage_countHeading": [
+    {
+      "declarations": [
+        "input count",
+        "input countLabel",
+        "input place",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "Kandydaci: {place} ({countLabel})",
+        "countPlural=few": "Kandydaci: {place} ({countLabel})",
+        "countPlural=many": "Kandydaci: {place} ({countLabel})",
+        "countPlural=*": "Kandydaci: {place} ({countLabel})"
+      }
+    }
+  ],
+  "talentFilters_anyRelocateOption": "Dowolna gotowość do przeprowadzki",
+  "talentFilters_anyStatusOption": "Dowolny status",
+  "talentFilters_applyLabel": "Zastosuj filtry",
+  "talentFilters_filterSheetDescription": "Zawęź listę kandydatów według statusu i gotowości do przeprowadzki.",
   "talentFilters_filterSheetDescriptionWithCustomFields": "Zawęź listę kandydatów według statusu, gotowości do przeprowadzki i innych kryteriów.",
-  "talentFilters_interestedRoleLabel": "Interested role",
-  "talentFilters_languagesLabel": "Languages",
-  "talentFilters_permitCountryLabel": "Work authorization",
-  "talentFilters_placeLabel": "Location",
-  "talentFilters_placePlaceholder": "City or place slug",
-  "talentFilters_queryLabel": "Search",
-  "talentFilters_queryPlaceholder": "Name or headline",
-  "talentFilters_relocateLabel": "Open to relocate",
-  "talentFilters_relocateNo": "Won't relocate",
-  "talentFilters_relocateYes": "Will relocate",
-  "talentFilters_seniorityLabel": "Seniority",
-  "talentFilters_skillLabel": "Skill",
-  "talentFilters_sortBestMatch": "Best Match",
-  "talentFilters_sortLabel": "Sort",
-  "talentFilters_sortNewest": "Newest",
-  "talentFilters_statusActive": "Actively looking",
-  "talentFilters_statusLabel": "Job search status",
-  "talentFilters_statusOpen": "Open to offers",
-  "talentLists_allCandidates": "All candidates",
-  "talentLists_createDescription": "Save this search, or start from a job.",
-  "talentLists_createSubmit": "Create saved search",
-  "talentLists_createTitle": "Create saved search",
-  "talentLists_jobLabel": "Job",
-  "talentLists_jobRequired": "Choose a job.",
-  "talentLists_kindBlank": "Current filters",
-  "talentLists_kindJob": "A job",
-  "talentLists_kindLabel": "Start from",
-  "talentLists_linkJobEmpty": "Link to a job",
-  "talentLists_linkJobNone": "Not linked",
-  "talentLists_listsHeading": "Lists",
-  "talentLists_nameLabel": "Name",
-  "talentLists_namePlaceholder": "Berlin engineers…",
-  "talentLists_nameRequired": "Enter a name.",
-  "talentLists_newList": "New saved search…",
-  "talentLists_sourcedHeading": "Sourced",
-  "talentLists_triggerLabel": "Saved searches",
+  "talentFilters_interestedRoleLabel": "Interesujące stanowisko",
+  "talentFilters_languagesLabel": "Języki",
+  "talentFilters_permitCountryLabel": "Pozwolenie na pracę",
+  "talentFilters_placeLabel": "Lokalizacja",
+  "talentFilters_placePlaceholder": "Miasto lub identyfikator miejsca",
+  "talentFilters_queryLabel": "Szukaj",
+  "talentFilters_queryPlaceholder": "Imię i nazwisko lub nagłówek",
+  "talentFilters_relocateLabel": "Gotowość do przeprowadzki",
+  "talentFilters_relocateNo": "Bez przeprowadzki",
+  "talentFilters_relocateYes": "Gotowi do przeprowadzki",
+  "talentFilters_seniorityLabel": "Poziom doświadczenia",
+  "talentFilters_skillLabel": "Umiejętność",
+  "talentFilters_sortBestMatch": "Najlepsze dopasowanie",
+  "talentFilters_sortDistance": "Odległość",
+  "talentFilters_sortLabel": "Sortuj",
+  "talentFilters_sortNewest": "Najnowsze",
+  "talentFilters_statusActive": "Aktywnie szuka pracy",
+  "talentFilters_statusLabel": "Status poszukiwań",
+  "talentFilters_statusOpen": "Otwarty na oferty",
+  "talentLists_allCandidates": "Wszyscy kandydaci",
+  "talentLists_createDescription": "Zapisz to wyszukiwanie albo zacznij od oferty.",
+  "talentLists_createSubmit": "Utwórz zapisane wyszukiwanie",
+  "talentLists_createTitle": "Utwórz zapisane wyszukiwanie",
+  "talentLists_jobLabel": "Oferta",
+  "talentLists_jobRequired": "Wybierz ofertę.",
+  "talentLists_kindBlank": "Bieżące filtry",
+  "talentLists_kindJob": "Oferta",
+  "talentLists_kindLabel": "Punkt wyjścia",
+  "talentLists_linkJobEmpty": "Powiąż z ofertą",
+  "talentLists_linkJobNone": "Niepowiązane",
+  "talentLists_linkJobHint": "Wszystkie zapisane tu osoby trafiają na krótką listę tej oferty.",
+  "talentLists_linkedToast": "Wszystkie zapisane tu osoby trafiają na krótką listę oferty {job}.",
+  "talentLists_listsHeading": "Listy",
+  "talentLists_nameLabel": "Nazwa",
+  "talentLists_namePlaceholder": "Inżynierowie z Berlina…",
+  "talentLists_nameRequired": "Wpisz nazwę.",
+  "talentLists_newList": "Nowe zapisane wyszukiwanie…",
+  "talentLists_sourcedHeading": "Pozyskani kandydaci",
+  "talentLists_triggerLabel": "Zapisane wyszukiwania",
   "talentMessage_description": "Przedstaw się i wyjaśnij, dlaczego się kontaktujesz.",
+  "talentMessage_freeTrialBody": [
+    {
+      "declarations": [
+        "input count",
+        "input countLabel",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "To Twoja ostatnia bezpłatna rozmowa.",
+        "countPlural=few": "Rozpoczynasz jedną z Twoich {countLabel} bezpłatnych rozmów.",
+        "countPlural=many": "Rozpoczynasz jedną z Twoich {countLabel} bezpłatnych rozmów.",
+        "countPlural=*": "Rozpoczynasz jedną z Twoich {countLabel} bezpłatnych rozmów."
+      }
+    }
+  ],
   "talentMessage_title": "Napisz do: {name}",
-  "talentSave_jobLabel": "Shortlist for",
-  "talentSave_saveLabel": "Shortlist",
-  "talentSave_savedLabel": "Shortlisted",
+  "talentSave_jobLabel": "Dodaj do krótkiej listy oferty",
+  "talentSave_saveLabel": "Zapisz",
+  "talentSave_savedLabel": "Zapisano",
+  "talentSave_shortlistLabel": "Dodaj do krótkiej listy",
+  "talentSave_shortlistedLabel": "Na krótkiej liście",
+  "talentSave_membershipsError": "Nie udało się wczytać zapisanych wyszukiwań tej osoby. Zamknij i otwórz ponownie, aby spróbować jeszcze raz.",
+  "talentSave_listsLabel": "Zapisz w",
+  "talentSaved_showLabel": "Pokaż",
+  "talentSaved_allCandidatesOption": "Wszyscy kandydaci",
+  "talentSaved_savedOption": [
+    {
+      "declarations": [
+        "input count",
+        "input countLabel",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "{countLabel} zapisany",
+        "countPlural=few": "{countLabel} zapisanych",
+        "countPlural=many": "{countLabel} zapisanych",
+        "countPlural=*": "{countLabel} zapisanych"
+      }
+    }
+  ],
+  "talentSaved_savedCountOption": [
+    {
+      "declarations": [
+        "input count",
+        "input countLabel",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "{countLabel} zapisany",
+        "countPlural=few": "{countLabel} zapisanych",
+        "countPlural=many": "{countLabel} zapisanych",
+        "countPlural=*": "{countLabel} zapisanych"
+      }
+    }
+  ],
+  "talentSaved_stageLabel": "Etap",
+  "talentSaved_anyStageOption": "Dowolny etap",
+  "talentSaved_emptyTitle": "Nikt nie został jeszcze zapisany",
+  "talentSaved_emptyText": "Zapisuj kandydatów w tym wyszukiwaniu za pomocą zakładki na ich karcie.",
+  "talentSaved_noMatchTitle": "Brak pasujących zapisanych osób",
+  "talentSaved_noMatchText": "Żadna z zapisanych tu osób nie pasuje do tych filtrów.",
+  "talentSaved_showAllAction": "Pokaż wszystkie zapisane osoby",
+  "talentSaved_loadingLabel": "Wczytywanie zapisanych osób…",
+  "talentSaved_errorText": "Nie udało się wczytać zapisanych tu osób. Spróbuj ponownie.",
+  "talentSaved_hiddenByFilters": [
+    {
+      "declarations": [
+        "input hidden",
+        "input hiddenLabel",
+        "local hiddenPlural = hidden: plural"
+      ],
+      "selectors": ["hiddenPlural"],
+      "match": {
+        "hiddenPlural=one": "{hiddenLabel} zapisana osoba jest ukryta przez te filtry.",
+        "hiddenPlural=few": "{hiddenLabel} zapisane osoby są ukryte przez te filtry.",
+        "hiddenPlural=many": "{hiddenLabel} zapisanych osób jest ukrytych przez te filtry.",
+        "hiddenPlural=*": "{hiddenLabel} zapisanej osoby jest ukryte przez te filtry."
+      }
+    }
+  ],
+  "talentSearch_browseLocationsLabel": "Przeglądaj talenty według lokalizacji",
   "talentSearch_detailErrorTitle": "Nie udało się wczytać profilu",
   "talentSearch_detailLoadingLabel": "Wczytywanie szczegółów profilu…",
   "talentSearch_employmentApprenticeship": "Praktyka zawodowa",
@@ -2587,6 +3067,82 @@
       }
     }
   ],
+  "talentSearchRadius_exactScope": [
+    {
+      "declarations": [
+        "input from",
+        "input to",
+        "input count",
+        "input countLabel",
+        "input exactPlace",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "Wyświetlanie {countLabel} kandydata {exactPlace}",
+        "countPlural=*": "Wyświetlanie kandydatów {from}–{to} {exactPlace}"
+      }
+    }
+  ],
+  "talentSearchRadius_exactScopeLast": [
+    {
+      "declarations": [
+        "input to",
+        "input count",
+        "input countLabel",
+        "input exactPlace",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "Wyświetlanie {to} z {countLabel} kandydata {exactPlace}",
+        "countPlural=few": "Wyświetlanie {to} z {countLabel} kandydatów {exactPlace}",
+        "countPlural=many": "Wyświetlanie {to} z {countLabel} kandydatów {exactPlace}",
+        "countPlural=*": "Wyświetlanie {to} z {countLabel} kandydata {exactPlace}"
+      }
+    }
+  ],
+  "talentSearchRadius_exactScopeUncounted": "Wyświetlani kandydaci {exactPlace}",
+  "talentSearchRadius_exactEmpty": "Brak kandydatów {exactPlace}",
+  "talentSearchRadius_withinScope": [
+    {
+      "declarations": [
+        "input from",
+        "input to",
+        "input count",
+        "input countLabel",
+        "input distance",
+        "input place",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "Wyświetlanie {countLabel} kandydata w promieniu {distance} od {place}",
+        "countPlural=*": "Wyświetlanie kandydatów {from}–{to} w promieniu {distance} od {place}"
+      }
+    }
+  ],
+  "talentSearchRadius_withinScopeLast": [
+    {
+      "declarations": [
+        "input to",
+        "input count",
+        "input countLabel",
+        "input distance",
+        "input place",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "Wyświetlanie {to} z {countLabel} kandydata w promieniu {distance} od {place}",
+        "countPlural=few": "Wyświetlanie {to} z {countLabel} kandydatów w promieniu {distance} od {place}",
+        "countPlural=many": "Wyświetlanie {to} z {countLabel} kandydatów w promieniu {distance} od {place}",
+        "countPlural=*": "Wyświetlanie {to} z {countLabel} kandydata w promieniu {distance} od {place}"
+      }
+    }
+  ],
+  "talentSearchRadius_withinScopeUncounted": "Wyświetlani kandydaci w promieniu {distance} od {place}",
+  "talentSearchRadius_withinEmpty": "Brak kandydatów w promieniu {distance} od {place}",
   "talentSearch_retryLabel": "Ponów",
   "talentSearch_selectedProfileRegionLabel": "Wybrany profil",
   "talentSearch_skillLabel": "Umiejętność",
@@ -2594,8 +3150,16 @@
   "talentSearch_statusActivelyLooking": "Aktywnie szuka",
   "talentSearch_statusNotLooking": "Nie szuka",
   "talentSearch_statusOpenToOffers": "Rozważa oferty",
+  "talentSearch_lastActiveToday": "Ostatnia aktywność: dziś",
+  "talentSearch_lastActiveThisWeek": "Ostatnia aktywność: w tym tygodniu",
+  "talentSearch_lastActiveThisMonth": "Ostatnia aktywność: w tym miesiącu",
+  "talentSearch_lastActiveLast3Months": "Ostatnia aktywność: w ciągu ostatnich 3 miesięcy",
+  "talentSearch_lastActiveOver3Months": "Ostatnia aktywność: ponad 3 miesiące temu",
   "talentSearch_upgradeToMessageLabel": "Rozszerz plan, aby napisać wiadomość",
   "talentSearch_viewProfileLabel": "Zobacz profil",
+  "talentUnlock_chooseCompanyBody": "Wybierz firmę, której dostępu do kandydatów chcesz użyć.",
+  "talentUnlock_chooseCompanyLabel": "Wybierz firmę",
+  "talentUnlock_companyLabel": "Firma",
   "talentUnlock_confirmAction": "Odblokuj profil",
   "talentUnlock_confirmBody": "Wykorzystasz jedno odblokowanie profilu z planu dostępu do kandydatów Twojej firmy.",
   "talentUnlock_confirmTitle": "Odblokować ten profil?",
@@ -2612,6 +3176,22 @@
         "countPlural=few": "Pozostały Ci {countLabel} odblokowania.",
         "countPlural=many": "Pozostało Ci {countLabel} odblokowań.",
         "countPlural=*": "Pozostało Ci {countLabel} odblokowania."
+      }
+    }
+  ],
+  "talentUnlock_freeTrialBody": [
+    {
+      "declarations": [
+        "input count",
+        "input countLabel",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "To Twoje ostatnie bezpłatne odblokowanie profilu.",
+        "countPlural=few": "To jedno z Twoich {countLabel} bezpłatnych odblokowań profilu.",
+        "countPlural=many": "To jedno z Twoich {countLabel} bezpłatnych odblokowań profilu.",
+        "countPlural=*": "To jedno z Twoich {countLabel} bezpłatnych odblokowań profilu."
       }
     }
   ],
@@ -2648,5 +3228,547 @@
   "ui_sidebarDescription": "Wyświetla panel boczny na urządzeniach mobilnych.",
   "ui_sidebarTitle": "Panel boczny",
   "ui_sidebarToggleLabel": "Pokaż lub ukryj panel boczny",
-  "candidatePaywallLock_includedLabel": "W ramach tego planu"
+  "candidatePaywallLock_includedLabel": "W ramach tego planu",
+  "authLinkConfirm_title": "Potwierdź logowanie",
+  "authLinkConfirm_body": "Kontynuuj tylko wtedy, gdy prosisz o ten link logowania. Kontynuowanie może zmienić konto, na którym jesteś zalogowany.",
+  "authLinkConfirm_continueLabel": "Kontynuuj logowanie",
+  "authLinkConfirm_pendingLabel": "Logowanie…",
+  "settingsEmail_editPendingLabel": "Zmień lub wyślij potwierdzenie ponownie",
+  "threadView_loadMoreMessagesLabel": "Wczytaj więcej wiadomości",
+  "checkout_loadErrorText": "Nie udało się wczytać płatności. Spróbuj ponownie.",
+  "checkout_processingText": "Twoja płatność jest przetwarzana. Dostęp zostanie aktywowany po jej potwierdzeniu.",
+  "checkout_failedText": "Twoja płatność nie powiodła się. Wybierz plan, aby spróbować ponownie.",
+  "checkout_incompleteText": "Płatność nie została zakończona. Wróć do planów i spróbuj ponownie.",
+  "checkout_pendingTitle": "Dostęp nie został jeszcze potwierdzony",
+  "checkout_pendingText": "Dostęp nie został jeszcze potwierdzony. Sprawdź ponownie za chwilę.",
+  "nav_products": "Produkty",
+  "accountShell_purchasesNav": "Zakupy",
+  "boardError_productSoldOutText": "Ten produkt jest wyprzedany.",
+  "boardError_productEmailInvalidText": "Wpisz poprawny adres e-mail.",
+  "boardError_productEmailBlockedText": "Tego adresu e-mail nie można użyć do tego zakupu.",
+  "boardError_productAmountBelowMinimumText": "Kwota jest niższa niż cena minimalna.",
+  "boardError_productAmountInvalidText": "Wpisz kwotę, na przykład 12 lub 12,50.",
+  "boardError_productAnswersInvalidText": "Sprawdź odpowiedzi na powyższe pytania.",
+  "boardError_purchaseEmailMismatchText": "To nie jest adres e-mail użyty przy zakupie.",
+  "boardError_purchaseFilePreparingText": "Twoja kopia jest jeszcze przygotowywana. Wyślemy e-mail, gdy będzie gotowa.",
+  "boardError_purchaseDownloadLimitText": "Nie masz już pobrań tego pliku. Skontaktuj się z serwisem, aby je odnowić.",
+  "boardError_purchaseReviewInvalidText": "Wybierz od 1 do 5 gwiazdek.",
+  "boardError_purchaseDownloadAllText": "Tych plików nie można pobrać razem. Pobierz każdy plik osobno.",
+  "boardError_purchaseRefundedText": "Ten zakup został zwrócony.",
+  "products_metaTitle": "Produkty",
+  "products_metaDescription": "Poradniki, szablony i raporty od {boardName}.",
+  "productSearchBar_placeholderText": "Szukaj produktów…",
+  "products_priceFilterLabel": "Cena",
+  "products_anyPriceLabel": "Dowolna cena",
+  "products_freePriceLabel": "Za darmo",
+  "products_paidPriceLabel": "Płatne",
+  "products_sortLabel": "Sortuj",
+  "products_sortFeaturedLabel": "Polecane",
+  "products_sortNewestLabel": "Najnowsze",
+  "products_sortRatingLabel": "Najwyżej oceniane",
+  "products_sortPriceLabel": "Cena: od najniższej",
+  "products_resultsRegionLabel": "Produkty",
+  "products_emptyText": "Nie ma jeszcze produktów. Zajrzyj wkrótce.",
+  "products_noMatchText": "Brak pasujących produktów. Spróbuj innych słów lub wyczyść filtry.",
+  "product_metaDescription": "{productName} od {boardName}.",
+  "product_priceFree": "Za darmo",
+  "product_pricePayWhatYouWant": "{minimum}+",
+  "product_payWhatYouWantHint": "Zapłać, ile chcesz",
+  "product_ratingShort": "{rating} ({count})",
+  "product_soldOutLabel": "Wyprzedane",
+  "product_detailYes": "Tak",
+  "product_detailNo": "Nie",
+  "product_youBoughtThisText": "Masz już ten produkt",
+  "product_openDownloadPageAction": "Otwórz stronę pobierania",
+  "product_buyAgainAction": "Kup ponownie",
+  "product_linkTypeLabel": "Link",
+  "product_buyAction": "Kup teraz",
+  "product_getFreeAction": "Pobierz za darmo",
+  "product_alreadyBoughtText": "Już kupione?",
+  "product_getDownloadLinkAction": "Odbierz link do pobrania",
+  "product_shareAction": "Udostępnij",
+  "product_youGetHeading": "Otrzymasz",
+  "product_pagesLabel": "Strony",
+  "product_filesLabel": "Pliki",
+  "product_refundPolicyLabel": "Zasady zwrotów:",
+  "product_purchaseRegionLabel": "Kup ten produkt",
+  "product_galleryLabel": "Zdjęcia produktu",
+  "product_showImageLabel": "Pokaż zdjęcie {index}",
+  "product_reviewsHeading": "Opinie",
+  "product_noReviewsText": "Brak opinii.",
+  "product_verifiedBuyerLabel": "Zweryfikowany kupujący",
+  "product_anonymousBuyerLabel": "Kupujący",
+  "product_operatorReplyLabel": "Odpowiedź serwisu:",
+  "product_showAllReviewsAction": "Pokaż więcej opinii",
+  "product_freeStepTitle": "Gdzie mamy to wysłać?",
+  "product_paidStepTitle": "Zanim zapłacisz",
+  "product_emailLabel": "E-mail",
+  "product_emailForDownloadLabel": "E-mail na link do pobrania",
+  "product_emailSuggestionText": "Czy chodziło o {email}?",
+  "product_amountLabel": "Twoja cena",
+  "product_amountHelpText": "Zapłać {minimum} lub więcej.",
+  "product_amountBelowMinimumText": "Minimalna kwota to {minimum}.",
+  "product_choosePlaceholder": "Wybierz…",
+  "product_answerRequiredText": "Odpowiedz na to pytanie, aby kontynuować.",
+  "product_checkboxRequiredText": "Zaznacz to pole, aby kontynuować.",
+  "product_requiredLabel": "(wymagane)",
+  "product_sendFilesAction": "Wyślij mi pliki",
+  "product_continueToPaymentAction": "Przejdź do płatności",
+  "product_checkoutDialogDescription": "{productName} · {price}",
+  "product_completePurchaseTitle": "Dokończ zakup",
+  "product_backToProductAction": "Wróć do produktu",
+  "product_confirmingTitle": "Potwierdzamy płatność…",
+  "product_confirmingText": "Zwykle trwa to kilka sekund. Potem otworzą się Twoje pliki.",
+  "product_paymentPendingText": "Płatność jeszcze nie dotarła. Wyślemy link do pobrania, gdy tylko się pojawi.",
+  "product_accessRemovedText": "Dostęp do tego zakupu został cofnięty. Skontaktuj się z serwisem, jeśli to pomyłka.",
+  "product_notFoundTitle": "Nie znaleziono produktu",
+  "product_notFoundText": "Ten produkt nie jest już dostępny.",
+  "product_previousImageLabel": "Poprzedni obraz",
+  "product_nextImageLabel": "Następny obraz",
+  "product_imagePositionText": "Obraz {index} z {count}",
+  "product_ratingDistributionLabel": "Rozkład ocen",
+  "purchaseResend_title": "Odbierz link do pobrania",
+  "purchaseResend_description": "Wpisz adres e-mail użyty przy zakupie, a wyślemy link ponownie.",
+  "purchaseResend_submitAction": "Wyślij mi link",
+  "purchaseResend_sentText": "Jeśli zakup był na ten adres, link jest w drodze. Sprawdź skrzynkę.",
+  "purchase_metaTitle": "Twoje pobieranie",
+  "purchase_completeLabel": "Zakup zakończony",
+  "purchase_claimedLabel": "Jest Twój",
+  "purchase_emailedText": "Wysłaliśmy tę stronę na {email}, więc możesz wrócić w każdej chwili.",
+  "purchase_filesHeading": "Twoje pliki",
+  "purchase_downloadAllAction": "Pobierz wszystko",
+  "purchase_downloadAction": "Pobierz",
+  "purchase_openAction": "Otwórz",
+  "purchase_opensInText": "Otwiera się w {host}",
+  "purchase_stampedLabel": "Oznaczony dla Ciebie",
+  "purchase_preparingLabel": "Przygotowujemy Twoją kopię…",
+  "purchase_preparingNote": "Twój PDF jest oznaczany Twoim adresem e-mail. Wyślemy wiadomość, gdy będzie gotowy, zwykle w ciągu minuty.",
+  "purchase_limitReachedLabel": "Brak pobrań",
+  "purchase_orderRegionLabel": "Twoje zamówienie",
+  "purchase_orderHeading": "Zamówienie",
+  "purchase_offerHeading": "Może ci się też spodobać",
+  "purchase_offerCardEndsInDays": "Oferta kończy się za {days} d {hours} godz.",
+  "purchase_offerCardEndsInHours": "Oferta kończy się za {hours} godz. {minutes} min",
+  "purchase_offerJustForYou": "Oferta tylko dla Ciebie",
+  "purchase_offerUsualPrice": "Zwykła cena: {price}",
+  "purchase_offerBuyAction": "Kup za {price}",
+  "purchase_offerViewAction": "Zobacz produkt",
+  "purchase_offerDiscountBadge": "{percent}% zniżki dla Ciebie",
+  "purchase_offerEndsInDays": "Zniżka kończy się za {days} d {hours} godz.",
+  "purchase_offerEndsInHours": "Zniżka kończy się za {hours} godz. {minutes} min",
+  "boardError_productOfferInvalidText": "Ta oferta nie jest już dostępna. Nadal możesz kupić w zwykłej cenie.",
+  "purchase_paidOnLabel": "Zapłacono {date}",
+  "purchase_claimedOnLabel": "Odebrano {date}",
+  "purchase_viewReceiptAction": "Zobacz potwierdzenie",
+  "purchase_resendAction": "Wyślij mi ten link ponownie",
+  "purchase_resentText": "Wysłano na {email}.",
+  "purchase_createAccountText": "Załóż konto, aby mieć wszystkie zakupy w jednym miejscu.",
+  "purchase_createAccountAction": "Załóż konto",
+  "purchase_libraryAction": "Wszystkie zakupy",
+  "purchase_rateHeading": "Oceń ten produkt",
+  "purchase_yourReviewHeading": "Twoja opinia",
+  "purchase_ratingLabel": "Ocena",
+  "purchase_reviewCommentLabel": "Opinia",
+  "purchase_reviewCommentPlaceholder": "Jak Ci się podobało? (opcjonalnie)",
+  "purchase_reviewNameLabel": "Imię widoczne przy opinii",
+  "purchase_reviewNameHelp": "Opcjonalne. Zostaw puste, aby opublikować bez imienia.",
+  "purchase_postReviewAction": "Opublikuj opinię",
+  "purchase_updateReviewAction": "Zaktualizuj opinię",
+  "purchase_reviewSavedText": "Dziękujemy, opinia została zapisana.",
+  "purchase_reviewHiddenText": "Serwis ukrył tę opinię na stronie produktu.",
+  "purchase_reviewStarsRequiredText": "Wybierz liczbę gwiazdek.",
+  "purchaseConfirm_title": "Potwierdź adres e-mail",
+  "purchaseConfirm_description": "Ten link do pobrania był już otwierany. Wpisz adres e-mail użyty przy zakupie, aby kontynuować.",
+  "purchaseConfirm_submitAction": "Dalej",
+  "purchaseUnavailable_title": "To pobieranie jest niedostępne",
+  "purchaseUnavailable_notFoundText": "Nie znaleźliśmy tego zakupu. Sprawdź link w e-mailu.",
+  "purchaseUnavailable_refundedText": "Ten zakup został zwrócony, więc pliki nie są już dostępne.",
+  "purchaseUnavailable_accessRemovedText": "Dostęp do tego zakupu został cofnięty. Skontaktuj się z serwisem, jeśli to pomyłka.",
+  "purchaseUnavailable_awaitingPaymentText": "Ta płatność jeszcze nie dotarła. Wyślemy link, gdy tylko się pojawi.",
+  "purchaseUnavailable_unavailableText": "Tego produktu nie można teraz pobrać. Spróbuj później lub skontaktuj się z serwisem.",
+  "purchaseUnavailable_browseAction": "Przeglądaj produkty",
+  "mePurchases_title": "Zakupy",
+  "mePurchases_subheading": "Wszystko, co kupiono lub odebrano w tym serwisie.",
+  "mePurchases_emptyText": "Tu pojawią się produkty kupione lub odebrane na ten adres e-mail.",
+  "mePurchases_browseAction": "Przeglądaj produkty",
+  "mePurchases_openAction": "Otwórz",
+  "mePurchases_paidLine": "Kupiono {date} · {amount}",
+  "mePurchases_freeLine": "Za darmo · {date}",
+  "mePurchases_unavailableLine": "{date} · już niedostępne",
+  "products_count": [
+    {
+      "declarations": ["input count", "local countPlural = count: plural"],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "{count} produkt",
+        "countPlural=few": "{count} produkty",
+        "countPlural=many": "{count} produktów",
+        "countPlural=*": "{count} produktu"
+      }
+    }
+  ],
+  "product_linkCount": [
+    {
+      "declarations": ["input count", "local countPlural = count: plural"],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "{count} link",
+        "countPlural=few": "{count} linki",
+        "countPlural=many": "{count} linków",
+        "countPlural=*": "{count} linku"
+      }
+    }
+  ],
+  "product_ratingAriaLabel": [
+    {
+      "declarations": [
+        "input rating",
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "Ocena {rating} na 5 z {count} opinii",
+        "countPlural=few": "Ocena {rating} na 5 z {count} opinii",
+        "countPlural=many": "Ocena {rating} na 5 z {count} opinii",
+        "countPlural=*": "Ocena {rating} na 5 z {count} opinii"
+      }
+    }
+  ],
+  "product_starsAriaLabel": [
+    {
+      "declarations": ["input stars", "local starsPlural = stars: plural"],
+      "selectors": ["starsPlural"],
+      "match": {
+        "starsPlural=one": "{stars} gwiazdka",
+        "starsPlural=few": "{stars} gwiazdki",
+        "starsPlural=many": "{stars} gwiazdek",
+        "starsPlural=*": "{stars} gwiazdki"
+      }
+    }
+  ],
+  "product_ratingCount": [
+    {
+      "declarations": ["input count", "local countPlural = count: plural"],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "{count} ocena",
+        "countPlural=few": "{count} oceny",
+        "countPlural=many": "{count} ocen",
+        "countPlural=*": "{count} oceny"
+      }
+    }
+  ],
+  "product_ratingLong": [
+    {
+      "declarations": [
+        "input rating",
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "{rating} ({count} ocena)",
+        "countPlural=few": "{rating} ({count} oceny)",
+        "countPlural=many": "{rating} ({count} ocen)",
+        "countPlural=*": "{rating} ({count} oceny)"
+      }
+    }
+  ],
+  "product_salesNoun": [
+    {
+      "declarations": ["input count", "local countPlural = count: plural"],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "sprzedaż",
+        "countPlural=few": "sprzedaże",
+        "countPlural=many": "sprzedaży",
+        "countPlural=*": "sprzedaży"
+      }
+    }
+  ],
+  "purchase_downloadsLeft": [
+    {
+      "declarations": [
+        "input left",
+        "input cap",
+        "local capPlural = cap: plural"
+      ],
+      "selectors": ["capPlural"],
+      "match": {
+        "capPlural=one": "pozostało {left} z {cap} pobrania",
+        "capPlural=few": "pozostało {left} z {cap} pobrań",
+        "capPlural=many": "pozostało {left} z {cap} pobrań",
+        "capPlural=*": "pozostało {left} z {cap} pobrania"
+      }
+    }
+  ],
+  "authVerifyItemEmail_title": "Potwierdź e-mail",
+  "authVerifyItemEmail_subtitle": "Potwierdź ten adres, aby zweryfikować pozycję w profilu.",
+  "authVerifyItemEmail_submitLabel": "Zweryfikuj",
+  "authVerifyItemEmail_confirmingLabel": "Weryfikowanie…",
+  "authVerifyItemEmail_successTitle": "Zweryfikowano",
+  "authVerifyItemEmail_successBody": "Pozycja w Twoim profilu jest teraz zweryfikowana.",
+  "authVerifyItemEmail_expiredTitle": "Link wygasł",
+  "authVerifyItemEmail_expiredBody": "Ten link jest nieprawidłowy, wygasł lub został już użyty. Zacznij od nowa w profilu.",
+  "authVerifyItemEmail_invalidTitle": "Nie udało się zweryfikować",
+  "authVerifyItemEmail_changedBody": "Pozycja zmieniła się po wysłaniu e-maila. Zacznij od nowa w profilu.",
+  "authVerifyItemEmail_unavailableBody": "Tej pozycji nie można teraz zweryfikować e-mailem.",
+  "authVerifyItemEmail_backLabel": "Wróć do profilu",
+  "itemVerification_heading": "Weryfikacja",
+  "itemVerification_intro": "Zweryfikowane pozycje mają odznakę w profilu publicznym.",
+  "itemVerification_verifiedLabel": "Zweryfikowano",
+  "itemVerification_verifiedDomainLabel": "Zweryfikowano · {domain}",
+  "itemVerification_verifiedWorkEmailTooltip": "Zweryfikowany e-mail służbowy",
+  "itemVerification_verifiedSchoolEmailTooltip": "Zweryfikowany e-mail szkolny",
+  "itemVerification_pendingLabel": "W weryfikacji",
+  "itemVerification_needsInfoLabel": "Potrzeba więcej informacji",
+  "itemVerification_rejectedLabel": "Odrzucono",
+  "itemVerification_unableLabel": "Nie można zweryfikować",
+  "itemVerification_changedLabel": "Zmieniono",
+  "itemVerification_expiredLabel": "Wygasło",
+  "itemVerification_recheckLabel": "Wymaga ponownej weryfikacji",
+  "itemVerification_revokedLabel": "Cofnięto",
+  "itemVerification_verifyLabel": "Zweryfikuj",
+  "itemVerification_verifyingLabel": "Weryfikowanie…",
+  "itemVerification_actionAriaLabel": "Zweryfikuj: {item}",
+  "itemVerification_statusAriaLabel": "{status}: {item}",
+  "itemVerification_requestedToast": "Wysłano do weryfikacji",
+  "itemVerification_verifiedToast": "Zweryfikowano",
+  "itemVerification_emailIntro": "Podaj e-mail w tej organizacji. Wyślemy kod.",
+  "itemVerification_emailLabel": "E-mail służbowy lub uczelniany",
+  "itemVerification_sendCodeLabel": "Wyślij kod",
+  "itemVerification_sendingLabel": "Wysyłanie…",
+  "itemVerification_codeIntro": "Wpisz 6-cyfrowy kod wysłany na adres {email}.",
+  "itemVerification_codeIntroDomain": "Wpisz 6-cyfrowy kod wysłany na Twój adres w domenie {domain}.",
+  "itemVerification_codeLabel": "6-cyfrowy kod",
+  "itemVerification_linkHint": "Lub otwórz link z e-maila.",
+  "itemVerification_alreadySentHint": "Kod wysłaliśmy mniej niż minutę temu. Sprawdź skrzynkę.",
+  "itemVerification_changeEmailLabel": "Użyj innego e-maila",
+  "itemVerification_emailMismatchError": "Użyj e-maila w domenie tej organizacji.",
+  "itemVerification_emailInvalidError": "Podaj e-mail służbowy lub uczelniany. Prywatne adresy nie działają.",
+  "itemVerification_noEmailCheckBody": "Tej pozycji nie można zweryfikować e-mailem.",
+  "itemVerification_addDetailsLabel": "Uzupełnij dane",
+  "itemVerification_addDetailsAriaLabel": "Uzupełnij dane: {item}",
+  "itemVerification_teamDetailsBody": "Zespół serwisu sprawdzi te dane.",
+  "itemVerification_teamExperienceBody": "Dodaj stronę firmy i oznacz to stanowisko jako obecne, aby zweryfikować je służbowym e-mailem.",
+  "itemVerification_teamEducationBody": "Dodaj stronę szkoły, aby zweryfikować ją szkolnym e-mailem.",
+  "itemVerification_conflictError": "Zespół portalu już sprawdza tę pozycję.",
+  "itemVerification_needsInfoText": "Zespół portalu potrzebuje więcej informacji. Skontaktuj się z nami, aby uzyskać pomoc.",
+  "itemVerification_rejectedText": "Zespół portalu odrzucił tę pozycję. Skontaktuj się z nami, aby uzyskać pomoc.",
+  "itemVerification_unableText": "Nie udało się tego zweryfikować. Skontaktuj się z nami, aby uzyskać pomoc.",
+  "itemVerification_revokedText": "Ta weryfikacja została cofnięta. Skontaktuj się z nami, aby uzyskać pomoc.",
+  "itemVerification_rateLimitedError": "Zbyt wiele prób. Spróbuj później.",
+  "itemVerification_codeInvalidError": "Kod jest błędny lub wygasł.",
+  "itemVerification_changedError": "Pozycja się zmieniła. Wyślij nowy kod.",
+  "itemVerification_askBoardLabel": "Poproś portal o weryfikację",
+  "itemVerification_cancelLabel": "Anuluj",
+  "itemVerification_resendLabel": "Wyślij kod ponownie",
+  "itemVerification_resendInLabel": "Wyślij kod ponownie za {seconds} s",
+  "itemVerification_codeExpiredError": "Kod wygasł. Poproś o nowy.",
+  "itemVerification_emailPlaceholder": "imie.nazwisko",
+  "tip_metaDescription": "Wesprzyj {boardName} napiwkiem.",
+  "tip_cardTitle": "Skarbonka",
+  "tip_tippedCountText": [
+    {
+      "declarations": [
+        "input count",
+        "input countLabel",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "{countLabel} osoba dała napiwek",
+        "countPlural=few": "{countLabel} osoby dały napiwek",
+        "countPlural=many": "{countLabel} osób dało napiwek",
+        "countPlural=*": "{countLabel} osoby dały napiwek"
+      }
+    }
+  ],
+  "tip_amountLegend": "Wybierz kwotę",
+  "tip_otherAmountOption": "Inna kwota",
+  "tip_otherAmountLabel": "Twoja kwota",
+  "tip_amountHelpText": "Co najmniej {minimum}.",
+  "tip_amountInvalidText": "Wpisz kwotę, np. 5 lub 5,50.",
+  "tip_amountBelowMinimumText": "Najmniejszy napiwek to {minimum}.",
+  "tip_addNoteAction": "Dodaj wiadomość",
+  "tip_noteLabel": "Wiadomość dla {boardName} (opcjonalnie)",
+  "tip_removeNoteAction": "Usuń wiadomość",
+  "tip_notePlaceholder": "Napisz, dlaczego dajesz napiwek",
+  "tip_notePrivacyText": "Tylko {boardName} widzi Twoją wiadomość. Nie pojawia się na stronie.",
+  "tip_noteCountText": "{count}/{max}",
+  "tip_noteTooLongText": "Wiadomość może mieć najwyżej {max} znaków.",
+  "tip_noteNotAllowedText": "Ta skarbonka nie przyjmuje wiadomości. Usuń wiadomość i spróbuj ponownie.",
+  "tip_coverFeeLabel": "Dodaj {fee}, aby pokryć opłatę za kartę",
+  "tip_coverFeeNotAllowedText": "Ten portal nie oferuje już pokrycia opłaty za kartę.",
+  "tip_submitAction": "Daj {amount}",
+  "tip_continueAction": "Przejdź do płatności",
+  "tip_secureCheckoutText": "Bezpieczna płatność przez Stripe",
+  "tip_checkoutTitle": "Dokończ napiwek",
+  "tip_backAction": "Wróć",
+  "tip_confirmingTitle": "Potwierdzamy napiwek…",
+  "tip_confirmingText": "Zwykle trwa to kilka sekund.",
+  "tip_thankYouTitle": "Dziękujemy!",
+  "tip_thankYouAmountText": "Dałeś(-aś) {boardName} {amount}.",
+  "tip_chargedWithFeeText": "Z Twojej karty pobrano {total}, w tym {fee} opłaty za kartę.",
+  "tip_receiptSentText": "Potwierdzenie wysłane na {email}",
+  "tip_processingTitle": "Napiwek jest przetwarzany",
+  "tip_processingText": "Wyślemy potwierdzenie, gdy tylko płatność dotrze.",
+  "tip_checkAgainAction": "Sprawdź ponownie",
+  "tip_checkoutMissingTitle": "Nie znaleźliśmy tego napiwku",
+  "tip_checkoutMissingText": "Płatność mogła wygasnąć. Możesz dać nowy napiwek.",
+  "tip_startOverAction": "Wróć do strony napiwków",
+  "tip_browseJobsAction": "Przeglądaj oferty",
+  "mcpDocs_title": "{boardName} w asystentach AI",
+  "mcpDocs_description": "Przeszukuj oferty pracy i firmy na {boardName} w Claude, ChatGPT, Cursor i innych asystentach AI obsługujących MCP. Bez konta i klucza API.",
+  "mcpDocs_descriptionSignIn": "Przeszukuj oferty pracy i firmy na {boardName} w Claude, ChatGPT, Cursor i innych asystentach AI obsługujących MCP. Do wyszukiwania nie potrzebujesz konta; zaloguj się, aby korzystać z własnego konta.",
+  "mcpDocs_intro": "Przeszukuj oferty pracy i firmy na {boardName} w Claude, ChatGPT, Cursor i innych asystentach AI obsługujących Model Context Protocol (MCP). Dodaj ten adres URL serwera do swojego asystenta:",
+  "mcpDocs_access": "Nie potrzebujesz konta ani klucza API. Asystent widzi to, co portal pracy pokazuje każdemu niezalogowanemu odwiedzającemu, a każda oferta prowadzi do swojej strony na {boardName}, gdzie przeczytasz pełne ogłoszenie i zaaplikujesz.",
+  "mcpDocs_accessSignIn": "Do wyszukiwania nie potrzebujesz konta ani klucza API: asystent widzi to, co portal pracy pokazuje każdemu niezalogowanemu odwiedzającemu, a każda oferta prowadzi do swojej strony na {boardName}, gdzie przeczytasz pełne ogłoszenie i zaaplikujesz. Aby korzystać z własnego konta na {boardName}, asystent za pierwszym razem poprosi cię o zalogowanie się tam w przeglądarce. Możesz go odłączyć w dowolnym momencie w ustawieniach konta na {boardName}.",
+  "mcpDocs_copyUrlLabel": "Kopiuj adres URL serwera MCP",
+  "mcpDocs_copyCodeLabel": "Kopiuj",
+  "mcpDocs_copiedLabel": "Skopiowano",
+  "mcpDocs_assistantsHeading": "Dodaj go do swojego asystenta",
+  "mcpDocs_claudeHeading": "Claude (claude.ai i Claude Desktop)",
+  "mcpDocs_claudeSteps": "Przejdź do {connectorsMenu}, wybierz {addButton}, a potem {customConnector}. Wpisz nazwę {boardName} i adres URL podany wyżej.",
+  "mcpDocs_claudeCodeHeading": "Claude Code",
+  "mcpDocs_chatgptHeading": "ChatGPT",
+  "mcpDocs_chatgptSteps": "W przestrzeni roboczej ChatGPT Business lub Enterprise otwórz {pluginsMenu}, wybierz {plusButton}, a potem {customServer}, i wpisz adres URL podany wyżej bez uwierzytelniania. Ustawienia przestrzeni roboczej decydują, kto może go dodać.",
+  "mcpDocs_chatgptStepsSignIn": "W przestrzeni roboczej ChatGPT Business lub Enterprise otwórz {pluginsMenu}, wybierz {plusButton}, a potem {customServer}, i wpisz adres URL podany wyżej. Wybierz OAuth, aby korzystać ze swojego konta na {boardName}, lub brak uwierzytelniania, aby tylko wyszukiwać. Ustawienia przestrzeni roboczej decydują, kto może go dodać.",
+  "mcpDocs_cursorHeading": "Cursor",
+  "mcpDocs_vscodeHeading": "VS Code",
+  "mcpDocs_addToFile": "Dodaj to do {file}:",
+  "mcpDocs_otherHeading": "Inni asystenci",
+  "mcpDocs_otherSteps": "Każdy klient obsługujący zdalne serwery MCP przez Streamable HTTP może połączyć się z adresem URL podanym wyżej.",
+  "mcpDocs_toolsHeading": "Co potrafi",
+  "mcpDocs_limitsHeading": "Limity",
+  "mcpDocs_limits": "Każde narzędzie tylko czyta publiczne ogłoszenia portalu pracy; nic nie jest zapisywane ani zmieniane.",
+  "mcpDocs_limitsPosting": "Każde narzędzie tylko czyta publiczne ogłoszenia portalu pracy, z wyjątkiem {postTool}, które publikuje ofertę na {boardName} według planów i zasad portalu; płatny plan zwraca link do zapłaty w przeglądarce.",
+  "mcpDocs_limitsSignIn": "Narzędzia, które nie wymagają logowania, tylko czytają ogłoszenia portalu pracy.",
+  "mcpDocs_limitsSignInPosting": "Narzędzia, które nie wymagają logowania, tylko czytają ogłoszenia portalu pracy, z wyjątkiem {postTool}, które publikuje ofertę na {boardName} według planów i zasad portalu; płatny plan zwraca link do zapłaty w przeglądarce.",
+  "mcpDocs_limitsAccount": "Narzędzia dla twojego konta najpierw proszą o zalogowanie się na {boardName} i działają tam tylko na twoim koncie. Każde narzędzie, które coś zmienia, jest oznaczone jako zmiana, aby asystent mógł zapytać cię przed jego użyciem.",
+  "mcpDocs_limitsRate": "Liczba zapytań jest ograniczona dla każdego odwiedzającego i każdego portalu, a ograniczone zapytanie podaje, kiedy spróbować ponownie.",
+  "mcpConsent_title": "Połącz asystenta",
+  "mcpConsent_signedInAs": "Zalogowano jako {email}",
+  "mcpConsent_allowLabel": "Zezwól",
+  "mcpConsent_cancelLabel": "Anuluj",
+  "mcpConsent_errorTitle": "Nie można połączyć tego asystenta",
+  "mcpConsent_returnTitle": "Powrót do asystenta",
+  "mcpConsent_returnBody": "Jeśli asystent się nie otworzy, przejdź dalej tutaj.",
+  "mcpConsent_returnLabel": "Otwórz asystenta",
+  "mcpConsent_heading": "{client} prosi o dostęp do Twojego konta w {board}",
+  "mcpConsent_trustKnownLabel": "Przekieruje Cię z powrotem do {host}",
+  "mcpConsent_trustKnownText": "Tylko {assistant} otrzymuje logowanie wysłane pod ten adres.",
+  "mcpConsent_trustDomainLabel": "Opublikowany przez swoją domenę",
+  "mcpConsent_trustDomainText": "Ten asystent jest opublikowany pod adresem {host}.",
+  "mcpConsent_trustVerifiedLabel": "Znana aplikacja",
+  "mcpConsent_trustVerifiedText": "Ten asystent jest znaną aplikacją.",
+  "mcpConsent_trustUnverifiedLabel": "Niezweryfikowana aplikacja",
+  "mcpConsent_trustUnverifiedText": "Ten asystent zarejestrował się sam, więc nie wiadomo na pewno, kto go publikuje. Zezwól tylko, jeśli to Ty zacząłeś go łączyć.",
+  "mcpConsent_subjectProfiles": "profile",
+  "mcpConsent_subjectJobs": "oferty pracy",
+  "mcpConsent_subjectApplicants": "kandydatów",
+  "mcpConsent_subjectNames": "nazwy",
+  "mcpConsent_candidateAccount": "Może odczytywać i zmieniać Twój profil kandydata, zapisane oferty, aplikacje i alerty o ofertach pracy. Asystent wie, które działania wprowadzają zmiany, więc może najpierw zapytać Cię o zgodę.",
+  "mcpConsent_candidateSearches": "Jego wyszukiwania pokazują oferty, które odblokowuje Twój dostęp w {board}.",
+  "mcpConsent_employerReads": "Może odczytywać {reads} firm, którymi zarządzasz w {board}.",
+  "mcpConsent_employerReadsChanges": "Może odczytywać {reads} firm, którymi zarządzasz w {board}, i zmieniać ich {changes}. Asystent wie, które działania wprowadzają zmiany, więc może najpierw zapytać Cię o zgodę, a wszystko, co kosztuje, otwiera się w {board}, abyś sam zapłacił.",
+  "mcpConsent_redirectNotice": "Po zezwoleniu nastąpi przekierowanie do {client} pod adresem {host}.",
+  "mcpConsent_errorInvalidLink": "Ten link logowania nie działa. Połącz asystenta ponownie.",
+  "mcpConsent_errorUnknownClient": "Ten asystent nie jest zarejestrowany w tym serwisie. Usuń połączenie w asystencie i dodaj je ponownie.",
+  "mcpConsent_errorClientRejected": "Nie można użyć rejestracji tego asystenta. Usuń połączenie w asystencie i dodaj je ponownie.",
+  "mcpConsent_errorRedirectMismatch": "Ten asystent poprosił o powrót na adres, którego nie zarejestrował.",
+  "mcpConsent_errorNotSignedIn": "Nie udało się potwierdzić, że jesteś zalogowany w {board}. Zaloguj się w tej witrynie, wróć do asystenta i połącz go ponownie.",
+  "mcpConsent_errorNoAccount": "Asystenci mogą korzystać z kont kandydatów lub pracodawców w {board}. Najpierw utwórz profil, a potem ponownie połącz asystenta.",
+  "mcpConsent_errorNoCandidateAccount": "Asystenci mogą korzystać z kont kandydatów w {board}. Najpierw utwórz profil, a potem ponownie połącz asystenta.",
+  "mcpConsent_errorNoEmployerAccount": "Asystenci mogą korzystać z kont pracodawców w {board}. Najpierw utwórz profil, a potem ponownie połącz asystenta.",
+  "mcpConsent_errorExpired": "Ta strona wygasła. Wróć do asystenta i połącz go ponownie.",
+  "mcpConsent_errorUnavailable": "Tego asystenta nie można teraz połączyć. Połącz go ponownie.",
+  "mcpConsent_scopesLegend": "{client} prosi o:",
+  "mcpConsent_scopeIrreversibleBadge": "Nieodwracalne",
+  "mcpConsent_scopePersonalDataBadge": "Dane osobowe",
+  "mcpConsent_scopesNoneError": "Zaznacz co najmniej jedną opcję, aby zezwolić, lub wybierz Anuluj.",
+  "mcpScope_candidateLabel": "Wszystko dla kandydatów",
+  "mcpScope_candidateText": "Odczytywanie i zmienianie Twojego profilu kandydata, zapisanych ofert, aplikacji i alertów o ofertach pracy oraz pokazywanie w wyszukiwaniu ofert, które odblokowuje Twój plan. Wycofanej aplikacji nie można przywrócić.",
+  "mcpScope_employerLabel": "Wszystko dla pracodawców",
+  "mcpScope_employerText": "Odczytywanie i zmienianie profili, ofert i kandydatów firm, którymi zarządzasz, oraz publikowanie ich ofert. Kandydaci widzą opublikowaną ofertę od razu i nie da się tego cofnąć.",
+  "mcpScope_profileReadLabel": "Wyświetlanie Twojego profilu kandydata",
+  "mcpScope_profileReadText": "Nagłówek, lokalizacja, doświadczenie, wykształcenie i umiejętności. Tylko odczyt.",
+  "mcpScope_profileManageLabel": "Edytowanie Twojego profilu kandydata",
+  "mcpScope_profileManageText": "Zmienianie nagłówka, lokalizacji i statusu poszukiwania pracy oraz dodawanie doświadczenia, wykształcenia i umiejętności.",
+  "mcpScope_savedJobsManageLabel": "Wyświetlanie i zmienianie zapisanych ofert",
+  "mcpScope_savedJobsManageText": "Wyświetlanie zapisanych ofert, zapisywanie ofert i ich usuwanie.",
+  "mcpScope_alertsReadLabel": "Wyświetlanie alertów o ofertach pracy",
+  "mcpScope_alertsReadText": "Wyświetlanie ustawionych alertów o ofertach pracy. Tylko odczyt.",
+  "mcpScope_alertsManageLabel": "Zarządzanie alertami o ofertach pracy",
+  "mcpScope_alertsManageText": "Tworzenie i usuwanie alertów o ofertach pracy, które wysyłają Ci e-maile.",
+  "mcpScope_applicationsReadLabel": "Wyświetlanie Twoich aplikacji",
+  "mcpScope_applicationsReadText": "Wyświetlanie ofert, na które aplikujesz, i ich statusu oraz pobieranie linku do aplikowania. Tylko odczyt: aplikujesz samodzielnie.",
+  "mcpScope_applicationsManageLabel": "Wycofywanie Twoich aplikacji",
+  "mcpScope_applicationsManageText": "Wycofanie aplikacji. Wycofanej aplikacji nie można przywrócić.",
+  "mcpScope_recommendationsReadLabel": "Wyświetlanie ofert polecanych dla Ciebie",
+  "mcpScope_recommendationsReadText": "Wyświetlanie ofert polecanych na podstawie Twojego profilu. Tylko odczyt.",
+  "mcpScope_accessReadLabel": "Wyświetlanie Twojego planu kandydata",
+  "mcpScope_accessReadText": "Sprawdzanie, co odblokowuje Twój plan, pokazywanie tych ofert w wyszukiwaniu i pobieranie linków do zakupu lub zarządzania nim, gdzie płacisz samodzielnie. Tylko odczyt.",
+  "mcpScope_companiesReadLabel": "Wyświetlanie firm, którymi zarządzasz",
+  "mcpScope_companiesReadText": "Wyświetlanie firm, którymi zarządzasz, i ich profili. Tylko odczyt.",
+  "mcpScope_companiesManageLabel": "Edytowanie profili Twoich firm",
+  "mcpScope_companiesManageText": "Edytowanie profili firm, którymi zarządzasz.",
+  "mcpScope_jobsReadLabel": "Wyświetlanie ofert Twoich firm",
+  "mcpScope_jobsReadText": "Wyświetlanie ofert firm, którymi zarządzasz, łącznie z wersjami roboczymi, i ich statystyk. Tylko odczyt.",
+  "mcpScope_jobsManageLabel": "Tworzenie i edytowanie ofert Twoich firm",
+  "mcpScope_jobsManageText": "Tworzenie wersji roboczych ofert i ich edytowanie. Nic nie jest publikowane.",
+  "mcpScope_jobsPublishLabel": "Publikowanie ofert Twoich firm",
+  "mcpScope_jobsPublishText": "Publikowanie ofert, aby kandydaci je widzieli, i ich zdejmowanie. Kandydaci widzą opublikowaną ofertę od razu i nie da się tego cofnąć.",
+  "mcpScope_applicantsReadLabel": "Wyświetlanie Twoich kandydatów",
+  "mcpScope_applicantsReadText": "Wyświetlanie osób, które aplikowały na oferty Twoich firm: imion i nazwisk, danych kontaktowych i CV. Tylko odczyt.",
+  "mcpScope_applicantsManageLabel": "Przenoszenie kandydatów i dodawanie notatek",
+  "mcpScope_applicantsManageText": "Przenoszenie kandydatów między etapami i dodawanie do nich notatek.",
+  "mcpScope_billingReadLabel": "Pobieranie linków do członkostwa i dostępu do kandydatów",
+  "mcpScope_billingReadText": "Pobieranie linków, pod którymi kupujesz członkostwo lub dostęp do kandydatów i płacisz samodzielnie. Tylko odczyt.",
+  "employerNav_companyLabel": "Firma",
+  "employerNav_teamLabel": "Zespół",
+  "employerNav_viewBoardLabel": "Zobacz portal z ofertami pracy",
+  "emailPreferences_title": "Ustawienia e-mail",
+  "emailPreferences_invalidTitle": "Ten link jest nieprawidłowy",
+  "emailPreferences_invalidBody": "Użyj linku z najnowszego e-maila od {board}, aby zarządzać wiadomościami.",
+  "emailPreferences_expiredTitle": "Otwórz ponownie link z e-maila",
+  "emailPreferences_expiredBody": "Aby chronić Twoje ustawienia, ta strona przestaje działać po godzinie. Otwórz link z najnowszego e-maila od {board}. Jeśli to się powtarza, zezwól na pliki cookie dla tej witryny.",
+  "emailPreferences_description": "Wybierz, jakie e-maile otrzymujesz od {board}.",
+  "emailPreferences_jobEmailsTitle": "E-maile z ofertami",
+  "emailPreferences_jobEmailsAll": "Wysyłaj mi nowe oferty",
+  "emailPreferences_jobEmailsDescription": "Nowe oferty z Twoich alertów i Twojego profilu.",
+  "emailPreferences_jobMatchesRow": "Oferty dopasowane do Twojego profilu",
+  "emailPreferences_jobMatchesSetup": "Otrzymuj oferty dopasowane do Twojego CV →",
+  "emailPreferences_alertNear": "{jobs} w pobliżu {place}",
+  "emailPreferences_jobAlertsNone": "Nie masz alertów o ofertach pracy.",
+  "emailPreferences_jobAlertsLinkSent": "Sprawdź skrzynkę: link do potwierdzenia adresu e-mail jest w drodze. Alerty zaczną przychodzić, gdy go klikniesz.",
+  "emailPreferences_jobAlertsThrottled": "Przed chwilą poproszono o e-mail potwierdzający. Spróbuj ponownie za kilka minut.",
+  "emailPreferences_jobAlertsSuppressed": "Nie możemy wysyłać e-maili na ten adres, więc nie wysłano linku potwierdzającego. Alerty pozostają wyłączone.",
+  "emailPreferences_alertAwaiting": "Jeszcze nie wysyłamy: kliknij link w e-mailu potwierdzającym ten alert.",
+  "emailPreferences_alertAwaitingJobAlertsOff": "Włącz go, aby dostać nowy link potwierdzający.",
+  "emailPreferences_alertActionsLabel": "Działania dla alertu: {label}",
+  "emailPreferences_deleteAlert": "Usuń alert",
+  "emailPreferences_jobMatchesWaitlisted": "Włączone. E-maile zaczną przychodzić, gdy {board} będzie mieć na nie miejsce.",
+  "emailPreferences_marketingTitle": "Nowości i oferty",
+  "emailPreferences_marketingConsent": "Wysyłajcie mi nowości i oferty od {board}.",
+  "emailPreferences_otherEmailsTitle": "Inne e-maile",
+  "emailPreferences_topicsTitle": "Tematy",
+  "emailPreferences_topicsOffHint": "Włącz nowości i oferty, aby wybrać tematy.",
+  "emailPreferences_topicConsent": "Wysyłajcie mi e-maile z tematu {topic} od {board}.",
+  "emailPreferences_unsubscribeAll": "Wypisz mnie ze wszystkiego",
+  "emailPreferences_unsubscribeAllHint": "Wyłącz naraz alerty o ofertach, dopasowane oferty i nowości od {board}.",
+  "emailPreferences_unsubscribeAllTitle": "Wypisać się ze wszystkich e-maili?",
+  "emailPreferences_unsubscribeAllBody": "Wyłączy to alerty o ofertach, dopasowane oferty i nowości od {board}. W każdej chwili możesz zapisać się ponownie.",
+  "emailPreferences_unsubscribeAllConfirm": "Wypisz mnie",
+  "emailPreferences_cancel": "Anuluj",
+  "emailPreferences_unsubscribedAll": "Wypisano Cię ze wszystkich e-maili od {board}.",
+  "emailPreferences_actionError": "Nie zapisano. Spróbuj ponownie.",
+  "settingsAssistants_title": "Połączeni asystenci",
+  "settingsAssistants_description": "Asystenci AI z dostępem do Twojego konta na {board}.",
+  "settingsAssistants_datesText": "Połączono {connected} · Ostatnio użyto {lastUsed}",
+  "settingsAssistants_disconnectLabel": "Odłącz",
+  "settingsAssistants_disconnectAriaLabel": "Odłącz {name}",
+  "settingsAssistants_disconnectedText": "Odłączono: {name}.",
+  "settingsAssistants_scopesLabel": "Dozwolony dostęp"
 }

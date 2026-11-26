@@ -148,6 +148,8 @@
   "alertManager_cancelLabel": "Annuleren",
   "alertManager_createAlertLabel": "Melding aanmaken",
   "alertManager_deleteLabel": "Verwijderen",
+  "alertManager_earlierRolesHelperText": "Deze melding zoekt alleen naar deze functies. Verwijder er een om er niet meer op te filteren.",
+  "alertManager_earlierRolesLabel": "Functies uit je eerdere melding",
   "alertManager_editAlertTitle": "Melding bewerken",
   "alertManager_editLabel": "Bewerken",
   "alertManager_emptyText": "Je hebt nog geen vacaturemeldingen.",
@@ -164,9 +166,54 @@
   "alertManager_remoteHybrid": "Hybride",
   "alertManager_remoteOnSite": "Op locatie",
   "alertManager_remoteOptionsLegend": "Werkplek",
-  "alertManager_remoteRemote": "Op afstand",
-  "alertManager_rolesLabel": "Functies/vaardigheden (kommagescheiden)",
-  "alertManager_rolesPlaceholder": "react, typescript, frontend",
+  "alertManager_remoteRemote": "Remote",
+  "alertManager_keywordsHelperText": "Vacatures die bij deze woorden passen, zoals een zoekopdracht op het board.",
+  "alertManager_keywordsLabel": "Zoekwoorden",
+  "alertManager_keywordsPlaceholder": "bijv. React-ontwikkelaar",
+  "alertManager_searchAlertLabel": "Zoekopdracht",
+  "alertManager_similarJobsAlertLabel": "Vergelijkbare vacatures",
+  "jobAlertMatch_quotedQuery": "‘{query}’",
+  "jobAlertMatch_anyCriteria": "Elke locatie · elk dienstverband",
+  "jobAlertMatch_salaryUpTo": "Tot {amount}",
+  "jobAlertMatch_salaryFrom": "Vanaf {amount}",
+  "jobAlertMatch_salaryRange": "{min}–{max}",
+  "jobAlertMatch_jobsIn": "Vacatures in {categories}",
+  "jobAlertMatch_jobsInMore": [
+    {
+      "declarations": [
+        "input categories",
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "Vacatures in {categories} en {count} andere",
+        "countPlural=*": "Vacatures in {categories} en {count} andere"
+      }
+    }
+  ],
+  "jobAlertMatch_jobsMatching": "Vacatures voor ‘{query}’",
+  "jobAlertMatch_morePlaces": [
+    {
+      "declarations": ["input count", "local countPlural = count: plural"],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "nog {count} plaats",
+        "countPlural=*": "nog {count} plaatsen"
+      }
+    }
+  ],
+  "jobAlertMatch_places": [
+    {
+      "declarations": ["input count", "local countPlural = count: plural"],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "{count} plaats",
+        "countPlural=*": "{count} plaatsen"
+      }
+    }
+  ],
+  "jobAlertMatch_similarTo": "Vacatures vergelijkbaar met {title}",
   "alertManager_saveChangesLabel": "Wijzigingen opslaan",
   "alertManager_saveError": "De melding kon niet worden opgeslagen. Je kunt er maximaal 10 hebben.",
   "alertManager_savingLabel": "Opslaan…",
@@ -179,9 +226,14 @@
   "alertsConfirm_notFoundBody": "We konden deze bevestigingslink niet vinden.",
   "alertsConfirm_notFoundHeading": "Ongeldige link",
   "alertsConfirm_title": "Vacaturemeldingen bevestigen",
+  "alertsConfirm_unsubscribedBody": "Deze link is verstuurd voordat je vacature-alerts werden uitgezet, dus hij zet ze niet weer aan. Gebruik de beheerlink in een van je alert-e-mails om ze te hervatten.",
+  "alertsConfirm_unsubscribedHeading": "Vacature-alerts staan uit",
+  "alertsConfirm_waitlistedBody": "Je vacature-alert is bevestigd. Hij start zodra het jobboard naar meer mensen kan versturen.",
+  "alertsConfirm_waitlistedHeading": "Je staat op de wachtlijst",
   "alertsManage_actionErrorText": "Er is iets misgegaan. Probeer het opnieuw.",
-  "alertsManage_activeBadge": "Actief",
   "alertsManage_allJobsText": "Alle vacatures",
+  "alertsManage_awaitingBadge": "Wacht op bevestiging",
+  "alertsManage_description": "Vacaturemails voor {email}, één keer per week.",
   "alertsManage_deleteLabel": "Verwijderen",
   "alertsManage_emptyBody": "Je hebt al je vacature-alerts verwijderd, dus je krijgt geen alert-e-mails meer.",
   "alertsManage_emptyTitle": "Geen vacature-alerts meer",
@@ -388,6 +440,7 @@
   "blogPost_authorWebsiteLabel": "Website",
   "blogPost_authorXLabel": "X",
   "blogPost_backToBlogLabel": "Terug naar het blog",
+  "blogPost_featuredLabel": "Uitgelicht",
   "blogPost_inThisArticleHeading": "In dit artikel",
   "blogPost_missingBodyDescription": "Het artikel bestaat, maar de inhoud is niet beschikbaar.",
   "blogPost_missingBodyTitle": "Dit artikel heeft geen gepubliceerde inhoud",
@@ -423,6 +476,8 @@
   "boardError_companyNotFoundText": "Dit bedrijf bestaat niet meer. Vernieuw de pagina en probeer het opnieuw.",
   "boardError_companyRequiredText": "Kies een bedrijf voordat je doorgaat.",
   "boardError_emailTakenText": "Er bestaat al een account met dit e-mailadres.",
+  "boardError_emailDomainUndeliverableText": "We kunnen geen e-mail naar dit adres sturen. Controleer het op typefouten.",
+  "boardError_emailDomainUndeliverableSuggestionText": "We kunnen geen e-mail naar {domain} sturen. Bedoelde je {email}?",
   "boardError_forbiddenText": "Je hebt geen toestemming om dit te doen.",
   "boardError_freeEmailWebsiteText": "Je kunt geen gratis e-maildomein als bedrijfswebsite gebruiken.",
   "boardError_genericText": "Er is iets misgegaan. Probeer het opnieuw.",
@@ -459,6 +514,7 @@
   "boardError_sameEmailText": "Dit is al je e-mailadres.",
   "boardError_stripeNotConnectedText": "Afrekenen is momenteel niet beschikbaar op dit vacatureplatform.",
   "boardError_talentAccessRequiredText": "Voor deze actie heb je toegang tot talent nodig.",
+  "boardError_talentListFullText": "Deze opgeslagen zoekopdracht is vol. Verwijder eerst iemand voordat je meer mensen opslaat.",
   "boardError_talentAccessUnavailableText": "Toegang tot talent is momenteel niet beschikbaar op dit vacatureplatform.",
   "boardError_unauthorizedText": "Log eerst in.",
   "boardError_validationText": "Sommige velden moeten worden gecontroleerd. Controleer het formulier en probeer het opnieuw.",
@@ -487,20 +543,20 @@
   "candidateAction_errorText": "Er is iets misgegaan. Probeer het opnieuw.",
   "candidateAction_reconciliationError": "Je wijziging is opgeslagen, maar deze pagina kon niet worden vernieuwd. Laad de pagina opnieuw om de nieuwste gegevens te zien.",
   "candidateAction_successText": "Wijzigingen opgeslagen.",
-  "candidateLanding_alertsDescription": "Receive alerts when matching opportunities are published.",
-  "candidateLanding_alertsTitle": "Stay up to date",
-  "candidateLanding_benefitsTitle": "Make your job search easier",
-  "candidateLanding_browseAction": "Browse jobs",
-  "candidateLanding_browseDescription": "Explore open roles from employers on this board.",
-  "candidateLanding_browseTitle": "Find the right roles",
-  "candidateLanding_description": "Build your profile and discover relevant roles.",
-  "candidateLanding_matchesDescription": "Use your profile to discover roles that fit your experience.",
-  "candidateLanding_matchesTitle": "Get relevant matches",
-  "candidateLanding_plansHeading": "Job seeker plans",
+  "candidateLanding_alertsDescription": "Ontvang een melding zodra er passende vacatures worden geplaatst.",
+  "candidateLanding_alertsTitle": "Blijf op de hoogte",
+  "candidateLanding_benefitsTitle": "Maak je zoektocht naar werk makkelijker",
+  "candidateLanding_browseAction": "Bekijk vacatures",
+  "candidateLanding_browseDescription": "Ontdek openstaande vacatures van werkgevers op dit platform.",
+  "candidateLanding_browseTitle": "Vind de juiste functies",
+  "candidateLanding_description": "Maak je profiel aan en ontdek relevante vacatures.",
+  "candidateLanding_matchesDescription": "Gebruik je profiel om vacatures te vinden die bij je ervaring passen.",
+  "candidateLanding_matchesTitle": "Ontvang passende vacatures",
+  "candidateLanding_plansHeading": "Abonnementen voor werkzoekenden",
   "candidateLanding_signUpAction": "Maak een gratis account aan",
-  "candidateLanding_title": "For job seekers",
-  "pricing_description": "Compare plans for job seekers and employers.",
-  "pricing_title": "Plans and pricing",
+  "candidateLanding_title": "Voor werkzoekenden",
+  "pricing_description": "Vergelijk de abonnementen voor werkzoekenden en werkgevers.",
+  "pricing_title": "Abonnementen en prijzen",
   "candidatePaywallLock_alertsTitle": "Ontgrendel vacaturemeldingen",
   "candidatePaywallLock_ctaLabel": "Doorgaan naar afrekenen",
   "candidatePaywallLock_description": "Kies een abonnement om toegang te krijgen.",
@@ -525,6 +581,7 @@
     }
   ],
   "categoryPage_notFoundText": "Categorie niet gevonden.",
+  "categoryPage_salariesLink": "Salarissen voor {category} bekijken",
   "commandDialog_searchPlaceholder": "Zoek een opdracht om uit te voeren…",
   "commandDialog_title": "Opdrachtpalet",
   "common_closeLabel": "Sluiten",
@@ -606,6 +663,7 @@
   "companySalaries_categoryHeading": "Salarissen voor {category} bij {company}",
   "companySalaries_categoryMetaDescriptionEmpty": "Salarisgegevens voor {category} bij {company}.",
   "companySalaries_categoryMetaDescriptionWithData": "Salarissen voor {category} bij {company}: {range} per jaar, gebaseerd op {jobCount} vacatures.",
+  "companySalaries_companyJobsLink": "Vacatures bij {company}",
   "companySalaries_heading": "Salarissen bij {company}",
   "companySalaries_metaDescriptionCategories": [
     {
@@ -641,6 +699,7 @@
   "companySalaries_notFoundCompanyCategory": "Geen salarisgegevens voor dit bedrijf en deze categorie.",
   "companySalaries_otherCompaniesHiringLabel": "Andere bedrijven die personeel zoeken voor {category}",
   "companySalaries_otherCompaniesLabel": "Andere bedrijven",
+  "companySalaries_roleSalariesLink": "Salarissen voor {category} bij alle bedrijven",
   "companySalaries_salariesByRoleLabel": "Salarissen per functie",
   "companySalaries_seniorityHeading": "Salaris per ervaringsniveau",
   "companySalaries_topLocationsLabel": "Toplocaties",
@@ -783,6 +842,28 @@
   "customField_visaSponsorship_optionCaseByCase": "Per geval",
   "customField_visaSponsorship_optionNo": "Nee",
   "customField_visaSponsorship_optionYes": "Ja",
+  "customFieldDisplay_detailsHeading": "Details",
+  "customFieldDisplay_galleryViewAll": "Alles bekijken ({count})",
+  "customFieldDisplay_galleryOpenImage": "Afbeelding {position} van {total} openen",
+  "customFieldDisplay_galleryImagePosition": "Afbeelding {position} van {total}",
+  "customFieldDisplay_galleryPrevious": "Vorige afbeelding",
+  "customFieldDisplay_galleryNext": "Volgende afbeelding",
+  "customFieldUpload_galleryAddLabel": "Afbeeldingen toevoegen",
+  "customFieldUpload_galleryCount": "{count} van {max} afbeeldingen",
+  "customFieldUpload_galleryLimitError": "Een galerij bevat maximaal {max} afbeeldingen. Verwijder er een om een andere toe te voegen.",
+  "customFieldUpload_galleryTypeError": "Gebruik een JPEG-, PNG-, WebP- of GIF-afbeelding.",
+  "customFieldUpload_fileAddLabel": "Bestand uploaden",
+  "customFieldUpload_fileTypeError": "Gebruik een pdf-, Word-, ODT-, RTF-, tekst- of afbeeldingsbestand.",
+  "customFieldUpload_tooLargeError": "Dit bestand is groter dan 10 MB.",
+  "customFieldUpload_uploadingLabel": "Uploaden…",
+  "customFieldUpload_removeLabel": "Verwijderen",
+  "customFieldUpload_removeImageLabel": "Afbeelding {position} van {total} verwijderen",
+  "customFieldUpload_reorderRoleDescription": "sorteerbare afbeelding",
+  "customFieldUpload_reorderInstructions": "Om een afbeelding te verplaatsen, druk op spatie of enter om haar op te pakken, verplaats haar met de pijltjestoetsen en druk op spatie of enter om haar neer te zetten. Druk op escape om te annuleren.",
+  "customFieldUpload_reorderPickedUp": "Afbeelding {position} van {total} opgepakt.",
+  "customFieldUpload_reorderMoved": "Afbeelding verplaatst naar positie {position} van {total}.",
+  "customFieldUpload_reorderDropped": "Afbeelding neergezet op positie {position} van {total}.",
+  "customFieldUpload_reorderCancelled": "Verplaatsen geannuleerd. De afbeelding blijft op positie {position}.",
   "dangerZone_cancelLabel": "Annuleren",
   "dangerZone_confirmLabel": "Typ {word} om te bevestigen",
   "dangerZone_confirmWord": "VERWIJDEREN",
@@ -807,6 +888,8 @@
   "educationSection_saveLabel": "Opslaan",
   "educationSection_savingLabel": "Opslaan…",
   "educationSection_startLabel": "Startdatum",
+  "educationSection_websiteLabel": "Website",
+  "educationSection_websitePlaceholder": "universiteit.nl",
   "embedJobs_metaDescription": "Bekijk open vacatures bij {boardName}.",
   "embedJobs_metaTitle": "Vacatures",
   "embedJobs_noJobsMatchText": "Geen vacatures gevonden met het filter van deze widget.",
@@ -923,6 +1006,19 @@
   "employerCompany_unpublishLabel": "Publicatie intrekken",
   "employerCompany_viewLabel": "Bekijken",
   "employerCompany_websiteLabel": "Website",
+  "employerCompany_websiteChangeEmailLabel": "E-mailadres op {domain}",
+  "employerCompany_websiteChangeEmailHint": "We sturen je een bevestigingslink.",
+  "employerCompany_websiteChangeDialogTitle": "Bevestig je nieuwe website",
+  "employerCompany_websiteChangeDialogDescription": "Om je website te wijzigen naar {domain}, bevestig je een e-mailadres op {domain}. Geen adres daar? Laat het board de wijziging beoordelen.",
+  "employerCompany_websiteChangeSendLinkLabel": "Link versturen",
+  "employerCompany_websiteChangeRequestReviewLabel": "Laat het board beoordelen",
+  "employerCompany_websiteChangeCancelLabel": "Annuleren",
+  "employerCompany_websiteChangeEmailMismatch": "Gebruik een e-mailadres op {domain}.",
+  "employerCompany_websiteChangeAwaitingLink": "De wijziging naar {domain} wacht tot je op de link in onze e-mail klikt.",
+  "employerCompany_websiteChangeAwaitingReview": "De wijziging naar {domain} wacht op goedkeuring van het board.",
+  "employerCompany_websiteChanged": "Je e-mailadres is bevestigd en de website van je bedrijf is gewijzigd.",
+  "employerCompany_websiteChangeInReview": "Je e-mailadres is bevestigd. Het board beoordeelt de wijziging van je website.",
+  "employerCompany_websiteChangeConflict": "Je website is niet gewijzigd: een ander bedrijf op dit board gebruikt dat domein nu.",
   "employerDashboard_addCompanyHeading": "Bedrijf toevoegen",
   "employerDashboard_cancelClaimLabel": "Claim intrekken",
   "employerDashboard_checkInboxText": "Controleer je inbox voor de verificatielink.",
@@ -990,6 +1086,9 @@
   "employerEditJob_subtitleText": "Werk hieronder de vacaturegegevens bij.",
   "employerInviteAccept_candidateBody": "Voor deze uitnodiging heb je een werkgeversaccount nodig.",
   "employerInviteAccept_title": "Uitnodiging accepteren",
+  "employerInviteJoin_accessRemovedBody": "{board} heeft je toegang tot {company} ingetrokken. Neem contact op met {board} om die te herstellen.",
+  "employerInviteJoin_accessRemovedBodyNoCompany": "{board} heeft je toegang tot dit bedrijf ingetrokken. Neem contact op met {board} om die te herstellen.",
+  "employerInviteJoin_accessRemovedTitle": "Je toegang tot dit bedrijf is ingetrokken",
   "employerInviteJoin_candidateBody": "{email} is bij {board} geregistreerd als werkzoekende.",
   "employerInviteJoin_candidateBodyNoEmail": "Dit e-mailadres is bij {board} geregistreerd als werkzoekende.",
   "employerInviteJoin_candidateHint": "Vraag om een uitnodiging op een ander werk-e-mailadres, of neem contact op met {board}.",
@@ -1131,6 +1230,7 @@
   "employerLanding_freeLabel": "Gratis",
   "employerLanding_jobPostingHeading": "Vacatures plaatsen",
   "employerLanding_manageBillingLabel": "Facturering beheren",
+  "employerLanding_compareAllPlansLabel": "Alle pakketten vergelijken",
   "employerLanding_noPlansText": "Er zijn momenteel geen pakketten beschikbaar.",
   "employerLanding_openingBillingLabel": "Openen…",
   "employerLanding_paymentReceivedBody": "Je toegang wordt nog bevestigd. Vernieuw deze pagina over een ogenblik. Er wordt niet opnieuw een bedrag afgeschreven.",
@@ -1146,6 +1246,7 @@
   "employerLanding_talentAccessHeading": "Toegang tot talent",
   "employerLanding_title": "Voor werkgevers",
   "employerLanding_upgradeLabel": "Upgraden",
+  "employerMembers_accessRemovedError": "Het board heeft deze persoon uit je bedrijf verwijderd. Vraag het board om deze persoon weer toe te laten.",
   "employerMembers_alreadyInvitedError": "Er staat al een uitnodiging open voor dit e-mailadres.",
   "employerMembers_alreadyMemberError": "Dit e-mailadres hoort al bij een teamlid.",
   "employerMembers_companyHeading": "Teamleden van {company}",
@@ -1230,6 +1331,7 @@
   "employerOnboarding_searchPlaceholder": "Bedrijven zoeken op naam…",
   "employerOnboarding_verifyBody": "Vul je zakelijke e-mailadres in om te bevestigen dat je bij {company} werkt. We sturen je daarna een verificatielink.",
   "employerOnboarding_verifyTitle": "Zakelijk e-mailadres verifiëren",
+  "employerOnboarding_workEmailDomainError": "Gebruik een e-mailadres op het websitedomein van je bedrijf ({domain}).",
   "employerOnboarding_yourCompaniesSubtitle": "Beheer de bedrijven waarmee je verbonden bent",
   "employerOnboarding_yourCompaniesTitle": "Jouw bedrijven",
   "employerPostJob_applyExternalLabel": "Kandidaten naar een externe URL of e-mailadres sturen",
@@ -1295,6 +1397,8 @@
   "experienceSection_savingLabel": "Opslaan…",
   "experienceSection_startLabel": "Startdatum",
   "experienceSection_titleLabel": "Functietitel",
+  "experienceSection_websiteLabel": "Website",
+  "experienceSection_websitePlaceholder": "bedrijf.nl",
   "footer_aboutHeading": "Over ons",
   "footer_aboutLabel": "Over ons",
   "footer_allRightsReservedText": "Alle rechten voorbehouden.",
@@ -1306,13 +1410,66 @@
   "footer_forCompaniesHeading": "Voor bedrijven",
   "footer_impressumLabel": "Juridische informatie",
   "footer_locationsLabel": "Locaties",
+  "footer_talentLocationsLabel": "Talent per locatie",
+  "footer_tipLabel": "Geef een fooi",
+  "footer_helpLabel": "Helpcentrum",
   "footer_poweredByText": "Mogelijk gemaakt door",
   "footer_privacyPolicyLabel": "Privacybeleid",
   "footer_resourcesHeading": "Bronnen",
   "footer_salariesLabel": "Salarissen",
   "footer_sitemapLabel": "Sitemap",
+  "footer_mcpLabel": "MCP",
   "footer_termsOfServiceLabel": "Gebruiksvoorwaarden",
   "footer_websiteLabel": "Website",
+  "help_title": "Helpcentrum",
+  "help_subtitleText": "Handleidingen en antwoorden op veelgestelde vragen.",
+  "help_metaDescription": "Handleidingen en antwoorden op veelgestelde vragen over {boardName}.",
+  "help_viewAllLabel": "Alle artikelen bekijken",
+  "help_backLabel": "Terug naar het helpcentrum",
+  "help_notFoundDescription": "Deze pagina is niet beschikbaar of niet meer gepubliceerd.",
+  "help_heroHeadline": "Helpcentrum van {boardName}",
+  "help_searchPlaceholder": "Zoek naar antwoorden…",
+  "help_articleCountText": [
+    {
+      "declarations": [
+        "input count",
+        "input countLabel",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "{countLabel} artikel",
+        "countPlural=*": "{countLabel} artikelen"
+      }
+    }
+  ],
+  "help_searchResultsHeading": [
+    {
+      "declarations": [
+        "input count",
+        "input countLabel",
+        "input query",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "{countLabel} resultaat voor ‘{query}’",
+        "countPlural=*": "{countLabel} resultaten voor ‘{query}’"
+      }
+    }
+  ],
+  "help_searchEmptyTitle": "Geen artikelen gevonden voor ‘{query}’",
+  "help_searchEmptyDescription": "Probeer andere woorden of blader door de categorieën.",
+  "help_searchResetLabel": "Alle categorieën tonen",
+  "help_contactTitle": "Nog steeds hulp nodig?",
+  "help_contactDescription": "Stuur ons een bericht, dan nemen we contact met je op.",
+  "helpCategory_metaDescription": "Helpartikelen over {category} van {boardName}.",
+  "helpCategory_articlesLabel": "Artikelen in {category}",
+  "helpCategory_notFoundTitle": "Categorie niet gevonden",
+  "helpArticle_notFoundTitle": "Artikel niet gevonden",
+  "helpArticle_updatedText": "Bijgewerkt op {date}",
+  "helpArticle_moreInCategoryTitle": "Meer in {category}",
+  "helpArticle_relatedTitle": "Gerelateerde artikelen",
   "home_blogDescription": "Gidsen en inzichten over werving van ons team.",
   "home_blogHeading": "Van onze blog",
   "home_candidateCtaButton": "Kandidaatprofiel aanmaken",
@@ -1359,6 +1516,7 @@
   "jobCard_aiRankedLabel": "Relevantie",
   "jobCard_featuredLabel": "Uitgelicht",
   "jobCard_relatedSearchesTitle": "Gerelateerde zoekopdrachten",
+  "jobCard_sortDistanceLabel": "Afstand",
   "jobCard_sortNewestLabel": "Datum",
   "jobCard_sortSalaryHighLabel": "Salaris: hoog naar laag",
   "jobDetailHead_titleAtCompany": "{title} bij {company}",
@@ -1366,6 +1524,10 @@
   "jobDetail_additionalDetailsHeading": "Aanvullende gegevens",
   "jobDetail_breadcrumbAriaLabel": "Broodkruimelpad",
   "jobDetail_categoriesHeading": "Categorieën",
+  "jobDetail_companyJobsFallbackLink": "Alle vacatures bij dit bedrijf",
+  "jobDetail_companyJobsLink": "Alle vacatures bij {company}",
+  "jobDetail_companySalariesFallbackLink": "Salarissen bij dit bedrijf",
+  "jobDetail_companySalariesLink": "Salarissen bij {company}",
   "jobDetail_customFieldNoLabel": "Nee",
   "jobDetail_customFieldYesLabel": "Ja",
   "jobDetail_educationLabel": "Opleiding",
@@ -1375,7 +1537,7 @@
   "jobDetail_locationsLabel": "Locaties",
   "jobDetail_metaDescription": "{company} zoekt een {title}. Solliciteer nu via {boardName}.",
   "jobDetail_metaDescriptionNoCompany": "Vacature voor {title}. Solliciteer nu via {boardName}.",
-  "jobDetail_metaDescriptionRemote": "{company} zoekt een {title} voor een functie op afstand. Solliciteer nu via {boardName}.",
+  "jobDetail_metaDescriptionRemote": "{company} zoekt een {title} voor een remote functie. Solliciteer nu via {boardName}.",
   "jobDetail_noDescriptionText": "Geen beschrijving opgegeven.",
   "jobDetail_noExperienceRequiredLabel": "Geen ervaring vereist",
   "jobDetail_posted": "Geplaatst op {date}",
@@ -1408,7 +1570,6 @@
   "jobSearch_anyWorkplaceLabel": "Alle werkplekken",
   "jobSearch_applyFiltersLabel": "Filters toepassen",
   "jobSearch_cancelLabel": "Annuleren",
-  "jobSearch_cappedCountLabel": "{count}+",
   "jobSearch_cappedResultsHint": "Resultaten {from} tot en met {to} worden getoond. Voeg filters toe of probeer een specifiekere zoekopdracht om meer te vinden.",
   "jobSearch_clearFiltersLabel": "Wissen",
   "jobSearch_contextualResultsHeading": "{count} {heading}",
@@ -1493,6 +1654,7 @@
   ],
   "jobSearch_retryLabel": "Opnieuw proberen",
   "jobSearch_searchButtonLabel": "Zoeken",
+  "jobSearch_browseLocationsLabel": "Vacatures per locatie bekijken",
   "jobSearch_selectedJobRegionLabel": "Geselecteerde vacature",
   "jobSearch_seniorityPlaceholder": "Elk ervaringsniveau",
   "jobSearch_senioritySelectedCount": "{count} geselecteerd",
@@ -1512,11 +1674,25 @@
   "label_employmentTemporary": "Tijdelijk",
   "label_employmentVolunteer": "Vrijwilligerswerk",
   "label_locationHybrid": "{place} (hybride)",
-  "label_locationRemoteIn": "Op afstand · {region}",
-  "label_locationRemoteWorldwide": "Op afstand (wereldwijd)",
+  "label_locationRemoteFirstAndMore": [
+    {
+      "declarations": [
+        "input first",
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "{first} + {count} andere",
+        "countPlural=*": "{first} + {count} andere"
+      }
+    }
+  ],
+  "label_locationRemoteIn": "Remote · {region}",
+  "label_locationRemoteWorldwide": "Remote (wereldwijd)",
   "label_remoteHybrid": "Hybride",
   "label_remoteOnSite": "Op locatie",
-  "label_remoteRemote": "Op afstand",
+  "label_remoteRemote": "Remote",
   "label_salaryTimeframePerDay": "Per dag",
   "label_salaryTimeframePerHour": "Per uur",
   "label_salaryTimeframePerMonth": "Per maand",
@@ -1664,6 +1840,8 @@
   "searchRadius_withinOption": "Binnen {distance}",
   "searchRadius_menuLabel": "Afstand",
   "searchRadius_triggerLabel": "Afstand: {distance}",
+  "searchRadius_distanceAway": "op {distance} afstand",
+  "searchRadius_distanceUnderOneAway": "op minder dan {distance} afstand",
   "locationSkillPage_jobsHeading": "Vacatures voor {skill} in {place}",
   "locationSkillPage_jobsCountHeading": [
     {
@@ -1678,6 +1856,147 @@
       "match": {
         "countPlural=one": "{countLabel} vacature voor {skill} in {place}",
         "countPlural=*": "{countLabel} vacatures voor {skill} in {place}"
+      }
+    }
+  ],
+  "workArrangementPage_remoteJobsHeading": "Remote vacatures",
+  "workArrangementPage_remoteJobsCountHeading": [
+    {
+      "declarations": [
+        "input count",
+        "input countLabel",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "{countLabel} remote vacature",
+        "countPlural=*": "{countLabel} remote vacatures"
+      }
+    }
+  ],
+  "workArrangementCategoryPage_remoteJobsHeading": "Remote vacatures in {category}",
+  "workArrangementCategoryPage_remoteJobsCountHeading": [
+    {
+      "declarations": [
+        "input count",
+        "input countLabel",
+        "input category",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "{countLabel} remote vacature in {category}",
+        "countPlural=*": "{countLabel} remote vacatures in {category}"
+      }
+    }
+  ],
+  "workArrangementSkillPage_remoteJobsHeading": "Remote vacatures voor {skill}",
+  "workArrangementSkillPage_remoteJobsCountHeading": [
+    {
+      "declarations": [
+        "input count",
+        "input countLabel",
+        "input skill",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "{countLabel} remote vacature voor {skill}",
+        "countPlural=*": "{countLabel} remote vacatures voor {skill}"
+      }
+    }
+  ],
+  "workArrangementPage_hybridJobsHeading": "Hybride vacatures",
+  "workArrangementPage_hybridJobsCountHeading": [
+    {
+      "declarations": [
+        "input count",
+        "input countLabel",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "{countLabel} hybride vacature",
+        "countPlural=*": "{countLabel} hybride vacatures"
+      }
+    }
+  ],
+  "workArrangementCategoryPage_hybridJobsHeading": "Hybride vacatures in {category}",
+  "workArrangementCategoryPage_hybridJobsCountHeading": [
+    {
+      "declarations": [
+        "input count",
+        "input countLabel",
+        "input category",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "{countLabel} hybride vacature in {category}",
+        "countPlural=*": "{countLabel} hybride vacatures in {category}"
+      }
+    }
+  ],
+  "workArrangementSkillPage_hybridJobsHeading": "Hybride vacatures voor {skill}",
+  "workArrangementSkillPage_hybridJobsCountHeading": [
+    {
+      "declarations": [
+        "input count",
+        "input countLabel",
+        "input skill",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "{countLabel} hybride vacature voor {skill}",
+        "countPlural=*": "{countLabel} hybride vacatures voor {skill}"
+      }
+    }
+  ],
+  "workArrangementPage_onSiteJobsHeading": "Vacatures op locatie",
+  "workArrangementPage_onSiteJobsCountHeading": [
+    {
+      "declarations": [
+        "input count",
+        "input countLabel",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "{countLabel} vacature op locatie",
+        "countPlural=*": "{countLabel} vacatures op locatie"
+      }
+    }
+  ],
+  "workArrangementCategoryPage_onSiteJobsHeading": "Vacatures op locatie in {category}",
+  "workArrangementCategoryPage_onSiteJobsCountHeading": [
+    {
+      "declarations": [
+        "input count",
+        "input countLabel",
+        "input category",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "{countLabel} vacature op locatie in {category}",
+        "countPlural=*": "{countLabel} vacatures op locatie in {category}"
+      }
+    }
+  ],
+  "workArrangementSkillPage_onSiteJobsHeading": "Vacatures op locatie voor {skill}",
+  "workArrangementSkillPage_onSiteJobsCountHeading": [
+    {
+      "declarations": [
+        "input count",
+        "input countLabel",
+        "input skill",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "{countLabel} vacature op locatie voor {skill}",
+        "countPlural=*": "{countLabel} vacatures op locatie voor {skill}"
       }
     }
   ],
@@ -1779,6 +2098,7 @@
   "memberships_connectCompanyText": "Koppel eerst een goedgekeurd bedrijf. Open je werkgeversdashboard om een bedrijf toe te voegen.",
   "memberships_contactCtaFallback": "Neem contact op",
   "memberships_contactPriceFallback": "Prijs op maat",
+  "memberships_continueToPostLabel": "Ga verder met je vacature",
   "memberships_joinDashboardText": "Het team van het vacatureplatform kent lidmaatschappen toe. Open je werkgeversdashboard om door te gaan.",
   "memberships_joinLabel": "Word lid",
   "memberships_loadMoreLabel": "Toon meer leden",
@@ -1886,6 +2206,11 @@
   "collectionField_searchPlaceholder": "Zoek om toe te voegen…",
   "collectionField_maxSelectionsText": "Kies er maximaal {count}.",
   "collectionField_unavailableEntryLabel": "Niet-beschikbaar item",
+  "customField_privateNote": "Alleen jij en het board kunnen dit zien.",
+  "collectionField_entryLegend": "Item {number}",
+  "collectionField_addEntryLabel": "Nog een toevoegen",
+  "collectionField_removeEntryLabel": "Verwijderen",
+  "collectionField_removeEntryAriaLabel": "Item {number} verwijderen",
   "planComposed_featuredListing": "Een uitgelichte vacature van {days} dagen",
   "planComposed_featuredName": "Uitgelichte vacature",
   "planComposed_maxActiveJobs": "Tot {count} actieve vacatures",
@@ -1937,9 +2262,12 @@
   "postCheckout_canceledTitle": "Afrekenen geannuleerd",
   "postCheckout_successBody": "Je vacature wordt gepubliceerd en verschijnt zo op het vacatureplatform. Je ontvangt het betaalbewijs per e-mail.",
   "postCheckout_successTitle": "Betaling ontvangen",
+  "postGate_alreadyMemberText": "Al lid?",
   "postGate_becomeMemberLabel": "Lid worden",
   "postGate_bodyText": "Alleen leden kunnen op dit vacatureplatform vacatures plaatsen.",
   "postGate_contactText": "Toegang nodig? Mail naar {email}.",
+  "postGate_joinHeading": "Word lid om vacatures te plaatsen",
+  "postGate_joinText": "Alleen leden kunnen op {boardName} vacatures plaatsen. Kies een lidmaatschap om te beginnen.",
   "postGate_postAsCompanyLabel": "Plaats vanuit je bedrijfsdashboard",
   "postGate_signInLabel": "Inloggen",
   "postJob_applicationUrlLabel": "Sollicitatie-URL",
@@ -1965,9 +2293,11 @@
   "postJob_logoPreviewAlt": "Voorbeeld van bedrijfslogo",
   "postJob_noPlansBody": "Plaatsen is op dit moment niet beschikbaar. Probeer het later opnieuw.",
   "postJob_noPlansTitle": "Er zijn geen vacatureplaatsingspakketten beschikbaar.",
+  "postJob_notTakingPostsText": "Je kunt hier nog geen vacatures plaatsen.",
+  "postJob_contactBoardLabel": "Contact opnemen met {board}",
   "postJob_officeLocationsLabel": "Locatie",
   "postJob_officeLocationsPlaceholder": "Voeg een stad toe…",
-  "postJob_officeLocationsRemoteHelperText": "Optioneel voor functies op afstand. Voeg steden toe waar een kantoor beschikbaar is.",
+  "postJob_officeLocationsRemoteHelperText": "Optioneel voor remote functies. Voeg steden toe waar een kantoor beschikbaar is.",
   "postJob_officeLocationsRequiredError": "Voeg ten minste één locatie toe.",
   "postJob_pendingBody": "Je vacature wacht op goedkeuring van de beheerder van dit vacatureplatform.",
   "postJob_pendingTitle": "Ingediend ter beoordeling",
@@ -2096,6 +2426,7 @@
   "profileForm_searchStatusLabel": "Zoekstatus",
   "profileForm_searchStatusNotLooking": "Niet op zoek",
   "profileForm_searchStatusOpenToOffers": "Open voor aanbiedingen",
+  "profileForm_searchStatusDescription": "Als je actief op zoek bent of openstaat voor aanbiedingen, zien ingelogde werkgevers ongeveer wanneer je voor het laatst actief was.",
   "profileForm_visibilityHidden": "Verborgen",
   "profileForm_visibilityLabel": "Profielzichtbaarheid",
   "profileForm_visibilityLoggedInOnly": "Alleen ingelogde leden",
@@ -2175,6 +2506,7 @@
   "salaryDetail_placeMetaDescriptionWithData": "Salarissen in {place}: {range} per jaar, op basis van {jobCount} vacatures.",
   "salaryDetail_relatedSkills": "Verwante vaardigheden",
   "salaryDetail_relatedTitles": "Verwante functies",
+  "salaryDetail_roleJobsLink": "Vacatures in {title} bekijken",
   "salaryDetail_seeAllLocationsLabel": "Alle locaties bekijken",
   "salaryDetail_seeAllSkillsInPlaceLabel": "Alle vaardigheden in {place} bekijken",
   "salaryDetail_seeAllTitlesInPlaceLabel": "Alle functies in {place} bekijken",
@@ -2271,7 +2603,10 @@
   "salaryHub_locationsMetaTitle": "Salarissen per locatie",
   "salaryHub_metaDescription": "Bekijk salarisgegevens per bedrijf, functie, vaardigheid en locatie op {boardName}.",
   "salaryHub_metaTitle": "Salarissen",
-  "salaryHub_seeAllLabel": "Alles bekijken →",
+  "salaryHub_seeAllCompaniesLabel": "Alle salarissen per bedrijf",
+  "salaryHub_seeAllLocationsLabel": "Alle salarissen per locatie",
+  "salaryHub_seeAllSkillsLabel": "Alle salarissen per vaardigheid",
+  "salaryHub_seeAllTitlesLabel": "Alle salarissen per functietitel",
   "salaryHub_skillsEmptyTitle": "Nog geen salarisgegevens per vaardigheid",
   "salaryHub_skillsHeading": "Salarissen per vaardigheid",
   "salaryHub_skillsMetaDescription": "Gemiddelde salarissen per vaardigheid op {boardName}.",
@@ -2327,14 +2662,17 @@
   "settings_backToAccountLabel": "Terug naar je account",
   "settings_channelApplicationUpdate": "updates over sollicitaties",
   "settings_channelMessage": "berichten",
+  "settings_channelRecommendedJobs": "passende vacatures",
   "settings_emailNotificationsText": "E-mailmeldingen",
-  "settings_goToAccountLabel": "Naar je account",
   "settings_linkExpiredBody": "Deze afmeldlink is ongeldig of verlopen. Log in om je e-mailvoorkeuren te beheren.",
   "settings_linkExpiredHeading": "Link verlopen",
-  "settings_signInLabel": "Inloggen",
+  "settings_allEmailSettingsLink": "Log in om al je e-mailinstellingen te beheren",
+  "settings_unsubscribeBody": "Dit stopt alleen de e-mails over {channel}. Je andere e-mails van {board} blijven zoals ze zijn.",
+  "settings_unsubscribeTitle": "Geen e-mails meer over {channel} van {board}",
   "settings_title": "Instellingen",
   "settings_unsubscribedBody": "Je ontvangt geen e-mails meer over {channel}. Je kunt ze op elk moment weer inschakelen via je accountinstellingen.",
   "settings_unsubscribedHeading": "Je bent afgemeld",
+  "settings_unsubscribeCta": "Afmelden voor e-mails over {channel}",
   "siteFooter_cavunoLabel": "Cavuno",
   "siteHeader_accountLabel": "Account",
   "siteHeader_addNewCompanyLabel": "Nieuw bedrijf toevoegen",
@@ -2363,14 +2701,23 @@
     }
   ],
   "skillPage_notFoundText": "Vaardigheid niet gevonden.",
-  "skillsSection_addLabel": "Vaardigheid toevoegen",
-  "skillsSection_addSkillLabel": "Vaardigheid",
+  "interestedRolesSection_addLabel": "Functies toevoegen",
+  "interestedRolesSection_description": "Passende vacatures worden hierop gebaseerd.",
+  "interestedRolesSection_heading": "Gewenste functies",
+  "interestedRolesSection_inputPlaceholder": "Typ een functie en druk op Enter",
+  "interestedRolesSection_removeRoleAriaLabel": "{role} verwijderen",
+  "interestedRolesSection_tooLongError": "Elke functie mag maximaal {max} tekens hebben",
+  "interestedRolesSection_tooManyError": "Maximaal {max} functies",
+  "skillsSection_addLabel": "Vaardigheden toevoegen",
   "skillsSection_cancelLabel": "Annuleren",
-  "skillsSection_emptyText": "Je hebt nog geen vaardigheden toegevoegd.",
+  "skillsSection_description": "Werkgevers zoeken hierop, en passende vacatures gebruiken ze ook.",
+  "skillsSection_editLabel": "Bewerken",
   "skillsSection_heading": "Vaardigheden",
+  "skillsSection_inputPlaceholder": "Typ een vaardigheid en druk op Enter",
   "skillsSection_removeSkillAriaLabel": "{skill} verwijderen",
   "skillsSection_saveLabel": "Opslaan",
   "skillsSection_savingLabel": "Opslaan…",
+  "skillsSection_tooManyError": "Maximaal {max} vaardigheden",
   "talentDirectory_candidateFallbackLabel": "Kandidaat",
   "talentDirectory_emptyText": "Er zijn nog geen kandidaten.",
   "talentDirectory_loadMoreLabel": "Meer laden",
@@ -2384,6 +2731,24 @@
   "talentDirectory_searchPlaceholder": "Kandidaten zoeken…",
   "talentDirectory_signInLabel": "Inloggen",
   "talentDirectory_title": "Talent",
+  "talentLocationsIndex_emptyText": "Nog geen locaties.",
+  "talentLocationsIndex_heading": "Talent per locatie",
+  "talentLocationPage_heading": "Talent in {place}",
+  "talentLocationPage_countHeading": [
+    {
+      "declarations": [
+        "input count",
+        "input countLabel",
+        "input place",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "{countLabel} kandidaat in {place}",
+        "countPlural=*": "{countLabel} kandidaten in {place}"
+      }
+    }
+  ],
   "talentFilters_anyRelocateOption": "Alle verhuisvoorkeuren",
   "talentFilters_anyStatusOption": "Alle statussen",
   "talentFilters_applyLabel": "Filters toepassen",
@@ -2402,6 +2767,7 @@
   "talentFilters_seniorityLabel": "Ervaringsniveau",
   "talentFilters_skillLabel": "Vaardigheid",
   "talentFilters_sortBestMatch": "Beste match",
+  "talentFilters_sortDistance": "Afstand",
   "talentFilters_sortLabel": "Sorteren",
   "talentFilters_sortNewest": "Nieuwste",
   "talentFilters_statusActive": "Actief op zoek",
@@ -2418,6 +2784,8 @@
   "talentLists_kindLabel": "Beginnen met",
   "talentLists_linkJobEmpty": "Koppelen aan een vacature",
   "talentLists_linkJobNone": "Niet gekoppeld",
+  "talentLists_linkJobHint": "Iedereen die hier is opgeslagen, komt op de shortlist van de vacature.",
+  "talentLists_linkedToast": "Iedereen die hier is opgeslagen, komt op de shortlist van {job}.",
   "talentLists_listsHeading": "Lijsten",
   "talentLists_nameLabel": "Naam",
   "talentLists_namePlaceholder": "Engineers in Berlijn…",
@@ -2426,10 +2794,82 @@
   "talentLists_sourcedHeading": "Zelf gevonden kandidaten",
   "talentLists_triggerLabel": "Opgeslagen zoekopdrachten",
   "talentMessage_description": "Stel jezelf voor en leg uit waarom je contact opneemt.",
+  "talentMessage_freeTrialBody": [
+    {
+      "declarations": [
+        "input count",
+        "input countLabel",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "Dit is je laatste gratis gesprek.",
+        "countPlural=*": "Hiermee begin je een van je {countLabel} gratis gesprekken."
+      }
+    }
+  ],
   "talentMessage_title": "Bericht aan {name}",
   "talentSave_jobLabel": "Op shortlist zetten voor",
-  "talentSave_saveLabel": "Op shortlist zetten",
-  "talentSave_savedLabel": "Op shortlist",
+  "talentSave_saveLabel": "Opslaan",
+  "talentSave_savedLabel": "Opgeslagen",
+  "talentSave_shortlistLabel": "Op shortlist",
+  "talentSave_shortlistedLabel": "Op shortlist gezet",
+  "talentSave_membershipsError": "De opgeslagen zoekopdrachten van deze persoon konden niet worden geladen. Sluit en open opnieuw om het nog eens te proberen.",
+  "talentSave_listsLabel": "Opslaan in",
+  "talentSaved_showLabel": "Tonen",
+  "talentSaved_allCandidatesOption": "Alle kandidaten",
+  "talentSaved_savedOption": [
+    {
+      "declarations": [
+        "input count",
+        "input countLabel",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "{countLabel} opgeslagen",
+        "countPlural=*": "{countLabel} opgeslagen"
+      }
+    }
+  ],
+  "talentSaved_savedCountOption": [
+    {
+      "declarations": [
+        "input count",
+        "input countLabel",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "{countLabel} opgeslagen",
+        "countPlural=*": "{countLabel} opgeslagen"
+      }
+    }
+  ],
+  "talentSaved_stageLabel": "Fase",
+  "talentSaved_anyStageOption": "Elke fase",
+  "talentSaved_emptyTitle": "Nog niemand opgeslagen",
+  "talentSaved_emptyText": "Sla kandidaten op in deze zoekopdracht met de bladwijzer op hun kaart.",
+  "talentSaved_noMatchTitle": "Geen opgeslagen mensen gevonden",
+  "talentSaved_noMatchText": "Geen van de hier opgeslagen mensen past bij deze filters.",
+  "talentSaved_showAllAction": "Alle opgeslagen mensen tonen",
+  "talentSaved_loadingLabel": "Opgeslagen mensen laden…",
+  "talentSaved_errorText": "De hier opgeslagen mensen konden niet worden geladen. Probeer het opnieuw.",
+  "talentSaved_hiddenByFilters": [
+    {
+      "declarations": [
+        "input hidden",
+        "input hiddenLabel",
+        "local hiddenPlural = hidden: plural"
+      ],
+      "selectors": ["hiddenPlural"],
+      "match": {
+        "hiddenPlural=one": "{hiddenLabel} opgeslagen persoon wordt verborgen door deze filters.",
+        "hiddenPlural=*": "{hiddenLabel} opgeslagen mensen worden verborgen door deze filters."
+      }
+    }
+  ],
+  "talentSearch_browseLocationsLabel": "Talent per locatie bekijken",
   "talentSearch_detailErrorTitle": "Het profiel kon niet worden geladen",
   "talentSearch_detailLoadingLabel": "Profielgegevens laden…",
   "talentSearch_employmentApprenticeship": "Leerwerkplek",
@@ -2450,7 +2890,7 @@
   "talentSearch_foundViaThisBoard": "Gevonden via deze vacaturesite",
   "talentSearch_locationHybrid": "Hybride",
   "talentSearch_locationOnSite": "Op locatie",
-  "talentSearch_locationRemote": "Op afstand",
+  "talentSearch_locationRemote": "Remote",
   "talentSearch_messageLabel": "Bericht sturen",
   "talentSearch_noMatchText": "Er zijn geen kandidaten die aan deze filters voldoen.",
   "talentSearch_proficiencyElementary": "Basiskennis",
@@ -2491,6 +2931,78 @@
       }
     }
   ],
+  "talentSearchRadius_exactScope": [
+    {
+      "declarations": [
+        "input from",
+        "input to",
+        "input count",
+        "input countLabel",
+        "input exactPlace",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "{countLabel} kandidaat {exactPlace}",
+        "countPlural=*": "{from}–{to} kandidaten {exactPlace}"
+      }
+    }
+  ],
+  "talentSearchRadius_exactScopeLast": [
+    {
+      "declarations": [
+        "input to",
+        "input count",
+        "input countLabel",
+        "input exactPlace",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "{to} van {countLabel} kandidaat {exactPlace}",
+        "countPlural=*": "{to} van {countLabel} kandidaten {exactPlace}"
+      }
+    }
+  ],
+  "talentSearchRadius_exactScopeUncounted": "Je ziet kandidaten {exactPlace}",
+  "talentSearchRadius_exactEmpty": "Geen kandidaten {exactPlace}",
+  "talentSearchRadius_withinScope": [
+    {
+      "declarations": [
+        "input from",
+        "input to",
+        "input count",
+        "input countLabel",
+        "input distance",
+        "input place",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "{countLabel} kandidaat binnen {distance} van {place}",
+        "countPlural=*": "{from}–{to} kandidaten binnen {distance} van {place}"
+      }
+    }
+  ],
+  "talentSearchRadius_withinScopeLast": [
+    {
+      "declarations": [
+        "input to",
+        "input count",
+        "input countLabel",
+        "input distance",
+        "input place",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "{to} van {countLabel} kandidaat binnen {distance} van {place}",
+        "countPlural=*": "{to} van {countLabel} kandidaten binnen {distance} van {place}"
+      }
+    }
+  ],
+  "talentSearchRadius_withinScopeUncounted": "Je ziet kandidaten binnen {distance} van {place}",
+  "talentSearchRadius_withinEmpty": "Geen kandidaten binnen {distance} van {place}",
   "talentSearch_retryLabel": "Opnieuw proberen",
   "talentSearch_selectedProfileRegionLabel": "Geselecteerd profiel",
   "talentSearch_skillLabel": "Vaardigheid",
@@ -2498,8 +3010,16 @@
   "talentSearch_statusActivelyLooking": "Actief op zoek",
   "talentSearch_statusNotLooking": "Niet op zoek",
   "talentSearch_statusOpenToOffers": "Open voor aanbiedingen",
+  "talentSearch_lastActiveToday": "Vandaag actief",
+  "talentSearch_lastActiveThisWeek": "Deze week actief",
+  "talentSearch_lastActiveThisMonth": "Deze maand actief",
+  "talentSearch_lastActiveLast3Months": "Actief in de afgelopen 3 maanden",
+  "talentSearch_lastActiveOver3Months": "Meer dan 3 maanden geleden actief",
   "talentSearch_upgradeToMessageLabel": "Upgraden om berichten te sturen",
   "talentSearch_viewProfileLabel": "Profiel bekijken",
+  "talentUnlock_chooseCompanyBody": "Kies het bedrijf waarvan je de toegang tot kandidaten wilt gebruiken.",
+  "talentUnlock_chooseCompanyLabel": "Kies een bedrijf",
+  "talentUnlock_companyLabel": "Bedrijf",
   "talentUnlock_confirmAction": "Profiel ontgrendelen",
   "talentUnlock_confirmBody": "Hiermee gebruik je één profieltegoed van het talentabonnement van je bedrijf.",
   "talentUnlock_confirmTitle": "Dit profiel ontgrendelen?",
@@ -2514,6 +3034,20 @@
       "match": {
         "countPlural=one": "Nog {countLabel} profieltegoed beschikbaar.",
         "countPlural=*": "Nog {countLabel} profieltegoeden beschikbaar."
+      }
+    }
+  ],
+  "talentUnlock_freeTrialBody": [
+    {
+      "declarations": [
+        "input count",
+        "input countLabel",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "Dit is je laatste gratis profieltegoed.",
+        "countPlural=*": "Dit gebruikt een van je {countLabel} gratis profieltegoeden."
       }
     }
   ],
@@ -2550,5 +3084,529 @@
   "ui_sidebarDescription": "Toont de zijbalk op mobiele apparaten.",
   "ui_sidebarTitle": "Zijbalk",
   "ui_sidebarToggleLabel": "Zijbalk openen of sluiten",
-  "candidatePaywallLock_includedLabel": "Inbegrepen bij dit abonnement"
+  "candidatePaywallLock_includedLabel": "Inbegrepen bij dit abonnement",
+  "authLinkConfirm_title": "Aanmelden bevestigen",
+  "authLinkConfirm_body": "Ga alleen verder als je deze aanmeldlink hebt aangevraagd. Doorgaan kan het account wijzigen waarmee je bent aangemeld.",
+  "authLinkConfirm_continueLabel": "Doorgaan met aanmelden",
+  "authLinkConfirm_pendingLabel": "Bezig met aanmelden…",
+  "settingsEmail_editPendingLabel": "Bevestiging wijzigen of opnieuw verzenden",
+  "threadView_loadMoreMessagesLabel": "Meer berichten laden",
+  "checkout_loadErrorText": "Het afrekenen kon niet worden geladen. Probeer het opnieuw.",
+  "checkout_processingText": "Je betaling wordt verwerkt. Toegang wordt geactiveerd zodra deze is bevestigd.",
+  "checkout_failedText": "Je betaling is mislukt. Kies een abonnement om het opnieuw te proberen.",
+  "checkout_incompleteText": "Het afrekenen is niet voltooid. Ga terug naar de abonnementen en probeer het opnieuw.",
+  "checkout_pendingTitle": "Toegang nog niet bevestigd",
+  "checkout_pendingText": "De toegang is nog niet bevestigd. Controleer het zo opnieuw.",
+  "nav_products": "Producten",
+  "accountShell_purchasesNav": "Aankopen",
+  "boardError_productSoldOutText": "Dit product is uitverkocht.",
+  "boardError_productEmailInvalidText": "Vul een geldig e-mailadres in.",
+  "boardError_productEmailBlockedText": "Dit e-mailadres kan niet worden gebruikt voor deze aankoop.",
+  "boardError_productAmountBelowMinimumText": "Het bedrag is lager dan de minimumprijs.",
+  "boardError_productAmountInvalidText": "Vul een bedrag in, bijvoorbeeld 12 of 12,50.",
+  "boardError_productAnswersInvalidText": "Controleer je antwoorden op de vragen hierboven.",
+  "boardError_purchaseEmailMismatchText": "Dit is niet het e-mailadres waarmee is gekocht.",
+  "boardError_purchaseFilePreparingText": "Je exemplaar wordt nog voorbereid. We mailen je zodra het klaar is.",
+  "boardError_purchaseDownloadLimitText": "Je hebt geen downloads meer voor dit bestand. Neem contact op met het platform om ze te resetten.",
+  "boardError_purchaseReviewInvalidText": "Kies tussen 1 en 5 sterren.",
+  "boardError_purchaseDownloadAllText": "Deze bestanden kunnen niet samen worden gedownload. Download elk bestand los.",
+  "boardError_purchaseRefundedText": "Deze aankoop is terugbetaald.",
+  "products_metaTitle": "Producten",
+  "products_metaDescription": "Gidsen, sjablonen en rapporten van {boardName}.",
+  "productSearchBar_placeholderText": "Producten zoeken…",
+  "products_priceFilterLabel": "Prijs",
+  "products_anyPriceLabel": "Elke prijs",
+  "products_freePriceLabel": "Gratis",
+  "products_paidPriceLabel": "Betaald",
+  "products_sortLabel": "Sorteren",
+  "products_sortFeaturedLabel": "Uitgelicht",
+  "products_sortNewestLabel": "Nieuwste",
+  "products_sortRatingLabel": "Best beoordeeld",
+  "products_sortPriceLabel": "Prijs: laag naar hoog",
+  "products_resultsRegionLabel": "Producten",
+  "products_emptyText": "Nog geen producten. Kom snel terug.",
+  "products_noMatchText": "Geen producten gevonden. Probeer andere woorden of wis de filters.",
+  "product_metaDescription": "{productName} van {boardName}.",
+  "product_priceFree": "Gratis",
+  "product_pricePayWhatYouWant": "{minimum}+",
+  "product_payWhatYouWantHint": "Betaal wat je wilt",
+  "product_ratingShort": "{rating} ({count})",
+  "product_soldOutLabel": "Uitverkocht",
+  "product_detailYes": "Ja",
+  "product_detailNo": "Nee",
+  "product_youBoughtThisText": "Je hebt dit gekocht",
+  "product_openDownloadPageAction": "Downloadpagina openen",
+  "product_buyAgainAction": "Opnieuw kopen",
+  "product_linkTypeLabel": "Link",
+  "product_buyAction": "Nu kopen",
+  "product_getFreeAction": "Gratis downloaden",
+  "product_alreadyBoughtText": "Al gekocht?",
+  "product_getDownloadLinkAction": "Vraag je downloadlink op",
+  "product_shareAction": "Delen",
+  "product_youGetHeading": "Je krijgt",
+  "product_pagesLabel": "Pagina's",
+  "product_filesLabel": "Bestanden",
+  "product_refundPolicyLabel": "Terugbetalingsbeleid:",
+  "product_purchaseRegionLabel": "Dit product kopen",
+  "product_galleryLabel": "Productafbeeldingen",
+  "product_showImageLabel": "Afbeelding {index} tonen",
+  "product_reviewsHeading": "Beoordelingen",
+  "product_noReviewsText": "Nog geen beoordelingen.",
+  "product_verifiedBuyerLabel": "Geverifieerde koper",
+  "product_anonymousBuyerLabel": "Een koper",
+  "product_operatorReplyLabel": "Reactie van het platform:",
+  "product_showAllReviewsAction": "Meer beoordelingen tonen",
+  "product_freeStepTitle": "Waar mogen we het naartoe sturen?",
+  "product_paidStepTitle": "Voordat je betaalt",
+  "product_emailLabel": "E-mail",
+  "product_emailForDownloadLabel": "E-mail voor je download",
+  "product_emailSuggestionText": "Bedoelde je {email}?",
+  "product_amountLabel": "Jouw prijs",
+  "product_amountHelpText": "Betaal {minimum} of meer.",
+  "product_amountBelowMinimumText": "Het minimum is {minimum}.",
+  "product_choosePlaceholder": "Kies…",
+  "product_answerRequiredText": "Beantwoord deze vraag om verder te gaan.",
+  "product_checkboxRequiredText": "Vink dit vakje aan om verder te gaan.",
+  "product_requiredLabel": "(verplicht)",
+  "product_sendFilesAction": "Stuur me de bestanden",
+  "product_continueToPaymentAction": "Verder naar betalen",
+  "product_checkoutDialogDescription": "{productName} · {price}",
+  "product_completePurchaseTitle": "Rond je aankoop af",
+  "product_backToProductAction": "Terug naar product",
+  "product_confirmingTitle": "Je betaling wordt bevestigd…",
+  "product_confirmingText": "Dit duurt meestal een paar seconden. Daarna openen je bestanden.",
+  "product_paymentPendingText": "Je betaling is nog niet binnen. We mailen je downloadlink zodra dat zo is.",
+  "product_accessRemovedText": "De toegang tot deze aankoop is ingetrokken. Neem contact op met het platform als dit niet klopt.",
+  "product_notFoundTitle": "Product niet gevonden",
+  "product_notFoundText": "Dit product is niet meer beschikbaar.",
+  "product_previousImageLabel": "Vorige afbeelding",
+  "product_nextImageLabel": "Volgende afbeelding",
+  "product_imagePositionText": "Afbeelding {index} van {count}",
+  "product_ratingDistributionLabel": "Verdeling van de beoordelingen",
+  "purchaseResend_title": "Vraag je downloadlink op",
+  "purchaseResend_description": "Vul het e-mailadres in waarmee je hebt gekocht, dan sturen we de link opnieuw.",
+  "purchaseResend_submitAction": "Mail me de link",
+  "purchaseResend_sentText": "Als met dit e-mailadres is gekocht, is de link onderweg. Kijk in je inbox.",
+  "purchase_metaTitle": "Je download",
+  "purchase_completeLabel": "Aankoop voltooid",
+  "purchase_claimedLabel": "Het is van jou",
+  "purchase_emailedText": "We hebben deze pagina naar {email} gemaild, zodat je altijd terug kunt komen.",
+  "purchase_filesHeading": "Je bestanden",
+  "purchase_downloadAllAction": "Alles downloaden",
+  "purchase_downloadAction": "Downloaden",
+  "purchase_openAction": "Openen",
+  "purchase_opensInText": "Opent op {host}",
+  "purchase_stampedLabel": "Voor jou gemarkeerd",
+  "purchase_preparingLabel": "Je exemplaar wordt voorbereid…",
+  "purchase_preparingNote": "Je pdf krijgt je e-mailadres als stempel. We mailen je zodra hij klaar is, meestal binnen een minuut.",
+  "purchase_limitReachedLabel": "Geen downloads meer",
+  "purchase_orderRegionLabel": "Je bestelling",
+  "purchase_orderHeading": "Bestelling",
+  "purchase_offerHeading": "Misschien vind je dit ook leuk",
+  "purchase_offerCardEndsInDays": "Aanbieding eindigt over {days} d {hours} u",
+  "purchase_offerCardEndsInHours": "Aanbieding eindigt over {hours} u {minutes} min",
+  "purchase_offerJustForYou": "Aanbieding speciaal voor jou",
+  "purchase_offerUsualPrice": "Normale prijs: {price}",
+  "purchase_offerBuyAction": "Koop voor {price}",
+  "purchase_offerViewAction": "Bekijk product",
+  "purchase_offerDiscountBadge": "{percent}% korting voor jou",
+  "purchase_offerEndsInDays": "Korting eindigt over {days} d {hours} u",
+  "purchase_offerEndsInHours": "Korting eindigt over {hours} u {minutes} min",
+  "boardError_productOfferInvalidText": "Deze aanbieding is niet meer beschikbaar. Je kunt nog kopen voor de gewone prijs.",
+  "purchase_paidOnLabel": "Betaald op {date}",
+  "purchase_claimedOnLabel": "Ontvangen op {date}",
+  "purchase_viewReceiptAction": "Bon bekijken",
+  "purchase_resendAction": "Mail me deze link opnieuw",
+  "purchase_resentText": "Verstuurd naar {email}.",
+  "purchase_createAccountText": "Maak een account aan om al je aankopen op één plek te bewaren.",
+  "purchase_createAccountAction": "Account aanmaken",
+  "purchase_libraryAction": "Al je aankopen",
+  "purchase_rateHeading": "Beoordeel dit product",
+  "purchase_yourReviewHeading": "Jouw beoordeling",
+  "purchase_ratingLabel": "Beoordeling",
+  "purchase_reviewCommentLabel": "Beoordeling",
+  "purchase_reviewCommentPlaceholder": "Wat vond je ervan? (optioneel)",
+  "purchase_reviewNameLabel": "Naam bij je beoordeling",
+  "purchase_reviewNameHelp": "Optioneel. Laat leeg om zonder naam te plaatsen.",
+  "purchase_postReviewAction": "Beoordeling plaatsen",
+  "purchase_updateReviewAction": "Beoordeling bijwerken",
+  "purchase_reviewSavedText": "Bedankt, je beoordeling is opgeslagen.",
+  "purchase_reviewHiddenText": "Het platform heeft deze beoordeling verborgen op de productpagina.",
+  "purchase_reviewStarsRequiredText": "Kies een aantal sterren.",
+  "purchaseConfirm_title": "Bevestig je e-mailadres",
+  "purchaseConfirm_description": "Deze downloadlink is al eerder geopend. Vul het e-mailadres in waarmee is gekocht om verder te gaan.",
+  "purchaseConfirm_submitAction": "Doorgaan",
+  "purchaseUnavailable_title": "Deze download is niet beschikbaar",
+  "purchaseUnavailable_notFoundText": "We konden deze aankoop niet vinden. Controleer de link in je e-mail.",
+  "purchaseUnavailable_refundedText": "Deze aankoop is terugbetaald, dus de bestanden zijn niet meer beschikbaar.",
+  "purchaseUnavailable_accessRemovedText": "De toegang tot deze aankoop is ingetrokken. Neem contact op met het platform als dit niet klopt.",
+  "purchaseUnavailable_awaitingPaymentText": "Deze betaling is nog niet binnen. We mailen je link zodra dat zo is.",
+  "purchaseUnavailable_unavailableText": "Dit product kan nu niet worden gedownload. Probeer het later opnieuw of neem contact op met het platform.",
+  "purchaseUnavailable_browseAction": "Producten bekijken",
+  "mePurchases_title": "Aankopen",
+  "mePurchases_subheading": "Alles wat je op dit platform hebt gekocht of ontvangen.",
+  "mePurchases_emptyText": "Producten die je met dit e-mailadres koopt of ontvangt, verschijnen hier.",
+  "mePurchases_browseAction": "Producten bekijken",
+  "mePurchases_openAction": "Openen",
+  "mePurchases_paidLine": "Gekocht op {date} · {amount}",
+  "mePurchases_freeLine": "Gratis · {date}",
+  "mePurchases_unavailableLine": "{date} · niet meer beschikbaar",
+  "products_count": [
+    {
+      "declarations": ["input count", "local countPlural = count: plural"],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "{count} product",
+        "countPlural=*": "{count} producten"
+      }
+    }
+  ],
+  "product_linkCount": [
+    {
+      "declarations": ["input count", "local countPlural = count: plural"],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "{count} link",
+        "countPlural=*": "{count} links"
+      }
+    }
+  ],
+  "product_ratingAriaLabel": [
+    {
+      "declarations": [
+        "input rating",
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "Beoordeeld met {rating} van 5 op basis van {count} beoordeling",
+        "countPlural=*": "Beoordeeld met {rating} van 5 op basis van {count} beoordelingen"
+      }
+    }
+  ],
+  "product_starsAriaLabel": [
+    {
+      "declarations": ["input stars", "local starsPlural = stars: plural"],
+      "selectors": ["starsPlural"],
+      "match": {
+        "starsPlural=one": "{stars} ster",
+        "starsPlural=*": "{stars} sterren"
+      }
+    }
+  ],
+  "product_ratingCount": [
+    {
+      "declarations": ["input count", "local countPlural = count: plural"],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "{count} beoordeling",
+        "countPlural=*": "{count} beoordelingen"
+      }
+    }
+  ],
+  "product_ratingLong": [
+    {
+      "declarations": [
+        "input rating",
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "{rating} ({count} beoordeling)",
+        "countPlural=*": "{rating} ({count} beoordelingen)"
+      }
+    }
+  ],
+  "product_salesNoun": [
+    {
+      "declarations": ["input count", "local countPlural = count: plural"],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "keer verkocht",
+        "countPlural=*": "keer verkocht"
+      }
+    }
+  ],
+  "purchase_downloadsLeft": [
+    {
+      "declarations": [
+        "input left",
+        "input cap",
+        "local capPlural = cap: plural"
+      ],
+      "selectors": ["capPlural"],
+      "match": {
+        "capPlural=one": "nog {left} van {cap} download",
+        "capPlural=*": "nog {left} van {cap} downloads"
+      }
+    }
+  ],
+  "authVerifyItemEmail_title": "Bevestig je e-mail",
+  "authVerifyItemEmail_subtitle": "Bevestig dit adres om het item op je profiel te verifiëren.",
+  "authVerifyItemEmail_submitLabel": "Verifiëren",
+  "authVerifyItemEmail_confirmingLabel": "Bezig met verifiëren…",
+  "authVerifyItemEmail_successTitle": "Geverifieerd",
+  "authVerifyItemEmail_successBody": "Het item op je profiel is nu geverifieerd.",
+  "authVerifyItemEmail_expiredTitle": "Link verlopen",
+  "authVerifyItemEmail_expiredBody": "Deze link is ongeldig, verlopen of al gebruikt. Begin opnieuw vanaf je profiel.",
+  "authVerifyItemEmail_invalidTitle": "Verifiëren mislukt",
+  "authVerifyItemEmail_changedBody": "Het item is gewijzigd nadat we de e-mail stuurden. Begin opnieuw vanaf je profiel.",
+  "authVerifyItemEmail_unavailableBody": "Dit item kan nu niet via e-mail worden geverifieerd.",
+  "authVerifyItemEmail_backLabel": "Terug naar profiel",
+  "itemVerification_heading": "Verificatie",
+  "itemVerification_intro": "Geverifieerde items tonen een badge op je openbare profiel.",
+  "itemVerification_verifiedLabel": "Geverifieerd",
+  "itemVerification_verifiedDomainLabel": "Geverifieerd · {domain}",
+  "itemVerification_verifiedWorkEmailTooltip": "Werkmail geverifieerd",
+  "itemVerification_verifiedSchoolEmailTooltip": "Schoolmail geverifieerd",
+  "itemVerification_pendingLabel": "In behandeling",
+  "itemVerification_needsInfoLabel": "Meer info nodig",
+  "itemVerification_rejectedLabel": "Afgewezen",
+  "itemVerification_unableLabel": "Niet te verifiëren",
+  "itemVerification_changedLabel": "Gewijzigd",
+  "itemVerification_expiredLabel": "Verlopen",
+  "itemVerification_recheckLabel": "Opnieuw controleren",
+  "itemVerification_revokedLabel": "Ingetrokken",
+  "itemVerification_verifyLabel": "Verifiëren",
+  "itemVerification_verifyingLabel": "Bezig met verifiëren…",
+  "itemVerification_actionAriaLabel": "{item} verifiëren",
+  "itemVerification_statusAriaLabel": "{status}: {item}",
+  "itemVerification_requestedToast": "Ter beoordeling verstuurd",
+  "itemVerification_verifiedToast": "Geverifieerd",
+  "itemVerification_emailIntro": "Vul je e-mailadres bij deze organisatie in. We sturen je een code.",
+  "itemVerification_emailLabel": "E-mail van werk of school",
+  "itemVerification_sendCodeLabel": "Code versturen",
+  "itemVerification_sendingLabel": "Bezig met versturen…",
+  "itemVerification_codeIntro": "Vul de 6-cijferige code in die we naar {email} stuurden.",
+  "itemVerification_codeIntroDomain": "Vul de 6-cijferige code in die we naar je {domain}-adres stuurden.",
+  "itemVerification_codeLabel": "6-cijferige code",
+  "itemVerification_linkHint": "Of open de link in de e-mail.",
+  "itemVerification_alreadySentHint": "We stuurden minder dan een minuut geleden een code. Kijk in je inbox.",
+  "itemVerification_changeEmailLabel": "Ander e-mailadres gebruiken",
+  "itemVerification_emailMismatchError": "Gebruik een e-mailadres op het domein van deze organisatie.",
+  "itemVerification_emailInvalidError": "Vul een e-mailadres van werk of school in. Persoonlijke adressen werken niet.",
+  "itemVerification_noEmailCheckBody": "Dit item kan niet via e-mail worden geverifieerd.",
+  "itemVerification_addDetailsLabel": "Gegevens toevoegen",
+  "itemVerification_addDetailsAriaLabel": "Gegevens toevoegen voor {item}",
+  "itemVerification_teamDetailsBody": "Het team van het board controleert deze gegevens.",
+  "itemVerification_teamExperienceBody": "Voeg de website van het bedrijf toe en markeer het als je huidige baan om het via je werkmail te verifiëren.",
+  "itemVerification_teamEducationBody": "Voeg de website van de school toe om het via je schoolmail te verifiëren.",
+  "itemVerification_conflictError": "Het boardteam beoordeelt dit item al.",
+  "itemVerification_needsInfoText": "Het boardteam heeft meer informatie nodig. Neem contact met ons op voor hulp.",
+  "itemVerification_rejectedText": "Het boardteam heeft dit afgewezen. Neem contact met ons op voor hulp.",
+  "itemVerification_unableText": "We konden dit niet verifiëren. Neem contact met ons op voor hulp.",
+  "itemVerification_revokedText": "Deze verificatie is ingetrokken. Neem contact met ons op voor hulp.",
+  "itemVerification_rateLimitedError": "Te veel pogingen. Probeer het later opnieuw.",
+  "itemVerification_codeInvalidError": "Die code is onjuist of verlopen.",
+  "itemVerification_changedError": "Dit item is gewijzigd. Vraag een nieuwe code aan.",
+  "itemVerification_askBoardLabel": "Laat het board verifiëren",
+  "itemVerification_cancelLabel": "Annuleren",
+  "itemVerification_resendLabel": "Code opnieuw sturen",
+  "itemVerification_resendInLabel": "Code opnieuw sturen over {seconds} s",
+  "itemVerification_codeExpiredError": "Deze code is verlopen. Vraag een nieuwe aan.",
+  "itemVerification_emailPlaceholder": "naam",
+  "tip_metaDescription": "Steun {boardName} met een fooi.",
+  "tip_cardTitle": "Fooienpot",
+  "tip_tippedCountText": [
+    {
+      "declarations": [
+        "input count",
+        "input countLabel",
+        "local countPlural = count: plural"
+      ],
+      "selectors": ["countPlural"],
+      "match": {
+        "countPlural=one": "{countLabel} persoon heeft een fooi gegeven",
+        "countPlural=*": "{countLabel} mensen hebben een fooi gegeven"
+      }
+    }
+  ],
+  "tip_amountLegend": "Kies een bedrag",
+  "tip_otherAmountOption": "Ander bedrag",
+  "tip_otherAmountLabel": "Jouw bedrag",
+  "tip_amountHelpText": "Minimaal {minimum}.",
+  "tip_amountInvalidText": "Vul een bedrag in zoals 5 of 5,50.",
+  "tip_amountBelowMinimumText": "De kleinste fooi is {minimum}.",
+  "tip_addNoteAction": "Bericht toevoegen",
+  "tip_noteLabel": "Bericht voor {boardName} (optioneel)",
+  "tip_removeNoteAction": "Bericht verwijderen",
+  "tip_notePlaceholder": "Vertel waarom je een fooi geeft",
+  "tip_notePrivacyText": "Alleen {boardName} ziet je bericht. Het wordt niet op de site getoond.",
+  "tip_noteCountText": "{count}/{max}",
+  "tip_noteTooLongText": "Je bericht mag maximaal {max} tekens lang zijn.",
+  "tip_noteNotAllowedText": "Deze fooienpot neemt geen berichten aan. Haal je bericht weg en probeer het opnieuw.",
+  "tip_coverFeeLabel": "{fee} toevoegen om de kaartkosten te dekken",
+  "tip_coverFeeNotAllowedText": "Dit board biedt het dekken van de kaartkosten niet meer aan.",
+  "tip_submitAction": "Geef {amount}",
+  "tip_continueAction": "Verder naar betalen",
+  "tip_secureCheckoutText": "Veilig betalen via Stripe",
+  "tip_checkoutTitle": "Rond je fooi af",
+  "tip_backAction": "Terug",
+  "tip_confirmingTitle": "Je fooi wordt bevestigd…",
+  "tip_confirmingText": "Dit duurt meestal een paar seconden.",
+  "tip_thankYouTitle": "Bedankt!",
+  "tip_thankYouAmountText": "Je gaf {boardName} {amount}.",
+  "tip_chargedWithFeeText": "Je kaart is belast met {total}, inclusief {fee} aan kaartkosten.",
+  "tip_receiptSentText": "Bon verstuurd naar {email}",
+  "tip_processingTitle": "Je fooi wordt verwerkt",
+  "tip_processingText": "We mailen je de bon zodra de betaling binnen is.",
+  "tip_checkAgainAction": "Opnieuw controleren",
+  "tip_checkoutMissingTitle": "We konden deze fooi niet vinden",
+  "tip_checkoutMissingText": "De betaling is misschien verlopen. Je kunt een nieuwe fooi geven.",
+  "tip_startOverAction": "Terug naar de fooienpagina",
+  "tip_browseJobsAction": "Bekijk vacatures",
+  "mcpDocs_title": "{boardName} in AI-assistenten",
+  "mcpDocs_description": "Doorzoek de vacatures en bedrijven op {boardName} vanuit Claude, ChatGPT, Cursor en andere AI-assistenten die MCP ondersteunen. Geen account of API-sleutel nodig.",
+  "mcpDocs_descriptionSignIn": "Doorzoek de vacatures en bedrijven op {boardName} vanuit Claude, ChatGPT, Cursor en andere AI-assistenten die MCP ondersteunen. Geen account nodig om te zoeken; log in om je eigen account te gebruiken.",
+  "mcpDocs_intro": "Doorzoek de vacatures en bedrijven op {boardName} vanuit Claude, ChatGPT, Cursor en andere AI-assistenten die het Model Context Protocol (MCP) ondersteunen. Voeg deze server-URL toe aan je assistent:",
+  "mcpDocs_access": "Je hebt geen account of API-sleutel nodig. De assistent ziet wat de vacaturebank aan elke niet-ingelogde bezoeker laat zien, en elke vacature linkt naar haar pagina op {boardName}, waar je de volledige vacature leest en solliciteert.",
+  "mcpDocs_accessSignIn": "Om te zoeken heb je geen account of API-sleutel nodig: de assistent ziet wat de vacaturebank aan elke niet-ingelogde bezoeker laat zien, en elke vacature linkt naar haar pagina op {boardName}, waar je de volledige vacature leest en solliciteert. Om je eigen account op {boardName} te gebruiken, vraagt de assistent je de eerste keer om daar in je browser in te loggen. Je kunt de koppeling altijd verbreken in je accountinstellingen op {boardName}.",
+  "mcpDocs_copyUrlLabel": "MCP-server-URL kopiëren",
+  "mcpDocs_copyCodeLabel": "Kopiëren",
+  "mcpDocs_copiedLabel": "Gekopieerd",
+  "mcpDocs_assistantsHeading": "Voeg het toe aan je assistent",
+  "mcpDocs_claudeHeading": "Claude (claude.ai en Claude Desktop)",
+  "mcpDocs_claudeSteps": "Ga naar {connectorsMenu}, kies {addButton} en daarna {customConnector}. Vul de naam {boardName} en de URL hierboven in.",
+  "mcpDocs_claudeCodeHeading": "Claude Code",
+  "mcpDocs_chatgptHeading": "ChatGPT",
+  "mcpDocs_chatgptSteps": "Open in een ChatGPT Business- of Enterprise-workspace {pluginsMenu}, kies {plusButton} en daarna {customServer}, en vul de URL hierboven in zonder authenticatie. Je workspace-instellingen bepalen wie er een mag toevoegen.",
+  "mcpDocs_chatgptStepsSignIn": "Open in een ChatGPT Business- of Enterprise-workspace {pluginsMenu}, kies {plusButton} en daarna {customServer}, en vul de URL hierboven in. Kies OAuth om je account op {boardName} te gebruiken, of geen authenticatie om alleen te zoeken. Je workspace-instellingen bepalen wie er een mag toevoegen.",
+  "mcpDocs_cursorHeading": "Cursor",
+  "mcpDocs_vscodeHeading": "VS Code",
+  "mcpDocs_addToFile": "Voeg dit toe aan {file}:",
+  "mcpDocs_otherHeading": "Andere assistenten",
+  "mcpDocs_otherSteps": "Elke client die externe MCP-servers via Streamable HTTP ondersteunt, kan verbinding maken met de URL hierboven.",
+  "mcpDocs_toolsHeading": "Wat het kan",
+  "mcpDocs_limitsHeading": "Limieten",
+  "mcpDocs_limits": "Elke tool leest alleen de openbare vacatures van de vacaturebank; er wordt niets opgeslagen of gewijzigd.",
+  "mcpDocs_limitsPosting": "Elke tool leest alleen de openbare vacatures van de vacaturebank, behalve {postTool}, dat een vacature op {boardName} plaatst volgens de eigen pakketten en regels van de vacaturebank; een betaald pakket geeft een link om in je browser te betalen.",
+  "mcpDocs_limitsSignIn": "Tools die geen inlog nodig hebben, lezen alleen de vacatures van de vacaturebank.",
+  "mcpDocs_limitsSignInPosting": "Tools die geen inlog nodig hebben, lezen alleen de vacatures van de vacaturebank, behalve {postTool}, dat een vacature op {boardName} plaatst volgens de eigen pakketten en regels van de vacaturebank; een betaald pakket geeft een link om in je browser te betalen.",
+  "mcpDocs_limitsAccount": "De tools voor je eigen account vragen je eerst in te loggen op {boardName}, en werken daar alleen met jouw account. Elke tool die iets wijzigt, is gemarkeerd als wijziging, zodat je assistent het je eerst kan vragen.",
+  "mcpDocs_limitsRate": "Verzoeken zijn per bezoeker en per vacaturebank beperkt, en een beperkt verzoek vertelt wanneer je het opnieuw kunt proberen.",
+  "mcpConsent_title": "Een assistent koppelen",
+  "mcpConsent_signedInAs": "Ingelogd als {email}",
+  "mcpConsent_allowLabel": "Toestaan",
+  "mcpConsent_cancelLabel": "Annuleren",
+  "mcpConsent_errorTitle": "Deze assistent kan niet worden gekoppeld",
+  "mcpConsent_returnTitle": "Terug naar je assistent",
+  "mcpConsent_returnBody": "Gaat je assistent niet open? Ga dan hier verder.",
+  "mcpConsent_returnLabel": "Assistent openen",
+  "mcpConsent_heading": "{client} wil toegang tot je account bij {board}",
+  "mcpConsent_trustKnownLabel": "Stuurt je terug naar {host}",
+  "mcpConsent_trustKnownText": "Alleen {assistant} ontvangt een inlog die daarheen wordt gestuurd.",
+  "mcpConsent_trustDomainLabel": "Gepubliceerd door zijn domein",
+  "mcpConsent_trustDomainText": "Deze assistent wordt gepubliceerd op {host}.",
+  "mcpConsent_trustVerifiedLabel": "Bekende applicatie",
+  "mcpConsent_trustVerifiedText": "Deze assistent is een bekende applicatie.",
+  "mcpConsent_trustUnverifiedLabel": "Niet-geverifieerde applicatie",
+  "mcpConsent_trustUnverifiedText": "Deze assistent heeft zichzelf geregistreerd, dus wie hem publiceert is niet bevestigd. Sta hem alleen toe als je zelf bent begonnen met koppelen.",
+  "mcpConsent_subjectProfiles": "profielen",
+  "mcpConsent_subjectJobs": "vacatures",
+  "mcpConsent_subjectApplicants": "sollicitanten",
+  "mcpConsent_subjectNames": "namen",
+  "mcpConsent_candidateAccount": "Hij kan je werkzoekendenprofiel, opgeslagen vacatures, sollicitaties en vacaturemeldingen lezen en wijzigen. Je assistent weet welke acties iets wijzigen, zodat hij het je eerst kan vragen.",
+  "mcpConsent_candidateSearches": "Zijn zoekopdrachten tonen de vacatures die je toegang op {board} vrijgeeft.",
+  "mcpConsent_employerReads": "Hij kan de {reads} lezen van de bedrijven die je op {board} beheert.",
+  "mcpConsent_employerReadsChanges": "Hij kan de {reads} lezen van de bedrijven die je op {board} beheert, en hun {changes} wijzigen. Je assistent weet welke acties iets wijzigen, zodat hij het je eerst kan vragen, en alles wat geld kost opent op {board} zodat je zelf betaalt.",
+  "mcpConsent_redirectNotice": "Als je toestaat, word je doorgestuurd naar {client} op {host}.",
+  "mcpConsent_errorInvalidLink": "Deze inloglink werkt niet. Koppel je assistent opnieuw.",
+  "mcpConsent_errorUnknownClient": "Deze assistent is niet geregistreerd bij dit vacatureplatform. Verwijder de koppeling in je assistent en voeg hem opnieuw toe.",
+  "mcpConsent_errorClientRejected": "De registratie van deze assistent kan niet worden gebruikt. Verwijder de koppeling in je assistent en voeg hem opnieuw toe.",
+  "mcpConsent_errorRedirectMismatch": "Deze assistent vroeg om terug te keren naar een adres dat hij niet heeft geregistreerd.",
+  "mcpConsent_errorNotSignedIn": "We konden niet bevestigen dat je bent ingelogd bij {board}. Log in op deze site, ga terug naar je assistent en koppel opnieuw.",
+  "mcpConsent_errorNoAccount": "Assistenten kunnen werkzoekenden- of werkgeversaccounts op {board} gebruiken. Maak eerst je profiel aan en koppel daarna opnieuw.",
+  "mcpConsent_errorNoCandidateAccount": "Assistenten kunnen werkzoekendenaccounts op {board} gebruiken. Maak eerst je profiel aan en koppel daarna opnieuw.",
+  "mcpConsent_errorNoEmployerAccount": "Assistenten kunnen werkgeversaccounts op {board} gebruiken. Maak eerst je profiel aan en koppel daarna opnieuw.",
+  "mcpConsent_errorExpired": "Deze pagina is verlopen. Ga terug naar je assistent en koppel opnieuw.",
+  "mcpConsent_errorUnavailable": "Deze assistent kan nu niet worden gekoppeld. Koppel hem opnieuw.",
+  "mcpConsent_scopesLegend": "{client} vraagt om:",
+  "mcpConsent_scopeIrreversibleBadge": "Niet terug te draaien",
+  "mcpConsent_scopePersonalDataBadge": "Persoonsgegevens",
+  "mcpConsent_scopesNoneError": "Vink er minstens één aan om toe te staan, of kies Annuleren.",
+  "mcpScope_candidateLabel": "Alles voor werkzoekenden",
+  "mcpScope_candidateText": "Je werkzoekendenprofiel, opgeslagen vacatures, sollicitaties en vacaturemeldingen lezen en wijzigen, en in zoekopdrachten de vacatures tonen die je abonnement ontgrendelt. Een ingetrokken sollicitatie is niet terug te draaien.",
+  "mcpScope_employerLabel": "Alles voor werkgevers",
+  "mcpScope_employerText": "De profielen, vacatures en sollicitanten van de bedrijven die je beheert lezen en wijzigen, en hun vacatures publiceren. Werkzoekenden zien een gepubliceerde vacature meteen; dat is niet terug te draaien.",
+  "mcpScope_profileReadLabel": "Je werkzoekendenprofiel bekijken",
+  "mcpScope_profileReadText": "Je kopregel, locatie, werkervaring, opleiding en vaardigheden. Alleen lezen.",
+  "mcpScope_profileManageLabel": "Je werkzoekendenprofiel bewerken",
+  "mcpScope_profileManageText": "Je kopregel, locatie en zoekstatus wijzigen, en werkervaring, opleiding en vaardigheden toevoegen.",
+  "mcpScope_savedJobsManageLabel": "Je opgeslagen vacatures bekijken en wijzigen",
+  "mcpScope_savedJobsManageText": "De vacatures zien die je hebt opgeslagen, vacatures opslaan en verwijderen.",
+  "mcpScope_alertsReadLabel": "Je vacaturemeldingen bekijken",
+  "mcpScope_alertsReadText": "De vacaturemeldingen zien die je hebt ingesteld. Alleen lezen.",
+  "mcpScope_alertsManageLabel": "Je vacaturemeldingen beheren",
+  "mcpScope_alertsManageText": "Vacaturemeldingen aanmaken en verwijderen, die je e-mails sturen.",
+  "mcpScope_applicationsReadLabel": "Je sollicitaties bekijken",
+  "mcpScope_applicationsReadText": "De vacatures zien waarop je hebt gesolliciteerd en hun status, en de link krijgen om op een vacature te solliciteren. Alleen lezen: je solliciteert zelf.",
+  "mcpScope_applicationsManageLabel": "Je sollicitaties intrekken",
+  "mcpScope_applicationsManageText": "Een sollicitatie intrekken. Een ingetrokken sollicitatie is niet terug te draaien.",
+  "mcpScope_recommendationsReadLabel": "Aanbevolen vacatures bekijken",
+  "mcpScope_recommendationsReadText": "De vacatures zien die op basis van je profiel worden aanbevolen. Alleen lezen.",
+  "mcpScope_accessReadLabel": "Je abonnement als werkzoekende bekijken",
+  "mcpScope_accessReadText": "Zien wat je abonnement ontgrendelt, die vacatures in zoekopdrachten tonen en links krijgen om het te kopen of te beheren, waar je zelf betaalt. Alleen lezen.",
+  "mcpScope_companiesReadLabel": "De bedrijven bekijken die je beheert",
+  "mcpScope_companiesReadText": "De bedrijven die je beheert en hun profielen zien. Alleen lezen.",
+  "mcpScope_companiesManageLabel": "Je bedrijfsprofielen bewerken",
+  "mcpScope_companiesManageText": "De profielen bewerken van de bedrijven die je beheert.",
+  "mcpScope_jobsReadLabel": "De vacatures van je bedrijven bekijken",
+  "mcpScope_jobsReadText": "De vacatures van de bedrijven die je beheert zien, concepten inbegrepen, met hun statistieken. Alleen lezen.",
+  "mcpScope_jobsManageLabel": "Vacatures van je bedrijven opstellen en bewerken",
+  "mcpScope_jobsManageText": "Vacatures opstellen en bewerken. Er wordt niets gepubliceerd.",
+  "mcpScope_jobsPublishLabel": "Vacatures van je bedrijven publiceren",
+  "mcpScope_jobsPublishText": "Vacatures publiceren zodat werkzoekenden ze zien, en ze offline halen. Werkzoekenden zien een gepubliceerde vacature meteen; dat is niet terug te draaien.",
+  "mcpScope_applicantsReadLabel": "Je sollicitanten bekijken",
+  "mcpScope_applicantsReadText": "De mensen zien die op vacatures van je bedrijven hebben gesolliciteerd: hun namen, contactgegevens en cv’s. Alleen lezen.",
+  "mcpScope_applicantsManageLabel": "Sollicitanten verplaatsen en notities toevoegen",
+  "mcpScope_applicantsManageText": "Sollicitanten tussen fases verplaatsen en notities bij ze toevoegen.",
+  "mcpScope_billingReadLabel": "Links voor lidmaatschap en toegang tot talent krijgen",
+  "mcpScope_billingReadText": "De links krijgen waar je een lidmaatschap of toegang tot talent koopt en zelf betaalt. Alleen lezen.",
+  "employerNav_companyLabel": "Bedrijf",
+  "employerNav_teamLabel": "Team",
+  "employerNav_viewBoardLabel": "Vacaturebank bekijken",
+  "emailPreferences_title": "E-mailvoorkeuren",
+  "emailPreferences_invalidTitle": "Deze link is niet geldig",
+  "emailPreferences_invalidBody": "Gebruik de link in de nieuwste e-mail van {board} om je e-mails te beheren.",
+  "emailPreferences_expiredTitle": "Open de link uit je e-mail opnieuw",
+  "emailPreferences_expiredBody": "Om je instellingen te beschermen, werkt deze pagina na een uur niet meer. Open de link in de nieuwste e-mail van {board}. Gebeurt dit steeds, sta dan cookies toe voor deze site.",
+  "emailPreferences_description": "Kies welke e-mails je van {board} ontvangt.",
+  "emailPreferences_jobEmailsTitle": "Vacaturemails",
+  "emailPreferences_jobEmailsAll": "Mail me nieuwe vacatures",
+  "emailPreferences_jobEmailsDescription": "Nieuwe vacatures uit je vacaturemails en je profiel.",
+  "emailPreferences_jobMatchesRow": "Vacatures die bij je profiel passen",
+  "emailPreferences_jobMatchesSetup": "Ontvang vacatures die bij je cv passen →",
+  "emailPreferences_alertNear": "{jobs} in de buurt van {place}",
+  "emailPreferences_jobAlertsNone": "Je hebt geen vacaturemails.",
+  "emailPreferences_jobAlertsLinkSent": "Kijk in je inbox: er is een link onderweg om je e-mailadres te bevestigen. Je vacaturemails starten zodra je erop klikt.",
+  "emailPreferences_jobAlertsThrottled": "Er is zojuist een bevestigingsmail aangevraagd. Probeer het over een paar minuten opnieuw.",
+  "emailPreferences_jobAlertsSuppressed": "We kunnen geen e-mail naar dit adres sturen, dus er is geen bevestigingslink verstuurd. Je vacaturemails blijven uit.",
+  "emailPreferences_alertAwaiting": "Nog niet actief: klik op de link in de bevestigingsmail van deze vacaturemail.",
+  "emailPreferences_alertAwaitingJobAlertsOff": "Zet hem aan om een nieuwe bevestigingslink te krijgen.",
+  "emailPreferences_alertActionsLabel": "Acties voor vacaturemail: {label}",
+  "emailPreferences_deleteAlert": "Vacaturemail verwijderen",
+  "emailPreferences_jobMatchesWaitlisted": "Aan. De e-mails starten zodra {board} er ruimte voor heeft.",
+  "emailPreferences_marketingTitle": "Nieuws en aanbiedingen",
+  "emailPreferences_marketingConsent": "Stuur me nieuws en aanbiedingen van {board}.",
+  "emailPreferences_otherEmailsTitle": "Andere e-mails",
+  "emailPreferences_topicsTitle": "Onderwerpen",
+  "emailPreferences_topicsOffHint": "Zet nieuws en aanbiedingen aan om onderwerpen te kiezen.",
+  "emailPreferences_topicConsent": "Stuur me e-mails over {topic} van {board}.",
+  "emailPreferences_unsubscribeAll": "Overal voor afmelden",
+  "emailPreferences_unsubscribeAllHint": "Zet vacaturemails, passende vacatures en nieuws van {board} in één keer uit.",
+  "emailPreferences_unsubscribeAllTitle": "Afmelden voor alle e-mails?",
+  "emailPreferences_unsubscribeAllBody": "Hiermee zet je vacaturemails, passende vacatures en nieuws van {board} uit. Je kunt je altijd opnieuw aanmelden.",
+  "emailPreferences_unsubscribeAllConfirm": "Afmelden",
+  "emailPreferences_cancel": "Annuleren",
+  "emailPreferences_unsubscribedAll": "Je bent afgemeld voor alle e-mails van {board}.",
+  "emailPreferences_actionError": "Dat is niet opgeslagen. Probeer het opnieuw.",
+  "settingsAssistants_title": "Gekoppelde assistenten",
+  "settingsAssistants_description": "AI-assistenten die je toegang hebt gegeven tot je account op {board}.",
+  "settingsAssistants_datesText": "Gekoppeld op {connected} · Laatst gebruikt op {lastUsed}",
+  "settingsAssistants_disconnectLabel": "Ontkoppelen",
+  "settingsAssistants_disconnectAriaLabel": "{name} ontkoppelen",
+  "settingsAssistants_disconnectedText": "{name} is ontkoppeld.",
+  "settingsAssistants_scopesLabel": "Toegestane toegang"
 }
