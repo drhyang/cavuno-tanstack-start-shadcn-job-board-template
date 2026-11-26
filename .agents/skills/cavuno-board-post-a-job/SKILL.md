@@ -5,7 +5,7 @@ description: Post a job publicly with @cavuno/board. Use for plan selection, log
 
 # Status-first job posting
 
-The public posting funnel is anonymous and rate-limited. Its invariant is status-first handling: `board.jobPosting.create` returns one of four success states, and the host follows that state. Rejected submissions throw `BoardApiError` instead.
+The public posting funnel is anonymous and rate-limited. Its invariant is status-first handling: `board.jobPosting.create` returns one of its success states, and the host follows that state. Rejected submissions throw `BoardApiError` instead.
 
 Employer dashboard job management belongs to `board.me.companies.jobs.*`. Candidate access payments belong to `cavuno-board-paywall`.
 
@@ -160,15 +160,77 @@ switch (result.status) {
 
 The mapping is:
 
-- paid Stripe plan → `checkout`;
+- paid Stripe plan → `checkout`, or `embedded_checkout` when you send `checkoutUiMode: 'embedded_page'`;
 - free or credited posting → `published`, or `pending_approval` on moderated boards;
 - invoice plan → `invoice_sent`.
 
-The checkout value is a URL for a host-owned full-page redirect. Payment publication happens by webhook; the SDK exposes no Stripe integration or publish-confirm method.
+`checkoutUrl` is a URL for a host-owned full-page redirect. Payment publication happens by webhook; the SDK exposes no Stripe integration or publish-confirm method.
+
+### Marketing checkbox, only when asked
+
+Leave it off: the post form doesn't carry a marketing checkbox unless the board's operator asks for one. When they do, add an **unticked** checkbox asking for the board's own email (news and offers), worded with the board's name, such as "Send me news and offers from Acme Jobs.", and only when the poster ticks it send `marketingConsent: { granted: true, text }` with that exact wording. It is recorded at `submission.contactEmail` once the post goes through (a paid post when its payment arrives) and confirmed by its own email; nothing is granted until the poster clicks it, and the result is the same either way. Wording without the board's name is refused with `validation_bad_request` (400). To sign the poster up to particular topics, add `topics` to `marketingConsent` with keys from `board.marketingTopics.list()`: one checkbox can stand for several topics, or the form can show a checkbox per topic and send the keys of those ticked. Without `topics` they get the topics the board adds to new marketing sign-ups. A key that isn't one of the board's live topics is refused with 400 `subscribe_unknown_topic` (`details.key` names it) before anything is recorded.
+
+```ts snippet
+await board.jobPosting.create({
+  submission,
+  marketingConsent: {
+    granted: true,
+    text: 'Send me news and offers from Acme Jobs.',
+  },
+});
+```
+
+## Embedded checkout
+
+To keep the poster on your page, send `checkoutUiMode: 'embedded_page'`. A paid plan then returns `embedded_checkout` with everything Stripe.js needs. Load Stripe.js from `js.stripe.com` yourself; the SDK never bundles it.
+
+```ts no-check
+const result = await board.jobPosting.create({
+  submission,
+  checkoutUiMode: 'embedded_page',
+});
+
+if (result.status === 'embedded_checkout') {
+  const stripe = await loadStripe(result.publishableKey, {
+    stripeAccount: result.stripeAccountId,
+  });
+  const checkout = await stripe.initEmbeddedCheckout({
+    clientSecret: result.clientSecret,
+    onComplete: () => showPaid(result.sessionId),
+  });
+  checkout.mount('#checkout');
+}
+```
+
+Cards finish in place and fire `onComplete`. Payment methods that need a redirect still return to the board's `/post/success`, so that page must exist in both modes.
+
+## Checkout outcome
+
+After either checkout, read what happened with the session id: `sessionId` from `embedded_checkout`, or `session_id` on the `/post/success` return URL. `awaiting_payment` lasts until the payment webhook lands, so poll briefly. `processing` means a bank payment is still clearing and can take days; `payment_failed` means it failed. `jobStatus` and `jobUrl` say whether the job is live.
+
+```ts snippet
+const outcome = await board.jobPosting.getCheckout(sessionId);
+
+switch (outcome.status) {
+  case 'paid':
+    if (outcome.jobUrl) linkToJob(outcome.jobUrl);
+    break;
+  case 'processing':
+    showPaymentProcessing(outcome.jobTitle);
+    break;
+  case 'awaiting_payment':
+    retrySoon();
+    break;
+  case 'payment_failed':
+  case 'canceled':
+    offerToPostAgain();
+    break;
+}
+```
 
 ## Verified existing credit
 
-Email verification protects billing ownership. Send verification first, then exchange the token for options; a selected option becomes `selectedBilling`.
+Email verification protects billing ownership. Send verification first, then exchange the token for options; a selected option becomes `selectedBilling`, and the same token goes with it as `billingVerificationToken`. The token expires after an hour; verify again if it has.
 
 ```ts snippet
 await board.jobPosting.sendBillingVerification({ email });
@@ -190,6 +252,7 @@ if (option) {
       id: option.id,
       planId: option.planId,
     },
+    billingVerificationToken: verificationToken,
   });
 }
 ```
@@ -199,8 +262,9 @@ Bare-email billing lookup is intentionally absent because it would expose whethe
 ## Completion gate
 
 - The form renders `forms.job` in order: hidden entries are absent, required and locked entries block submit while empty, and an unknown built-in key is skipped.
-- Every `create` call handles all four statuses.
-- Paid checkout redirects through `checkoutUrl`; the job appears only after webhook completion.
+- Every `create` call handles every status it can return (`embedded_checkout` only with `checkoutUiMode: 'embedded_page'`).
+- Paid checkout redirects through `checkoutUrl` or mounts `clientSecret`; the job appears only after webhook completion.
+- The return page reads `getCheckout(sessionId)` and tells `paid` from `processing`.
 - Free unmoderated submission returns a resolving `jobSlug`.
 - Missing domain logos leave submission usable without `logoUrl`.
 - Existing credit is selectable only after token verification.

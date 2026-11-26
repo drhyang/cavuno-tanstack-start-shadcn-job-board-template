@@ -1,6 +1,6 @@
 ---
 name: cavuno-board-account
-description: Candidate self-service boundary with @cavuno/board. Use for account, profile, custom profile fields, collection selections, resume onboarding, recommended jobs, avatar, experience, education, skills, languages, or notification preferences.
+description: Candidate self-service boundary with @cavuno/board. Use for account, profile, custom profile fields, collection selections, resume onboarding, recommended jobs, avatar, experience, education, skills, languages, notification preferences, or connected AI assistants.
 ---
 
 # Candidate self-service boundary
@@ -206,6 +206,33 @@ The SDK builds multipart `FormData` with field `file` from a `Blob` or `File`. A
 const { avatarUrl } = await board.me.profile.uploadAvatar(file);
 ```
 
+Image gallery and file custom fields take one upload per call, up to 10 MB; galleries accept JPEG, PNG, WebP or GIF and hold at most 10 images. Only fields with `editableByOwner: true` accept uploads. An upload is a draft until you save its `id` to the field: the field's value is the ordered list of file IDs, so append, remove or reorder IDs and send the whole list. Drafts never saved are deleted after a day. Show previews from the returned `url` and from `customFieldMedia` on `retrieveCustomFields`; both are signed links that expire, so read them fresh rather than storing them.
+
+```ts snippet
+const { values } = await board.me.profile.retrieveCustomFields();
+const saved = Array.isArray(values.portfolio) ? values.portfolio : [];
+const image = await board.me.profile.uploadCustomFieldFile('portfolio', file);
+await board.me.profile.updateCustomFields({
+  values: { portfolio: [...saved, image.id] },
+});
+```
+
+Company members upload to the company's upload fields the same way, with the company slug first. `customFieldMedia` on `board.me.companies.retrieveCustomFields` lists the saved files.
+
+```ts snippet
+const company = await board.me.companies.retrieveCustomFields('acme');
+const photos = Array.isArray(company.values.office_photos)
+  ? company.values.office_photos
+  : [];
+const photo = await board.me.companies.uploadCustomFieldFile(
+  'acme',
+  'office_photos',
+  file);
+await board.me.companies.updateCustomFields('acme', {
+  values: { office_photos: [...photos, photo.id] },
+});
+```
+
 Resume upload starts an asynchronous parse that may populate the profile. Poll within a fixed budget, surface failure, and keep manual editing available if parsing runs long.
 
 ```ts snippet
@@ -265,15 +292,39 @@ await board.me.notificationPreferences.update({
 });
 ```
 
-Email links use an anonymous HMAC token as authorization. Read all three inputs from the link query:
+Email Unsubscribe links carry an anonymous HMAC token as authorization. Opening the link must change nothing: mail scanners and link checkers open every link in a message, so a page that unsubscribes on load turns people off who never asked. When the page loads, read `boardUserId`, `channel` and `token` from the link query and show an Unsubscribe button. Call `unsubscribeWithToken` only from that button's handler, then say they're unsubscribed:
 
 ```ts snippet
-await board.me.notificationPreferences.unsubscribeWithToken({
-  boardUserId,
-  channel: 'applicationEmails',
-  token,
-});
+// The Unsubscribe button's handler. Never call this on page load.
+async function onUnsubscribePress() {
+  await board.me.notificationPreferences.unsubscribeWithToken({
+    boardUserId,
+    channel: 'applicationEmails',
+    token,
+  });
+}
 ```
+
+## Connected assistants
+
+When the board's MCP server lets people sign in, the settings page lists the
+AI assistants a person connected, for job seeker and employer accounts alike,
+with a Disconnect button on each. Show `name`, `host` when it is not null,
+and the `connectedAt` / `lastUsedAt` dates; hide the section when the list is
+empty. `scopes` says what the assistant may do (`candidate`, `employer`);
+show any other value by name. Never cache these responses.
+
+```ts snippet
+const { data: assistants } = await board.me.assistants.list();
+
+// The Disconnect button's handler: the assistant's access ends at once.
+async function onDisconnectPress(assistantId: string) {
+  await board.me.assistants.revoke(assistantId);
+}
+```
+
+`assistant_not_found` (404) from `revoke` or `board.me.assistants.retrieve` means
+it is already disconnected or not theirs: drop it from the list.
 
 ## Completion gate
 
@@ -287,7 +338,8 @@ await board.me.notificationPreferences.unsubscribeWithToken({
 - Uploaded `avatarUrl` renders.
 - Resume parsing reaches `parsed`, reports `parseFailureReason`, or reaches the explicit delayed state without blocking editing.
 - Recommended jobs render the returned cards in list order; an empty list plus missing skills / unparsed resume shows an upload-resume prompt.
-- Anonymous unsubscribe works in a logged-out browser.
+- Disconnecting an assistant removes it from the list, and it stays gone after a reload.
+- Opening an email's Unsubscribe link changes nothing; the anonymous unsubscribe runs only when the person taps the button, and works in a logged-out browser.
 
 ## Cavuno SDK reference
 

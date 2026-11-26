@@ -86,8 +86,10 @@ const sortOptions = JOB_SORTS;
 Render seniority as a multi-select with all eight `SENIORITIES`.
 `EMPLOYMENT_TYPES` contains five listing options; `volunteer` and `other`
 remain valid job wire values but are absent from the filter control.
-`JOB_SORTS` contains exactly `relevance`, `newest`, and `salary_high`;
-`relevance` is the featured-ranked default. Label each option with your
+`JOB_SORTS` contains exactly `relevance`, `newest`, `salary_high`, and
+`distance`; `relevance` is the featured-ranked default. `distance` is
+nearest-first from the selected location and needs coordinates — hide it
+in the sort menu until a location is set. Label each option with your
 application's copy (message catalog or hard-coded board language).
 
 ## Load taxonomy options
@@ -110,18 +112,26 @@ const categoryOptions = categories.data.map((term) => ({
 }));
 ```
 
-For homepage "browse by category" tiles, ask for the busiest terms rather
-than the first page of the name-sorted collection:
+Categories also carry `totalJobCount`: published jobs on the category or
+any subcategory, each job once. A parent category page lists its
+subcategories' jobs, so show `totalJobCount` next to category links. A parent
+whose jobs all sit in subcategories has `jobCount` 0 and is still listed.
+
+For homepage "browse by category" tiles, ask for the busiest top-level
+categories rather than the first page of the name-sorted collection:
 
 ```ts snippet
 const top = await board.taxonomy.categories.list({
+  topLevel: true,
   limit: 8,
-  sort: 'jobCount',
+  sort: 'totalJobCount',
 });
 ```
 
 Category and skill lists accept `q`, `limit` (1–100), `sort` (`name` or
-`jobCount`), and opaque `cursor`. Pass `nextCursor` unchanged to the next
+`jobCount`; categories also `totalJobCount`), and opaque `cursor`. With
+`sort: 'jobCount'` and no `q` or `topLevel`, a parent with no jobs of its own
+is left out; `totalJobCount` includes it. Pass `nextCursor` unchanged to the next
 request. The cursor is bound to `q`, `limit`, and `sort`.
 
 ```ts snippet
@@ -149,6 +159,19 @@ const { items } = await board.search.suggest({
 
 The host router owns URL serialization and saved-filter persistence.
 Locations come from `board.taxonomy.places` rather than a static filter export.
+
+A talent directory's location filter lists the places where the board's
+candidates live instead, from `board.talent.places.list()`, with the count the
+viewer can see. Pass `q` to search it for a location box (same matching as
+`board.taxonomy.places.list`'s `q`). Pass the chosen `slug` as the directory's
+`place`:
+
+```ts snippet
+const { data: talentPlaces } = await board.talent.places.list({ limit: 50 });
+const nearby = await board.talent.list({ place: talentPlaces[0]?.slug ?? undefined });
+
+void nearby.data;
+```
 
 ## Filter jobs by a job custom field
 
